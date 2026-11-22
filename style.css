@@ -3810,3 +3810,18 @@ input:-webkit-autofill, select:-webkit-autofill, textarea:-webkit-autofill {
   .sticky-bar { height: 0 !important; min-height: 0; border-bottom: 0; background: transparent; backdrop-filter: none; overflow: visible; }
   .sticky-bar-inner { position: absolute; left: 0; right: 0; top: 0; background: rgba(255,255,255,.97); backdrop-filter: blur(12px); border-bottom: 1px solid var(--border); }
 }
+
+/* ---- Author byline + author box (added for E-E-A-T / AdSense review) ---- */
+.byline { display: block; font-size: 13px; line-height: 1.6; color: var(--text-2); margin: 6px 0 22px; }
+.byline a { color: var(--teal); text-decoration: underline; text-underline-offset: 2px; }
+.byline time { white-space: nowrap; }
+h1 + .byline { margin-top: 10px; }
+.author-box { display: flex; gap: 16px; align-items: flex-start; margin: 40px 0 8px; padding: 20px; background: var(--bg-card); border: 1px solid var(--border-strong, rgba(18,36,43,.16)); border-radius: var(--radius-lg, 14px); }
+.author-box img { flex: 0 0 72px; width: 72px; height: 72px; border-radius: 50%; object-fit: cover; object-position: center top; }
+.author-box-body { min-width: 0; }
+.author-box-label { margin: 0 0 2px; font-size: 12px; letter-spacing: .04em; text-transform: uppercase; color: var(--text-2); }
+.author-box-name { margin: 0 0 6px; font-size: 17px; font-weight: 600; color: var(--text-1); }
+.author-box-bio { margin: 0 0 8px; font-size: 14px; line-height: 1.6; color: var(--text-2-strong); }
+.author-box-links { margin: 0; font-size: 14px; }
+.author-box-links a { color: var(--teal); text-decoration: underline; text-underline-offset: 2px; margin-right: 14px; }
+@media (max-width: 480px) { .author-box { flex-direction: column; } }

@@ -1,7 +1,1 @@
-# ads.txt for cgpacalculator.dev
-#
-# AFTER Google AdSense approves the site, AdSense shows you your publisher ID
-# (it looks like pub-1234567890123456) and gives you the exact line to use.
-# Remove the "#" at the start of the line below and replace the number with your own ID:
-#
-# google.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0
+google.com, pub-6876242336772693, DIRECT, f08c47fec0942fa0

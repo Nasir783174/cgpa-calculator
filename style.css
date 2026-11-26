@@ -2764,36 +2764,6 @@ tbody tr:hover {
     min-width: 0;
     flex: 1 1 auto}
 
-  .course-row {
-    display: flex;
-    flex-direction: column;
-    gap: 6px;
-    padding: 10px;
-    background: var(--bg-input);
-    border: 1.5px solid var(--border-2);
-    border-radius: var(--radius)}
-
-  .course-name,
-  .course-credit,
-  .course-grade {
-    width: 100%}
-
-  .btn-delete-course {
-    width: 100%;
-    height: 36px;
-    justify-content: center;
-    border: 1.5px solid var(--red-border);
-    border-radius: var(--radius-sm);
-    color: var(--red);
-    background: var(--red-bg);
-    font-size: 12px;
-    gap: 5px}
-
-  .btn-delete-course::after {
-    content: 'Remove';
-    font-size: 12px;
-    font-weight: 600}
-
   .sgpa-table-header {
     display: none}
 
@@ -2862,38 +2832,6 @@ tbody tr:hover {
 
   .semester-sgpa-wrap {
     flex-shrink: 0}
-
-  .course-row {
-    display: flex;
-    flex-direction: column;
-    gap: 6px;
-    padding: 10px 11px;
-    background: var(--bg-input);
-    border: 1.5px solid var(--border-2);
-    border-radius: var(--radius)}
-
-  .course-name,
-  .course-credit,
-  .course-grade {
-    width: 100%;
-    padding: 0 var(--sp-sm);
-    box-sizing: border-box}
-
-  .btn-delete-course {
-    width: 100%;
-    height: 36px;
-    justify-content: center;
-    border: 1.5px solid var(--red-border);
-    border-radius: var(--radius-sm);
-    color: var(--red);
-    background: var(--red-bg);
-    font-size: 12px;
-    gap: 5px}
-
-  .btn-delete-course::after {
-    content: 'Remove';
-    font-size: 12px;
-    font-weight: 600}
 
   .courses-container {
     padding: 9px 11px;
@@ -3069,11 +3007,6 @@ tbody tr:hover {
   .courses-container {
     padding: 8px 9px;
     gap: 7px}
-
-  .course-name,
-  .course-credit,
-  .course-grade {
-    padding: 0 6px}
 
   .btn-add-course {
     font-size: 12px;
@@ -3832,4 +3765,52 @@ h1 + .byline { margin-top: 10px; }
   .page-tool .calc-sidebar { display: contents; }
   .page-tool .calc-main-panel { order: 1; }
   .page-tool .card.result-card { order: 2; margin: 0; }
+}
+
+/* ---------- Mobile course rows: Course name | Credits | Grade on ONE line (40/30/30) ---------- */
+@media (max-width: 768px) {
+  .calculator-section { padding: 10px 8px; }
+  .page-tool .courses-container,
+  .courses-container { padding: 8px 8px 0; gap: 0; }
+  .page-tool .semester-box > .btn-add-course { width: calc(100% - 16px); margin: 8px; }
+
+  .course-row {
+    display: grid;
+    grid-template-columns: minmax(0, 40fr) minmax(0, 30fr) minmax(0, 30fr) 24px;
+    gap: 4px;
+    align-items: center;
+    padding: 5px 0;
+    background: transparent;
+    border: 0;
+    border-bottom: 1px solid var(--border);
+    border-radius: 0;
+  }
+  .course-row:last-child { border-bottom: 0; }
+
+  .course-name,
+  .course-credit,
+  .course-grade {
+    width: 100%;
+    min-width: 0;
+    height: 38px;
+    padding: 0 7px;
+    font-size: 13px;
+    box-sizing: border-box;
+  }
+  .course-name::placeholder,
+  .course-credit::placeholder { font-size: 12px; }
+  .course-grade { padding-right: 20px; background-position: right 6px center; }
+
+  .btn-delete-course {
+    width: 24px;
+    height: 24px;
+    padding: 0;
+    border: 0;
+    background: transparent;
+    color: var(--text-3);
+    justify-content: center;
+  }
+  .btn-delete-course:hover { color: var(--red); background: transparent; }
+  .btn-delete-course::after { content: none; }
+  .btn-delete-course svg { width: 12px; height: 12px; }
 }

@@ -3425,7 +3425,7 @@ a { color: inherit; }
 
 /* ---------- Buttons ---------- */
 /* Primary: solid black */
-.btn-primary, .btn-calculate, .btn-predict, .btn-cta, .btn-copy, .btn-copy-gpa, .blog-cta-btn, .wac-btn-primary {
+.btn-primary, .btn-calculate, .btn-predict, .btn-cta, .btn-copy, .btn-copy-gpa, .blog-cta-btn {
   display: inline-flex; align-items: center; justify-content: center; gap: var(--sp-sm);
   height: auto; min-height: 44px; padding: 12px 20px;
   font-family: var(--font); font-size: var(--fs-btn); line-height: var(--lh-btn); font-weight: var(--fw-medium);
@@ -3434,7 +3434,7 @@ a { color: inherit; }
   box-shadow: none; transform: none;
   transition: background var(--transition), border-color var(--transition), color var(--transition);
 }
-.btn-primary:hover, .btn-calculate:hover, .btn-predict:hover, .btn-cta:hover, .btn-copy:hover, .btn-copy-gpa:hover, .blog-cta-btn:hover, .wac-btn-primary:hover {
+.btn-primary:hover, .btn-calculate:hover, .btn-predict:hover, .btn-cta:hover, .btn-copy:hover, .btn-copy-gpa:hover, .blog-cta-btn:hover {
   background: var(--dark-2); color: var(--on-accent); transform: none; box-shadow: none; text-decoration: none;
 }
 .btn-primary:active, .btn-calculate:active, .btn-predict:active, .btn-cta:active, .btn-copy:active, .btn-copy-gpa:active { background: #12242B; transform: none; }
@@ -3462,7 +3462,7 @@ a { color: inherit; }
 .blog-cta-btn { padding: 12px 20px; font-size: var(--fs-btn); font-weight: var(--fw-medium); margin: var(--sp-xs); }
 
 /* ---------- Forms ---------- */
-label, .conv-field label, .gpa-field label, .pred-field label, .target-field label, .field-label {
+label, .conv-field label, .gpa-field label, .pred-field label, .target-field label {
   font-family: var(--font); font-size: var(--fs-small); line-height: var(--lh-small);
   font-weight: var(--fw-medium); letter-spacing: 0; text-transform: none; color: var(--text-1);
 }
@@ -3571,7 +3571,7 @@ input, select, textarea { font-family: var(--font); font-size: var(--fs-input); 
 .page-tool .sgpa-table-wrap #sgpaRowsContainer { border: 0; }
 
 /* Tabs: segmented control */
-.grade-system-tabs, .ctabs, .calc-tabs { display: flex; gap: var(--sp-xs); padding: var(--sp-xs); background: var(--bg-card); border: 1px solid var(--border); border-radius: var(--radius-card); }
+.grade-system-tabs { display: flex; gap: var(--sp-xs); padding: var(--sp-xs); background: var(--bg-card); border: 1px solid var(--border); border-radius: var(--radius-card); }
 .ctab, .gsys-tab {
   flex: 1; padding: 8px 16px; border-radius: var(--radius); border: 1px solid transparent;
   font-size: var(--fs-small); font-weight: var(--fw-medium); color: var(--text-2); background: transparent; box-shadow: none;
@@ -3653,10 +3653,6 @@ input, select, textarea { font-family: var(--font); font-size: var(--fs-input); 
 .page-hero .breadcrumb a { color: var(--text-2); }
 .page-hero .breadcrumb a:hover { color: var(--text-1); }
 .page-hero .breadcrumb-sep { color: var(--text-tertiary); }
-.page-hero-eyebrow {
-  display: inline-block; margin: 0 0 var(--sp-lg); padding: 4px 10px; border: 0; border-radius: 999px;
-  background: var(--accent-dim); color: var(--accent-bright); font-size: var(--fs-label); font-weight: var(--fw-semibold); letter-spacing: 0;
-}
 .page-hero h1 {
   font-size: var(--fs-display); line-height: var(--lh-display); font-weight: var(--fw-semibold);
   letter-spacing: var(--ls-display); color: var(--text-1); margin: 0 0 var(--sp-lg);

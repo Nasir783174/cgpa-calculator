@@ -26,8 +26,8 @@
  <meta name="twitter:image:alt" content="IELTS band score calculator for Bangladesh showing Overall, Listening and Reading tabs" />
  <link rel="icon" type="image/webp" href="cgpa-calculator-logo.webp" />
   <link rel="preload" href="fonts/inter-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin />
-  <link rel="stylesheet" href="style.css?v=20261122b" />
- <link rel="stylesheet" href="ielts-calculator.css?v=20261109a" />
+  <link rel="stylesheet" href="style.css?v=20261126a" />
+ <link rel="stylesheet" href="ielts-calculator.css?v=20261126a" />
  <script defer src="nav.js?v=20261008b"></script>
  <script defer src="ielts-calculator.js?v=20261010a"></script>
  <script src="analytics.js?v=20261122b" defer></script>
@@ -484,7 +484,6 @@
     </div>
 
      <div class="ielts-panel" data-panel="overall">
-      <p class="ielts-lead">Already have your four section bands? Select each one to get your overall IELTS band with the official rounding rule.</p>
       <form id="ieltsOverallForm" novalidate>
        <div class="ielts-grid">
         <div class="ielts-field"><label class="ielts-label" for="ieltsListeningBand">Listening band</label><select class="ielts-select" id="ieltsListeningBand" required></select></div>
@@ -498,7 +497,6 @@
       </form>
      </div>
      <div class="ielts-panel" data-panel="listening" hidden>
-      <p class="ielts-lead">Enter how many Listening questions you answered correctly. The Listening test has 40 questions and the same table applies to Academic and General Training.</p>
       <form class="ielts-raw-form" data-kind="listening" novalidate>
        <div class="ielts-field">
         <label class="ielts-label" for="ielts-listening-raw">Correct answers <small>out of 40</small></label>
@@ -511,7 +509,6 @@
       </form>
      </div>
      <div class="ielts-panel" data-panel="academic" hidden>
-      <p class="ielts-lead">Enter how many Academic Reading questions you answered correctly out of 40 to see your estimated band.</p>
       <form class="ielts-raw-form" data-kind="academic" novalidate>
        <div class="ielts-field">
         <label class="ielts-label" for="ielts-academic-raw">Correct answers <small>out of 40</small></label>
@@ -524,7 +521,6 @@
       </form>
      </div>
      <div class="ielts-panel" data-panel="general" hidden>
-      <p class="ielts-lead">Enter how many General Training Reading questions you answered correctly out of 40. This table is stricter than Academic Reading.</p>
       <form class="ielts-raw-form" data-kind="general" novalidate>
        <div class="ielts-field">
         <label class="ielts-label" for="ielts-general-raw">Correct answers <small>out of 40</small></label>

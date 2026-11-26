@@ -3821,3 +3821,15 @@ h1 + .byline { margin-top: 10px; }
 .author-box-links { margin: 0; font-size: 14px; }
 .author-box-links a { color: var(--teal); text-decoration: underline; text-underline-offset: 2px; margin-right: 14px; }
 @media (max-width: 480px) { .author-box { flex-direction: column; } }
+
+/* ---------- Mobile order for CGPA calculator pages ----------
+   1. CGPA Calculator (semesters/courses)
+   2. Overall CGPA (result card)
+   3. Target CGPA, then everything else.
+   `.page-tool .calc-sidebar{display:block}` was overriding `display:contents`,
+   which kept the result card above the calculator on mobile. */
+@media (max-width: 860px) {
+  .page-tool .calc-sidebar { display: contents; }
+  .page-tool .calc-main-panel { order: 1; }
+  .page-tool .card.result-card { order: 2; margin: 0; }
+}

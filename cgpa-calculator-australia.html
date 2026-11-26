@@ -25,9 +25,9 @@
  <meta name="twitter:image:alt" content="Australian GPA formula on the 7-point scale" />
  <link rel="icon" type="image/webp" href="cgpa-calculator-logo.webp" />
   <link rel="preload" href="fonts/inter-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin />
-  <link rel="stylesheet" href="style.css?v=20261126a" />
+  <link rel="stylesheet" href="style.css?v=20261126b" />
  <script defer src="nav.js?v=20261008b"></script>
- <script defer src="calculator-core.js?v=20261021a"></script>
+ <script defer src="calculator-core.js?v=20261126b"></script>
  <script defer src="scale-australian.js?v=20261020a"></script>
  <script type="application/ld+json">{
  "@context": "https://schema.org",
@@ -375,21 +375,6 @@
 
  <h1>CGPA Calculator Australia for Your 7 Point GPA Results</h1>
  <div class="calc-layout">
-  <aside class="calc-sidebar">
-<div class="card result-card">
-<div class="tool-head"><h2 class="card-title">Overall CGPA</h2></div>
-<div class="cgpa-display">
-<div class="cgpa-big" id="cgpaDisplay">0.00</div>
-<div class="cgpa-bar-wrap"><div class="cgpa-bar" id="cgpaBar"></div></div>
-<div class="cgpa-grade-label" id="cgpaGradeLabel">–</div>
-</div>
-<div class="stat-row">
-<div class="stat-box"><span class="stat-label">Total Credits</span><span class="stat-val" id="totalCredits">0</span></div>
-<div class="stat-box"><span class="stat-label">Semesters</span><span class="stat-val" id="totalSemesters">1</span></div>
-</div>
-</div>
-
-</aside>
   <div class="calc-main-panel">
 <div class="calculator-section">
 <div class="section-header tool-head">
@@ -400,6 +385,25 @@
 <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
 Add Semester
 </button>
+
+    <button type="button" class="btn-primary btn-calc-cgpa" id="calculateCgpaBtn">
+     <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="2" width="16" height="20" rx="2"/><line x1="8" y1="6" x2="16" y2="6"/><line x1="8" y1="11" x2="8.01" y2="11"/><line x1="12" y1="11" x2="12.01" y2="11"/><line x1="16" y1="11" x2="16.01" y2="11"/><line x1="8" y1="15" x2="8.01" y2="15"/><line x1="12" y1="15" x2="12.01" y2="15"/><line x1="16" y1="15" x2="16.01" y2="15"/></svg>
+     Calculate CGPA
+    </button>
+    <div class="cgpa-result-panel" id="cgpaResultPanel" hidden aria-live="polite">
+     <div class="crp-main">
+      <span class="crp-label">Overall CGPA</span>
+      <div class="cgpa-big" id="cgpaDisplay">0.00</div>
+     </div>
+     <div class="crp-mid">
+      <div class="cgpa-bar-wrap"><div class="cgpa-bar" id="cgpaBar"></div></div>
+      <div class="cgpa-grade-label" id="cgpaGradeLabel">–</div>
+     </div>
+     <div class="stat-row">
+      <div class="stat-box"><span class="stat-label">Total Credits</span><span class="stat-val" id="totalCredits">0</span></div>
+      <div class="stat-box"><span class="stat-label">Semesters</span><span class="stat-val" id="totalSemesters">1</span></div>
+     </div>
+    </div>
 </div>
 </div>
  </div>

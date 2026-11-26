@@ -275,8 +275,9 @@ function computeOverallTotals() {
   return { weightedSum, totalCredits };
 }
 
+// Live part: per-semester SGPA, retake dimming and missing-grade hints.
+// The overall CGPA itself is only calculated when the user presses Calculate.
 function recalcAll() {
-  const max = getScaleMax();
   const semesters = document.querySelectorAll(".semester-box");
   semesters.forEach((semBox) => {
     const semId = parseInt(semBox.dataset.semId);
@@ -286,29 +287,53 @@ function recalcAll() {
     if (sgpaEl) sgpaEl.textContent = sgpa.toFixed(2);
   });
   updateMissingGradeUI();
+  // Inputs changed after a result was shown: hide it so a stale CGPA is never displayed.
+  hideCgpaResult();
+}
+
+function hideCgpaResult() {
+  const panel = document.getElementById("cgpaResultPanel");
+  if (panel && !panel.hidden) {
+    panel.hidden = true;
+    panel.classList.remove("is-visible");
+  }
+}
+
+// Runs when the user presses "Calculate CGPA".
+function calculateOverall() {
+  const max = getScaleMax();
+  const semesters = document.querySelectorAll(".semester-box");
+  updateMissingGradeUI();
   const { weightedSum, totalCredits } = computeOverallTotals();
-  const cgpa = totalCredits > 0 ? weightedSum / totalCredits : 0;
-  const gradeLabel = cgpa > 0 ? getCGPAGrade(cgpa) : "–";
-  animateValue(document.getElementById("cgpaDisplay"), parseFloat(document.getElementById("cgpaDisplay").textContent) || 0, cgpa, 400);
+  if (!(totalCredits > 0)) {
+    hideCgpaResult();
+    showToast("Add at least one course with credits and a grade first.");
+    return;
+  }
+  const cgpa = weightedSum / totalCredits;
+  const gradeLabel = getCGPAGrade(cgpa);
+  const panel = document.getElementById("cgpaResultPanel");
+  const displayEl = document.getElementById("cgpaDisplay");
+  const wasHidden = panel.hidden;
+  panel.hidden = false;
+  panel.classList.remove("is-visible");
+  void panel.offsetWidth; // restart the entrance animation
+  panel.classList.add("is-visible");
+  animateValue(displayEl, wasHidden ? 0 : (parseFloat(displayEl.textContent) || 0), cgpa, 400);
   document.getElementById("totalCredits").textContent = totalCredits.toFixed(1);
   document.getElementById("totalSemesters").textContent = semesters.length;
   document.getElementById("cgpaGradeLabel").textContent = gradeLabel;
-  document.getElementById("cgpaBar").style.width = (cgpa / max * 100) + "%";
-  document.getElementById("stickyCGPA").textContent = cgpa.toFixed(2);
-  document.getElementById("stickyCredits").textContent = totalCredits.toFixed(1);
-  document.getElementById("stickySemesters").textContent = semesters.length;
-  document.getElementById("stickyGrade").textContent = gradeLabel;
-  // Auto-fill Current CGPA unless the user is typing in it
-  const _currentCGPAEl = document.getElementById("currentCGPA");
-  if (document.activeElement !== _currentCGPAEl) {
-    _currentCGPAEl.value = cgpa > 0 ? cgpa.toFixed(2) : "";
-  }
-  // Completed Credits auto-fills from the course table but stays editable, so a
-  // hand-typed Current CGPA can be matched with its real credits.
-  const _completedCreditsEl = document.getElementById("completedCredits");
-  if (_completedCreditsEl && document.activeElement !== _completedCreditsEl) {
-    _completedCreditsEl.value = totalCredits > 0 ? totalCredits.toFixed(1) : "";
-  }
+  document.getElementById("cgpaBar").style.width = Math.min(cgpa / max * 100, 100) + "%";
+  const setText = (id, v) => { const el = document.getElementById(id); if (el) el.textContent = v; };
+  setText("stickyCGPA", cgpa.toFixed(2));
+  setText("stickyCredits", totalCredits.toFixed(1));
+  setText("stickySemesters", semesters.length);
+  setText("stickyGrade", gradeLabel);
+  // Auto-fill the Target CGPA card (both fields stay editable afterwards).
+  const currentEl = document.getElementById("currentCGPA");
+  if (currentEl) currentEl.value = cgpa.toFixed(2);
+  const creditsEl = document.getElementById("completedCredits");
+  if (creditsEl) creditsEl.value = totalCredits.toFixed(1);
   calcTarget();
 }
 
@@ -317,7 +342,7 @@ function calcTarget() {
   const completedCreditsEl = document.getElementById("completedCredits");
   const earnedCredits = completedCreditsEl ?
     (parseFloat(completedCreditsEl.value) || 0) :
-    (parseFloat(document.getElementById("totalCredits").textContent) || 0);
+    (computeOverallTotals().totalCredits || 0);
   const currentCGPA = parseFloat(document.getElementById("currentCGPA").value) || 0;
   const targetCGPA = parseFloat(document.getElementById("targetCGPA").value) || 0;
   const remainCredits = parseFloat(document.getElementById("remainingCredits").value) || 0;
@@ -460,8 +485,8 @@ function downloadReport() {
   const { weightedSum: _weightedSum, totalCredits: _totalCreditsCalc } = computeOverallTotals();
   const _cgpaExact = _totalCreditsCalc > 0 ? _weightedSum / _totalCreditsCalc : 0;
   const cgpa = _cgpaExact.toFixed(2);
-  const credits = document.getElementById("totalCredits").textContent;
-  const semesters = document.getElementById("totalSemesters").textContent;
+  const credits = _totalCreditsCalc.toFixed(1);
+  const semesters = String(document.querySelectorAll(".semester-box").length);
   const grade = getCGPAGrade(parseFloat(cgpa));
   const scaleName = getScaleLabelFull(currentScale);
   const date = new Date().toLocaleDateString("en-US", {
@@ -544,6 +569,7 @@ function initCalculator() {
   document.getElementById("currentCGPA").addEventListener("input", calcTarget);
   const completedCreditsEl = document.getElementById("completedCredits");
   if (completedCreditsEl) completedCreditsEl.addEventListener("input", calcTarget);
+  document.getElementById("calculateCgpaBtn").addEventListener("click", calculateOverall);
   document.getElementById("downloadReportBtn").addEventListener("click", downloadReport);
   const stickyBar = document.getElementById("stickyBar");
   const calcSection = document.querySelector(".calculator-section");

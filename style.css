@@ -453,15 +453,10 @@ ol {
 
 .calc-layout {
   display: grid;
-  grid-template-columns: 38% 1fr;
+  grid-template-columns: minmax(0, 1fr);
   gap: 18px;
   align-items: start;
   width: 100%;
-  min-width: 0}
-
-.calc-sidebar {
-  position: sticky;
-  top: calc(var(--header-h) + var(--sp-xl));
   min-width: 0}
 
 .calc-main-panel {
@@ -2684,10 +2679,6 @@ tbody tr:hover {
     grid-template-columns: 1fr;
     width: 100%}
 
-  .calc-sidebar {
-    position: static;
-    width: 100%;
-    display: contents}
 
   
 
@@ -2702,8 +2693,6 @@ tbody tr:hover {
   .calc-main-panel {
     order: 1}
 
-  .result-card {
-    order: 2}
 
   
 }
@@ -3447,16 +3436,11 @@ input, select, textarea { font-family: var(--font); font-size: var(--fs-input); 
 /* Calculator layout */
 .calc-layout { gap: var(--sp-xl); }
 .page-tool .calc-layout { align-items: stretch; }
-.page-tool .calc-sidebar { position: static; display: block; }
 .page-tool .card.target-card-standalone, .page-tool .sgpa-section { margin-top: var(--sp-xl); }
 .page-tool .gpa-converter-grid { gap: var(--sp-xl); margin-top: var(--sp-xl); align-items: start; }
 .page-tool .converter-card { margin-top: var(--sp-xl); }
 .page-tool .grade-panel, .page-tool .grade-result-panel, .page-tool .grade-prediction-panel { margin-top: var(--sp-xl); }
 .page-tool .gpa-fields { gap: var(--sp-lg); }
-@media (min-width: 861px) {
-  .page-tool .card.result-card { position: sticky; top: calc(var(--header-h) + var(--sp-xl)); height: 100%; max-height: 480px; margin: 0; display: flex; flex-direction: column; }
-  .page-tool .result-card .cgpa-display { flex: 1; display: flex; flex-direction: column; justify-content: center; padding: var(--sp-sm) 0; }
-}
 .page-tool .semester-box { margin-bottom: var(--sp-md); }
 .page-tool .semester-box > .btn-add-course { width: calc(100% - 24px); margin: var(--sp-sm) var(--sp-md) var(--sp-md); }
 .page-tool .courses-container { padding: var(--sp-md) var(--sp-md) 0; }
@@ -3468,7 +3452,6 @@ input, select, textarea { font-family: var(--font); font-size: var(--fs-input); 
 /* Result display */
 .cgpa-display { text-align: center; }
 .cgpa-big { font-size: var(--fs-calc-result); font-weight: var(--fw-bold); color: var(--text-1); letter-spacing: -0.03em; line-height: 1; }
-.page-tool .result-card .cgpa-big { color: var(--text-1); }
 .cgpa-bar-wrap { height: 4px; background: var(--border); }
 .cgpa-bar { background: var(--accent); }
 .cgpa-grade-label { font-size: var(--fs-small); font-weight: var(--fw-medium); letter-spacing: 0; color: var(--accent); }
@@ -3755,17 +3738,6 @@ h1 + .byline { margin-top: 10px; }
 .author-box-links a { color: var(--teal); text-decoration: underline; text-underline-offset: 2px; margin-right: 14px; }
 @media (max-width: 480px) { .author-box { flex-direction: column; } }
 
-/* ---------- Mobile order for CGPA calculator pages ----------
-   1. CGPA Calculator (semesters/courses)
-   2. Overall CGPA (result card)
-   3. Target CGPA, then everything else.
-   `.page-tool .calc-sidebar{display:block}` was overriding `display:contents`,
-   which kept the result card above the calculator on mobile. */
-@media (max-width: 860px) {
-  .page-tool .calc-sidebar { display: contents; }
-  .page-tool .calc-main-panel { order: 1; }
-  .page-tool .card.result-card { order: 2; margin: 0; }
-}
 
 /* ---------- Mobile course rows: Course name | Credits | Grade on ONE line (40/30/30) ---------- */
 @media (max-width: 768px) {
@@ -3830,4 +3802,34 @@ h1 + .byline { margin-top: 10px; }
   .semester-sgpa-wrap { flex-shrink: 0; padding: 2px 9px; }
   .btn-delete-semester { width: 34px; height: 34px; flex-shrink: 0; }
   .btn-delete-semester svg { width: 16px; height: 16px; }
+}
+
+
+/* ---------- Calculate button + result panel (inside the CGPA Calculator card) ---------- */
+.btn-calc-cgpa { margin-top: var(--sp-lg); }
+.cgpa-result-panel {
+  margin-top: var(--sp-lg);
+  display: grid;
+  grid-template-columns: 1.1fr 1.4fr 1fr;
+  align-items: center;
+  gap: var(--sp-2xl);
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-card);
+  padding: var(--sp-xl) var(--sp-2xl);
+}
+.cgpa-result-panel[hidden] { display: none; }
+.cgpa-result-panel.is-visible { animation: crpIn .35s ease both; }
+@keyframes crpIn { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+.cgpa-result-panel .crp-main { text-align: center; }
+.cgpa-result-panel .crp-label { display: block; margin-bottom: 6px; font-size: var(--fs-caption); font-weight: var(--fw-medium); letter-spacing: .06em; text-transform: uppercase; color: var(--text-2); }
+.cgpa-result-panel .cgpa-big { font-size: 64px; line-height: 1; }
+.cgpa-result-panel .cgpa-bar-wrap { height: 6px; border-radius: 99px; overflow: hidden; margin-bottom: var(--sp-sm); background: var(--border); }
+.cgpa-result-panel .cgpa-bar { height: 100%; width: 0; border-radius: 99px; background: var(--accent); transition: width .5s ease; }
+.cgpa-result-panel .cgpa-grade-label { text-align: center; }
+.cgpa-result-panel .stat-row { border-top: 0; padding-top: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin: 0; }
+.cgpa-result-panel .stat-box { display: flex; flex-direction: column; align-items: center; gap: 4px; padding: 12px; text-align: center; }
+@media (max-width: 860px) {
+  .cgpa-result-panel { grid-template-columns: 1fr; gap: var(--sp-lg); padding: var(--sp-lg); }
+  .cgpa-result-panel .cgpa-big { font-size: 52px; }
 }

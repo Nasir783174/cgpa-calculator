@@ -3814,3 +3814,20 @@ h1 + .byline { margin-top: 10px; }
   .btn-delete-course::after { content: none; }
   .btn-delete-course svg { width: 12px; height: 12px; }
 }
+
+/* ---------- Mobile semester header: Semester 1 | SGPA | delete icon on ONE line ---------- */
+@media (max-width: 768px) {
+  .semester-header,
+  .page-tool .semester-header {
+    flex-wrap: nowrap;
+    align-items: center;
+    gap: 8px;
+    padding: 6px 10px;
+  }
+  .semester-title-wrap { flex: 1 1 auto; min-width: 0; }
+  .semester-num { font-size: 13px; overflow: hidden; text-overflow: ellipsis; }
+  .semester-right-wrap { flex: 0 0 auto; gap: 4px; justify-content: flex-end; }
+  .semester-sgpa-wrap { flex-shrink: 0; padding: 2px 9px; }
+  .btn-delete-semester { width: 34px; height: 34px; flex-shrink: 0; }
+  .btn-delete-semester svg { width: 16px; height: 16px; }
+}

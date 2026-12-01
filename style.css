@@ -126,7 +126,7 @@
   --sp-2xl: 32px;
   --sp-3xl: 48px;
   --sp-6xl: 80px;
-  --section-space: 80px;
+  --section-space: 48px;
   --container-main: 1200px;
 
   /* ---- Elevation (used sparingly; borders do most of the work) ---- */
@@ -154,7 +154,7 @@
     --fs-body: 15px; --fs-body-lg: 17px;
     --fs-small: 13px;
     --fs-calc-result: 44px;
-    --section-space: 48px;
+    --section-space: 32px;
     --sp-6xl: 48px;
   }
 }
@@ -1455,7 +1455,7 @@ tbody tr:hover {
   display: inline-flex;
   align-items: center;
   gap: 5px;
-  margin-top: 36px;
+  margin-top: 24px;
   padding: 10px 18px;
   border: 1.5px solid var(--border);
   border-radius: var(--radius);
@@ -3305,7 +3305,7 @@ a { color: inherit; }
 /* ---------- Page frame + headings ---------- */
 .main-content, .tool-page-wrap, .grade-calc-wrap, .blog-page-wrap, .hub-wrap {
   max-width: var(--container-main);
-  padding: var(--sp-3xl) var(--sp-xl) var(--section-space);
+  padding: var(--sp-3xl) var(--sp-xl) var(--sp-xl);
 }
 .main-content > h1, .tool-page-wrap > h1, .grade-calc-wrap > h1 {
   font-size: var(--fs-h1); font-weight: var(--fw-bold); line-height: var(--lh-h1);
@@ -3637,7 +3637,7 @@ tbody tr:hover, .page-tool tbody tr:hover { background: var(--bg); }
 [lang="bn"] body, [lang="bn"] h1, [lang="bn"] h2, [lang="bn"] h3 { line-height: 1.4; }
 
 /* ---------- Footer ---------- */
-.footer { background: var(--bg); border-top: 1px solid var(--border); margin-top: var(--section-space); }
+.footer { background: var(--bg); border-top: 1px solid var(--border); margin-top: var(--sp-xl); }
 .footer-inner { padding: var(--sp-3xl) var(--sp-xl); }
 .footer-logo { font-family: var(--font); font-weight: var(--fw-semibold); font-size: var(--fs-h6); }
 .footer-author { font-size: var(--fs-body); font-weight: var(--fw-semibold); }
@@ -3654,9 +3654,10 @@ tbody tr:hover, .page-tool tbody tr:hover { background: var(--bg); }
   * { animation-duration: .01ms !important; transition-duration: .01ms !important; scroll-behavior: auto !important; }
 }
 
-/* ---------- Mobile spacing (section spacing: 48px) ---------- */
+/* ---------- Mobile spacing (section spacing: 32px) ---------- */
 @media (max-width: 640px) {
-  .main-content, .tool-page-wrap, .grade-calc-wrap, .blog-page-wrap, .hub-wrap { padding: var(--sp-2xl) var(--sp-lg) var(--section-space); }
+  .main-content, .tool-page-wrap, .grade-calc-wrap, .blog-page-wrap, .hub-wrap { padding: var(--sp-2xl) var(--sp-lg) var(--sp-lg); }
+  .footer { margin-top: var(--sp-lg); }
   .page-home .main-content { padding-top: var(--sp-xl); }
   .seo-section { margin-top: var(--section-space); }
   .faq-question { padding: var(--sp-md) var(--sp-lg); }
@@ -3664,7 +3665,7 @@ tbody tr:hover, .page-tool tbody tr:hover { background: var(--bg); }
   .page-intro, .hero-sub { font-size: var(--fs-body-lg); }
 }
 
-/* Section rhythm: 80px desktop / 48px mobile between page sections */
+/* Section rhythm: 48px desktop / 32px mobile between page sections */
 .main-content > section, .tool-page-wrap > section, .grade-calc-wrap > section, .blog-page-wrap > section { margin-top: var(--section-space); }
 .main-content > section.calc-hero-band:first-of-type { margin-top: 0; }
 

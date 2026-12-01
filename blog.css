@@ -1,7 +1,7 @@
 .blog-page-wrap {
   max-width: var(--container-main);
   margin: 0 auto;
-  padding: var(--sp-2xl) var(--sp-xl) var(--sp-6xl)}
+  padding: var(--sp-2xl) var(--sp-xl) var(--sp-xl)}
 
 .blog-page-wrap .breadcrumb {
   max-width: var(--container-main);
@@ -11,7 +11,7 @@
 
 @media(max-width:600px) {
   .blog-page-wrap {
-    padding: 14px 12px 60px;
+    padding: 14px 12px 16px;
     width: 100%;
     box-sizing: border-box}
 }

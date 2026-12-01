@@ -3723,7 +3723,7 @@ input:-webkit-autofill, select:-webkit-autofill, textarea:-webkit-autofill {
   .sticky-bar-inner { position: absolute; left: 0; right: 0; top: 0; background: rgba(255,255,255,.97); backdrop-filter: blur(12px); border-bottom: 1px solid var(--border); }
 }
 
-/* ---- Author byline + author box (added for E-E-A-T / AdSense review) ---- */
+/* ---- Author byline + author box ---- */
 .byline { display: block; font-size: 13px; line-height: 1.6; color: var(--text-2); margin: 6px 0 22px; }
 .byline a { color: var(--teal); text-decoration: underline; text-underline-offset: 2px; }
 .byline time { white-space: nowrap; }
@@ -3833,65 +3833,3 @@ h1 + .byline { margin-top: 10px; }
   .cgpa-result-panel { grid-template-columns: 1fr; gap: var(--sp-lg); padding: var(--sp-lg); }
   .cgpa-result-panel .cgpa-big { font-size: 52px; }
 }
-
-/* =====================================================================
-   GOOGLE ADSENSE AD SLOTS
-   Markup:  <div class="ad-slot ad-slot--{horizontal|article|square|vertical}">
-              <span class="ad-label">Advertisement</span><ins class="adsbygoogle">…</ins>
-            </div>
-   - Placed only between content sections, never inside calculators/forms,
-     menus, FAQ accordions or tables, and never directly under the header.
-   - Generous spacing keeps ads clearly separate from buttons and inputs
-     (avoids accidental clicks).
-   - Reserved min-height prevents layout shift while the ad loads.
-   - The slot hides itself completely when Google returns no ad (unfilled).
-   ===================================================================== */
-.ad-slot {
-  display: block;
-  clear: both;
-  position: relative;
-  width: 100%;
-  max-width: 100%;
-  margin: 48px auto;
-  padding: 0;
-  text-align: center;
-  overflow: hidden;
-  line-height: 1;
-}
-.ad-slot .ad-label {
-  display: block;
-  margin: 0 0 6px;
-  font-size: 11px;
-  font-weight: 500;
-  line-height: 1;
-  letter-spacing: .08em;
-  text-transform: uppercase;
-  color: var(--text-2, #5b6a70);
-  text-align: center;
-}
-.ad-slot ins.adsbygoogle {
-  display: block;
-  width: 100%;
-  max-width: 100%;
-  margin: 0 auto;
-  text-decoration: none;
-}
-/* Horizontal banner: full column width */
-.ad-slot--horizontal { min-height: 120px; }
-/* In-article (fluid): sits between paragraphs / sections */
-.ad-slot--article    { min-height: 160px; }
-/* Square / rectangle: kept narrow so Google serves a square-type creative */
-.ad-slot--square     { max-width: 336px; min-height: 300px; }
-/* Vertical / skyscraper: kept narrow so Google serves a tall creative */
-.ad-slot--vertical   { max-width: 300px; min-height: 320px; }
-
-/* No ad returned: remove the label and the reserved space completely */
-.ad-slot:has(> ins.adsbygoogle[data-ad-status="unfilled"]) { display: none !important; }
-.ad-slot ins.adsbygoogle[data-ad-status="unfilled"]        { display: none !important; }
-
-@media (max-width: 600px) {
-  .ad-slot { margin: 40px auto; }
-  .ad-slot--horizontal { min-height: 100px; }
-  .ad-slot--article    { min-height: 140px; }
-}
-@media print { .ad-slot { display: none !important; } }

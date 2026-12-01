@@ -3,6 +3,7 @@
 <head>
  <meta charset="UTF-8" />
  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+ <meta name="theme-color" content="#FFFFFF" />
  <title>CGPA Calculator Nigeria for University Grades on 5.0 Scale</title>
  <link rel="canonical" href="https://cgpacalculator.dev/cgpa-calculator-nigeria" />
  <meta name="description" content="Use the CGPA Calculator Nigeria to find your average on the 5.0 scale. Enter course grades and credit units, compare semesters and plan your next GPA." />
@@ -22,6 +23,8 @@
  <meta name="twitter:image" content="https://cgpacalculator.dev/cgpa-calculator-nigeria.webp" />
  <meta name="twitter:image:alt" content="Nigerian CGPA formula on the 5.0 scale: sum of grade point times credit unit, divided by sum of credit units" />
  <link rel="icon" type="image/webp" href="cgpa-calculator-logo.webp" />
+  <link rel="preload" href="fonts/inter-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="style.css?v=20261126b" />
  <script defer src="nav.js?v=20261008b"></script>
  <script defer src="calculator-core.js?v=20261126b"></script>
  <script defer src="scale-nigerian.js?v=20261006b"></script>
@@ -299,6 +302,9 @@
  <meta name="google-site-verification" content="euvaC8yQmQ0gEXwuGFXI_nS4S3VFbsI_gxWL7Fpsbpg" />
  <meta name="msvalidate.01" content="71C0921EC3367979D0DF5595EA15F657" />
  <script src="analytics.js?v=20261122b" defer></script>
+ <meta name="google-adsense-account" content="ca-pub-6876242336772693" />
+ <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6876242336772693"
+     crossorigin="anonymous"></script>
  
  
 </head>
@@ -359,6 +365,18 @@
 </div>
 
 <main class="main-content" id="calculator">
+ <!-- ad placement -->
+ <div class="ad-top" style="margin:0 0 20px;text-align:center;overflow:hidden">
+  <ins class="adsbygoogle"
+     style="display:block"
+     data-ad-client="ca-pub-6876242336772693"
+     data-ad-slot="7888840011"
+     data-ad-format="auto"
+     data-full-width-responsive="true"></ins>
+  <script>
+     (adsbygoogle = window.adsbygoogle || []).push({});
+  </script>
+ </div>
 
  <nav class="breadcrumb" aria-label="Breadcrumb">
   <a href="https://cgpacalculator.dev/">Home</a>
@@ -426,7 +444,7 @@ Download Report
 <div class="sgpa-table-header"><span>Semester</span><span>SGPA</span><span></span></div>
 <div id="sgpaRowsContainer"><div class="sgpa-row" data-prerender inert data-row-id="1"><input type="text" class="sgpa-sem-name" placeholder="Semester 1" value="Semester 1"><input type="number" class="sgpa-val-input" placeholder="SGPA" min="0" max="5" step="0.01"><input type="number" class="sgpa-credit-input" placeholder="Credits" min="1" step="1" title="Total credits for this semester"><button class="btn-delete-sgpa" title="Remove row"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg></button></div></div>
 </div>
-<p id="sgpaMissingCreditWarning" role="alert" style="display:none"></p>
+<p id="sgpaMissingCreditWarning" role="alert" style="display:none;font-size:12.5px;color:#12242B;background:#F7F4EE;border:1px solid rgba(18,36,43,.18);border-radius:8px;padding:8px 12px;margin:0 0 10px;line-height:1.6;font-weight:600;"></p>
 <button class="btn-add-row" id="addSGPARow">
 <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
 Add Row
@@ -476,20 +494,20 @@ Add Row
   </div></div>
   <div class="seo-content-card">
    <p>Most Nigerian universities convert a course score into a letter grade, and each letter carries a grade point from 0 to 5. The usual boundaries are below.</p>
-   <div class="content-table-wrap">
-    <table class="content-table">
-     <thead><tr><th>Letter Grade</th><th>Score (%)</th><th>Grade Point</th></tr></thead>
+   <div class="content-table-wrap" style="overflow-x:auto;margin-top:18px;">
+    <table class="content-table" style="width:100%;border-collapse:collapse;font-size:14px;">
+     <thead><tr style="background:var(--surface-2);"><th style="padding:10px 14px;text-align:left;border-bottom:1px solid var(--border);">Letter Grade</th><th style="padding:10px 14px;text-align:left;border-bottom:1px solid var(--border);">Score (%)</th><th style="padding:10px 14px;text-align:left;border-bottom:1px solid var(--border);">Grade Point</th></tr></thead>
      <tbody>
-      <tr><td>A</td><td>70 - 100</td><td>5.00</td></tr>
-      <tr><td>B</td><td>60 - 69</td><td>4.00</td></tr>
-      <tr><td>C</td><td>50 - 59</td><td>3.00</td></tr>
-      <tr><td>D</td><td>45 - 49</td><td>2.00</td></tr>
-      <tr><td>E</td><td>40 - 44</td><td>1.00</td></tr>
-      <tr><td>F</td><td>Below 40</td><td>0.00</td></tr>
+      <tr><td style="padding:9px 14px;border-bottom:1px solid var(--border);">A</td><td style="padding:9px 14px;border-bottom:1px solid var(--border);">70 - 100</td><td style="padding:9px 14px;border-bottom:1px solid var(--border);">5.00</td></tr>
+      <tr><td style="padding:9px 14px;border-bottom:1px solid var(--border);">B</td><td style="padding:9px 14px;border-bottom:1px solid var(--border);">60 - 69</td><td style="padding:9px 14px;border-bottom:1px solid var(--border);">4.00</td></tr>
+      <tr><td style="padding:9px 14px;border-bottom:1px solid var(--border);">C</td><td style="padding:9px 14px;border-bottom:1px solid var(--border);">50 - 59</td><td style="padding:9px 14px;border-bottom:1px solid var(--border);">3.00</td></tr>
+      <tr><td style="padding:9px 14px;border-bottom:1px solid var(--border);">D</td><td style="padding:9px 14px;border-bottom:1px solid var(--border);">45 - 49</td><td style="padding:9px 14px;border-bottom:1px solid var(--border);">2.00</td></tr>
+      <tr><td style="padding:9px 14px;border-bottom:1px solid var(--border);">E</td><td style="padding:9px 14px;border-bottom:1px solid var(--border);">40 - 44</td><td style="padding:9px 14px;border-bottom:1px solid var(--border);">1.00</td></tr>
+      <tr><td style="padding:9px 14px;">F</td><td style="padding:9px 14px;">Below 40</td><td style="padding:9px 14px;">0.00</td></tr>
      </tbody>
     </table>
    </div>
-   <p>Some universities set a different lowest pass mark or score range for an E, so confirm the boundaries in your institution's grading regulations. Polytechnics and monotechnics generally use a 4.0 scale, which this calculator does not cover.</p>
+   <p style="margin-top:14px;">Some universities set a different lowest pass mark or score range for an E, so confirm the boundaries in your institution's grading regulations. Polytechnics and monotechnics generally use a 4.0 scale, which this calculator does not cover.</p>
   </div>
  </section>
 
@@ -499,13 +517,13 @@ Add Row
    <h2 class="section-title">Nigerian CGPA Formula</h2>
   </div></div>
   <div class="seo-content-card">
-   <figure>
-    <img src="cgpa-calculator-nigeria.webp" alt="CGPA calculator Nigeria 5.0 scale formula" width="1112" height="625" loading="lazy" />
+   <figure style="margin:0 0 24px;text-align:center;">
+    <img src="cgpa-calculator-nigeria.webp" alt="CGPA calculator Nigeria 5.0 scale formula" width="1112" height="625" loading="lazy" style="max-width:100%;height:auto;border-radius:10px;" />
    </figure>
    <p>Start with the quality points for each course:</p>
-   <div>Quality Points (QP) = Grade Point (GP) × Credit Unit (CU)</div>
+   <div style="background:var(--surface-2);border:1px solid var(--border);border-radius:10px;padding:16px 22px;margin:16px 0;font-size:15px;font-weight:600;text-align:center;color:var(--text-1);">Quality Points (QP) = Grade Point (GP) × Credit Unit (CU)</div>
    <p>Add the quality points of all courses to get TQP, and add the credit units to get TCU. Then divide:</p>
-   <div>GPA or CGPA = Total Quality Points (TQP) ÷ Total Credit Units (TCU)</div>
+   <div style="background:var(--surface-2);border:1px solid var(--border);border-radius:10px;padding:16px 22px;margin:16px 0;font-size:15px;font-weight:600;text-align:center;color:var(--accent);">GPA or CGPA = Total Quality Points (TQP) ÷ Total Credit Units (TCU)</div>
    <p>For a semester GPA, use only that semester's courses. For CGPA, use the totals from all semesters together. A 3-unit course with an A gives 5 × 3 = 15 quality points, and a 3-unit course with a C gives 3 × 3 = 9. Courses with more credit units move your result further. See the <a href="https://cgpacalculator.dev/how-to-calculate-cgpa">full guide on how to calculate CGPA</a> for other grading scales.</p>
   </div>
  </section>
@@ -516,21 +534,21 @@ Add Row
    <h2 class="section-title">CGPA Calculation Examples</h2>
   </div></div>
   <div class="seo-content-card">
-   <h3>One semester (GPA)</h3>
-   <div class="content-table-wrap">
-    <table class="content-table">
-     <thead><tr><th>Course</th><th>Credit Unit</th><th>Grade</th><th>Grade Point</th><th>Quality Point</th></tr></thead>
+   <h3 style="margin-top:0;">One semester (GPA)</h3>
+   <div class="content-table-wrap" style="overflow-x:auto;margin-top:18px;">
+    <table class="content-table" style="width:100%;border-collapse:collapse;font-size:14px;">
+     <thead><tr style="background:var(--surface-2);"><th style="padding:10px 14px;text-align:left;border-bottom:1px solid var(--border);">Course</th><th style="padding:10px 14px;text-align:left;border-bottom:1px solid var(--border);">Credit Unit</th><th style="padding:10px 14px;text-align:left;border-bottom:1px solid var(--border);">Grade</th><th style="padding:10px 14px;text-align:left;border-bottom:1px solid var(--border);">Grade Point</th><th style="padding:10px 14px;text-align:left;border-bottom:1px solid var(--border);">Quality Point</th></tr></thead>
      <tbody>
-      <tr><td>GST 111</td><td>2</td><td>A</td><td>5</td><td>10</td></tr>
-      <tr><td>MTH 111</td><td>3</td><td>B</td><td>4</td><td>12</td></tr>
-      <tr><td>CSC 111</td><td>3</td><td>A</td><td>5</td><td>15</td></tr>
-      <tr><td>PHY 111</td><td>2</td><td>C</td><td>3</td><td>6</td></tr>
-      <tr><td>CHM 111</td><td>3</td><td>B</td><td>4</td><td>12</td></tr>
-      <tr><td>Total</td><td>13</td><td>-</td><td>-</td><td>55</td></tr>
+      <tr><td style="padding:9px 14px;border-bottom:1px solid var(--border);">GST 111</td><td style="padding:9px 14px;border-bottom:1px solid var(--border);">2</td><td style="padding:9px 14px;border-bottom:1px solid var(--border);">A</td><td style="padding:9px 14px;border-bottom:1px solid var(--border);">5</td><td style="padding:9px 14px;border-bottom:1px solid var(--border);">10</td></tr>
+      <tr><td style="padding:9px 14px;border-bottom:1px solid var(--border);">MTH 111</td><td style="padding:9px 14px;border-bottom:1px solid var(--border);">3</td><td style="padding:9px 14px;border-bottom:1px solid var(--border);">B</td><td style="padding:9px 14px;border-bottom:1px solid var(--border);">4</td><td style="padding:9px 14px;border-bottom:1px solid var(--border);">12</td></tr>
+      <tr><td style="padding:9px 14px;border-bottom:1px solid var(--border);">CSC 111</td><td style="padding:9px 14px;border-bottom:1px solid var(--border);">3</td><td style="padding:9px 14px;border-bottom:1px solid var(--border);">A</td><td style="padding:9px 14px;border-bottom:1px solid var(--border);">5</td><td style="padding:9px 14px;border-bottom:1px solid var(--border);">15</td></tr>
+      <tr><td style="padding:9px 14px;border-bottom:1px solid var(--border);">PHY 111</td><td style="padding:9px 14px;border-bottom:1px solid var(--border);">2</td><td style="padding:9px 14px;border-bottom:1px solid var(--border);">C</td><td style="padding:9px 14px;border-bottom:1px solid var(--border);">3</td><td style="padding:9px 14px;border-bottom:1px solid var(--border);">6</td></tr>
+      <tr><td style="padding:9px 14px;border-bottom:1px solid var(--border);">CHM 111</td><td style="padding:9px 14px;border-bottom:1px solid var(--border);">3</td><td style="padding:9px 14px;border-bottom:1px solid var(--border);">B</td><td style="padding:9px 14px;border-bottom:1px solid var(--border);">4</td><td style="padding:9px 14px;border-bottom:1px solid var(--border);">12</td></tr>
+      <tr style="font-weight:600;background:var(--surface-2);"><td style="padding:9px 14px;">Total</td><td style="padding:9px 14px;">13</td><td style="padding:9px 14px;">-</td><td style="padding:9px 14px;">-</td><td style="padding:9px 14px;">55</td></tr>
      </tbody>
     </table>
    </div>
-   <p><strong>GPA = 55 ÷ 13 = 4.23</strong></p>
+   <p style="margin-top:14px;"><strong>GPA = 55 ÷ 13 = 4.23</strong></p>
    <h3>Two semesters (CGPA)</h3>
    <p>Semester 1 has 20 credit units and 80 quality points, so its GPA is 4.00. Semester 2 has 18 credit units and 63 quality points, so its GPA is 3.50.</p>
    <p><strong>CGPA = (80 + 63) ÷ (20 + 18) = 143 ÷ 38 = 3.76</strong></p>
@@ -545,7 +563,7 @@ Add Row
   </div></div>
   <div class="seo-content-card">
    <p>The Target CGPA Planner uses this formula:</p>
-   <div>Required GPA = (Target × (Completed + Remaining) - Current × Completed) ÷ Remaining</div>
+   <div style="background:var(--surface-2);border:1px solid var(--border);border-radius:10px;padding:16px 22px;margin:16px 0;font-size:15px;font-weight:600;text-align:center;color:var(--text-1);font-size:14px;">Required GPA = (Target × (Completed + Remaining) - Current × Completed) ÷ Remaining</div>
    <p><strong>Possible example.</strong> You have a CGPA of 4.30 over 80 completed credit units, and 40 credit units remain. To finish on 4.50, you need (4.50 × 120 - 4.30 × 80) ÷ 40 = 4.90 across those remaining units.</p>
    <p><strong>Not possible example.</strong> With a CGPA of 4.20 over 80 credit units and 40 left, the same target needs (540 - 336) ÷ 40 = 5.10. That is above the 5.00 maximum, so the planner shows Not Possible. A lower target would then be the realistic goal. For ways to lift your average, see <a href="https://cgpacalculator.dev/improve-cgpa">how to improve your CGPA</a>.</p>
   </div>
@@ -570,19 +588,19 @@ Add Row
   </div></div>
   <div class="seo-content-card">
    <p>Nigerian universities award the class of degree from the final CGPA. These are the bands in common use.</p>
-   <div class="content-table-wrap">
-    <table class="content-table">
-     <thead><tr><th>Class of Degree</th><th>Typical CGPA Range</th></tr></thead>
+   <div class="content-table-wrap" style="overflow-x:auto;margin-top:18px;">
+    <table class="content-table" style="width:100%;border-collapse:collapse;font-size:14px;">
+     <thead><tr style="background:var(--surface-2);"><th style="padding:10px 14px;text-align:left;border-bottom:1px solid var(--border);">Class of Degree</th><th style="padding:10px 14px;text-align:left;border-bottom:1px solid var(--border);">Typical CGPA Range</th></tr></thead>
      <tbody>
-      <tr><td>First Class Honours</td><td>4.50 - 5.00</td></tr>
-      <tr><td>Second Class Honours (Upper Division)</td><td>3.50 - 4.49</td></tr>
-      <tr><td>Second Class Honours (Lower Division)</td><td>2.40 - 3.49</td></tr>
-      <tr><td>Third Class Honours</td><td>1.50 - 2.39</td></tr>
-      <tr><td>Pass</td><td>1.00 - 1.49</td></tr>
+      <tr><td style="padding:9px 14px;border-bottom:1px solid var(--border);">First Class Honours</td><td style="padding:9px 14px;border-bottom:1px solid var(--border);">4.50 - 5.00</td></tr>
+      <tr><td style="padding:9px 14px;border-bottom:1px solid var(--border);">Second Class Honours (Upper Division)</td><td style="padding:9px 14px;border-bottom:1px solid var(--border);">3.50 - 4.49</td></tr>
+      <tr><td style="padding:9px 14px;border-bottom:1px solid var(--border);">Second Class Honours (Lower Division)</td><td style="padding:9px 14px;border-bottom:1px solid var(--border);">2.40 - 3.49</td></tr>
+      <tr><td style="padding:9px 14px;border-bottom:1px solid var(--border);">Third Class Honours</td><td style="padding:9px 14px;border-bottom:1px solid var(--border);">1.50 - 2.39</td></tr>
+      <tr><td style="padding:9px 14px;">Pass</td><td style="padding:9px 14px;">1.00 - 1.49</td></tr>
      </tbody>
     </table>
    </div>
-   <p>The label shown beside your CGPA in the calculator is a performance label, not an official class: Excellent (4.50 and above), Very Good (3.50 to 4.49), Good (3.00 to 3.49), Average (2.00 to 2.99), Pass (1.00 to 1.99) and Fail (below 1.00). Use the table above to find your class, and confirm the exact bands with your university.</p>
+   <p style="margin-top:14px;">The label shown beside your CGPA in the calculator is a performance label, not an official class: Excellent (4.50 and above), Very Good (3.50 to 4.49), Good (3.00 to 3.49), Average (2.00 to 2.99), Pass (1.00 to 1.99) and Fail (below 1.00). Use the table above to find your class, and confirm the exact bands with your university.</p>
   </div>
  </section>
 
@@ -642,7 +660,7 @@ Add Row
    <div class="info-card"><div class="info-card-name">Graduate Jobs</div><div class="info-card-formula">Set by employer</div><div class="info-card-desc">Some graduate trainee programmes and public-sector adverts name a minimum class of degree, often Second Class Upper. The job advert states the actual requirement.</div></div>
    <div class="info-card"><div class="info-card-name">Study Abroad</div><div class="info-card-formula">Set by each university</div><div class="info-card-desc">Foreign universities publish their own entry requirements for Nigerian graduates, usually as a class of degree or a CGPA on the 5.0 scale. Check the country page of the school you want.</div></div>
   </div>
-  <p class="section-note">These are general patterns, not official policy. Confirm current requirements with the school, employer or scholarship body. For more detail, see <a href="https://cgpacalculator.dev/cgpa-for-jobs">CGPA and jobs</a> and <a href="https://cgpacalculator.dev/cgpa-for-scholarships">CGPA requirements for scholarships</a>.</p>
+  <p class="section-note" style="margin-top:14px;">These are general patterns, not official policy. Confirm current requirements with the school, employer or scholarship body. For more detail, see <a href="https://cgpacalculator.dev/cgpa-for-jobs">CGPA and jobs</a> and <a href="https://cgpacalculator.dev/cgpa-for-scholarships">CGPA requirements for scholarships</a>.</p>
  </section>
 
  <!-- FAQ -->
@@ -721,8 +739,8 @@ Add Row
    <a href="https://cgpacalculator.dev/cgpa-vs-gpa" class="blog-card"><span class="blog-card-num">→</span><h3>CGPA vs GPA</h3><p>See how semester GPA and cumulative CGPA differ, with the formula and real examples.</p><span class="blog-card-arrow">Read guide →</span></a>
    <a href="https://cgpacalculator.dev/improve-cgpa" class="blog-card"><span class="blog-card-num">→</span><h3>How to Improve Your CGPA</h3><p>Ten strategies with the math behind each one, so you can see what a better grade does to your average.</p><span class="blog-card-arrow">Read guide →</span></a>
   </div>
-  <div>
-   <a class="btn-cta" href="https://cgpacalculator.dev/cgpa-information">Browse All CGPA Guides →</a>
+  <div style="text-align:center;margin-top:20px;">
+   <a class="btn-cta" href="https://cgpacalculator.dev/cgpa-information" style="width:auto;">Browse All CGPA Guides →</a>
   </div>
  </section>
 

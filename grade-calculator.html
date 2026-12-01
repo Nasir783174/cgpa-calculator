@@ -3,6 +3,7 @@
 <head>
  <meta charset="UTF-8" />
  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+ <meta name="theme-color" content="#FFFFFF" />
  <title>Grade Calculator for Course Marks and Final Exam Results</title>
  <link rel="canonical" href="https://cgpacalculator.dev/grade-calculator" />
  <meta name="description" content="Use the Grade Calculator to work out course results from marks and weights. Check your average and estimate scores needed for assessments." />
@@ -18,9 +19,14 @@
  <meta name="twitter:description" content="Use the Grade Calculator to work out course results from marks and weights. Check your average and estimate scores needed for assessments." />
  <meta name="twitter:image" content="https://cgpacalculator.dev/grade-calculator.svg" />
  <link rel="icon" type="image/webp" href="cgpa-calculator-logo.webp" />
+  <link rel="preload" href="fonts/inter-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="style.css?v=20261126b" />
  <script defer src="nav.js?v=20261008b"></script>
  <script defer src="grade-calculator.js?v=20261006b"></script>
  <script src="analytics.js?v=20261122b" defer></script>
+ <meta name="google-adsense-account" content="ca-pub-6876242336772693" />
+ <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6876242336772693"
+     crossorigin="anonymous"></script>
  
  
  <meta name="google-site-verification" content="euvaC8yQmQ0gEXwuGFXI_nS4S3VFbsI_gxWL7Fpsbpg" />
@@ -249,6 +255,18 @@
 
  <!-- MAIN CONTENT -->
  <main class="grade-calc-wrap">
+ <!-- ad placement -->
+ <div class="ad-top" style="margin:0 0 20px;text-align:center;overflow:hidden">
+  <ins class="adsbygoogle"
+     style="display:block"
+     data-ad-client="ca-pub-6876242336772693"
+     data-ad-slot="7888840011"
+     data-ad-format="auto"
+     data-full-width-responsive="true"></ins>
+  <script>
+     (adsbygoogle = window.adsbygoogle || []).push({});
+  </script>
+ </div>
 
 
   <nav class="breadcrumb" aria-label="Breadcrumb">
@@ -291,7 +309,7 @@
   <div class="grade-result-panel" id="grResultPanel" hidden>
    <div class="tool-head tool-head-row">
     <div><h2 class="card-title">Your Grade Summary</h2></div>
-    <button class="btn-grade-print" id="grPrintBtn" type="button">
+    <button class="btn-grade-print" id="grPrintBtn" style="width:auto;padding:9px 20px;font-size:13px;" type="button">
      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 6 2 18 2 18 9"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg>
      Print / Save PDF
     </button>
@@ -299,7 +317,7 @@
    <div class="grade-result-grid" role="region" aria-live="polite">
     <div class="gr-stat"><span class="gr-stat-label">GPA</span><span class="gr-stat-val" id="grGPA">0.00</span><span class="gr-stat-sub">Grade Point Avg</span></div>
     <div class="gr-stat"><span class="gr-stat-label">Percentage</span><span class="gr-stat-val" id="grPct">0.0%</span><span class="gr-stat-sub">Average Marks</span></div>
-    <div class="gr-stat"><span class="gr-stat-label">Status</span><span class="gr-stat-val" id="grStatus">–</span><span class="gr-stat-sub">Pass / Fail</span></div>
+    <div class="gr-stat"><span class="gr-stat-label">Status</span><span class="gr-stat-val" id="grStatus" style="font-size:20px;">–</span><span class="gr-stat-sub">Pass / Fail</span></div>
     <div class="gr-stat"><span class="gr-stat-label">Subjects</span><span class="gr-stat-val" id="grSubjects">0</span><span class="gr-stat-sub">Entered</span></div>
    </div>
   </div>
@@ -325,7 +343,7 @@
      </select>
     </div>
     <button class="btn-predict" id="grPredictBtn" type="button">
-     <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+     <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" style="vertical-align:middle;margin-right:5px;"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
      Predict
     </button>
    </div>
@@ -400,7 +418,7 @@
     <p>This calculator helps you estimate different types of academic grades from one place. Depending on your course requirements, you can calculate assignment grades, homework grades, quiz grades, test grades, midterm grades, final exam grades, course grades, semester grades, overall grades, weighted grades, percentage grades, and letter grades.</p>
     <p>Instead of performing several manual calculations, you can organise your scores and calculate them much faster. The calculator also helps you understand how each assessment affects your overall academic performance.</p>
 
-    <div class="why-use-grid">
+    <div class="why-use-grid" style="margin-top:20px;">
      <div class="why-card"><div class="why-icon">⚡</div><h3>Real-Time Results</h3><p>Every keystroke updates the GPA and percentage instantly: no button to press, no page reload needed.</p></div>
      <div class="why-card"><div class="why-icon">⚖️</div><h3>Credit-Weighted GPA</h3><p>Credits are factored in automatically, giving you the same GPA calculation your institution uses.</p></div>
      <div class="why-card"><div class="why-icon">🎯</div><h3>Prediction Engine</h3><p>Find out exactly what average you need to hit A, B+, or any target grade before your exams.</p></div>
@@ -429,7 +447,7 @@
 
     <p>Educational institutions use several types of grades to evaluate student performance. Each assessment contributes differently to the final course result. Understanding these grade types helps students interpret their academic records more accurately.</p>
 
-    <div class="why-use-grid">
+    <div class="why-use-grid" style="margin-top:16px;">
      <div class="why-card"><div class="why-icon">📝</div><h3>Assignment Grade</h3><p>Assignments measure your understanding of course material outside the classroom through written work, research projects, presentations, or practical activities. Many courses include several assignments that contribute to the final course grade.</p></div>
      <div class="why-card"><div class="why-icon">🏠</div><h3>Homework Grade</h3><p>Homework helps students practise concepts learned during class. Regular homework grades encourage consistent learning and improve long-term academic performance. Some instructors give homework a small percentage while others assign it greater importance.</p></div>
      <div class="why-card"><div class="why-icon">❓</div><h3>Quiz Grade</h3><p>Quizzes usually assess smaller portions of course material and help teachers measure understanding before larger examinations. Many courses include multiple quizzes that contribute individually or collectively to the overall course grade.</p></div>
@@ -447,8 +465,8 @@
    </div></div>
    <div class="seo-content-card">
 
-    <figure>
-     <img src="grade-calculator.svg" alt="Diagram showing how weighted grades are calculated from assignments, quizzes, midterm and final exam" width="800" height="450" loading="lazy" />
+    <figure style="margin:16px 0 20px;text-align:center;">
+     <img src="grade-calculator.svg" alt="Diagram showing how weighted grades are calculated from assignments, quizzes, midterm and final exam" width="800" height="450" loading="lazy" style="max-width:100%;height:auto;border-radius:10px;" />
     </figure>
     <p>Every educational institution follows a grading policy to evaluate student performance. Teachers first record the score earned for each assessment, then compare that score with the maximum available marks. Some institutions calculate grades using simple percentages. Others assign different weights to assignments, quizzes, projects, and examinations. The weighted scores are combined to produce the overall course grade.</p>
     <p>Understanding your institution's grading policy helps you interpret calculated results more accurately. Our Grade Calculator simplifies this process by organising your scores and estimating your academic performance automatically.</p>
@@ -466,7 +484,7 @@
 
     <h3>Percentage Grade Calculation</h3>
     <p>Many schools calculate grades as percentages. This method compares the marks you earned with the total available marks and shows how much of the coursework you completed successfully. Percentage grading is widely used because it is simple to understand and easy to compare. Many institutions later convert percentage scores into letter grades or grade points.</p>
-    <div class="grade-ref-wrap">
+    <div class="grade-ref-wrap" style="margin:16px 0;">
      <div class="table-wrap">
       <table>
        <thead><tr><th>Formula</th><th>Example</th></tr></thead>
@@ -478,8 +496,8 @@
     </div>
 
     <h3>Weighted Grade Calculation</h3>
-    <p>Weighted grading gives different importance to different assessments. Large assessments usually contribute more to the final grade than smaller activities. Weighted grading provides a more balanced evaluation because it reflects the importance of each assessment. Many colleges and universities use weighted grading throughout their academic programs. For a dedicated tool that shows every step and works out the score you need on a final exam, try the <a href="https://cgpacalculator.dev/weighted-average-calculator">Weighted Average Calculator</a>.</p>
-    <div class="grade-ref-wrap">
+    <p>Weighted grading gives different importance to different assessments. Large assessments usually contribute more to the final grade than smaller activities. Weighted grading provides a more balanced evaluation because it reflects the importance of each assessment. Many colleges and universities use weighted grading throughout their academic programs. For a dedicated tool that shows every step and works out the score you need on a final exam, try the <a href="https://cgpacalculator.dev/weighted-average-calculator" style="color:var(--accent);text-decoration:none;">Weighted Average Calculator</a>.</p>
+    <div class="grade-ref-wrap" style="margin:16px 0;">
      <div class="table-wrap">
       <table>
        <thead><tr><th>Assessment</th><th>Weight</th></tr></thead>
@@ -493,7 +511,7 @@
       </table>
      </div>
     </div>
-    <div class="grade-ref-wrap">
+    <div class="grade-ref-wrap" style="margin:16px 0;">
      <div class="table-wrap">
       <table>
        <thead><tr><th>Formula</th></tr></thead>
@@ -506,7 +524,7 @@
 
     <h3>Average Grade Calculation</h3>
     <p>Some courses calculate grades using a simple average. In this method, every assessment carries equal value. The calculator combines all scores and divides them by the total number of assessments. This method is commonly used when assignments have the same importance throughout the course.</p>
-    <div class="grade-ref-wrap">
+    <div class="grade-ref-wrap" style="margin:16px 0;">
      <div class="table-wrap">
       <table>
        <thead><tr><th>Formula</th></tr></thead>
@@ -539,7 +557,7 @@
    <div class="seo-content-card">
 
     <p>Many educational institutions convert percentage scores into letter grades. Letter grades provide a simple way to describe academic performance. The exact percentage range varies between schools and universities.</p>
-    <div class="grade-ref-wrap">
+    <div class="grade-ref-wrap" style="margin:16px 0;">
      <div class="table-wrap">
       <table>
        <thead><tr><th>Letter Grade</th><th>Typical Percentage Range</th><th>Meaning</th></tr></thead>
@@ -559,7 +577,7 @@
       </table>
      </div>
     </div>
-    <p>* These ranges are examples only. Individual institutions may use different grading boundaries.</p>
+    <p style="font-size:13px;color:var(--text-3);">* These ranges are examples only. Individual institutions may use different grading boundaries.</p>
    </div>
   </section>
 
@@ -571,7 +589,7 @@
    <div class="seo-content-card">
 
     <p>Students often confuse weighted grades with average grades. Although both methods calculate academic performance, they do not produce identical results. Understanding the difference helps students interpret calculated grades more accurately.</p>
-    <div class="grade-ref-wrap">
+    <div class="grade-ref-wrap" style="margin:16px 0;">
      <div class="table-wrap">
       <table>
        <thead><tr><th>Weighted Grade</th><th>Average Grade</th></tr></thead>
@@ -619,7 +637,7 @@
 
     <div class="faq-item">
      <button class="faq-question" aria-expanded="false"><span>Can I calculate GPA using this Grade Calculator?</span><svg class="faq-chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg></button>
-     <div class="faq-answer"><p>This calculator estimates academic grades and GPA for individual subjects. If you need to calculate your cumulative Grade Point Average across multiple semesters, use a dedicated <a href="https://cgpacalculator.dev/cgpa-calculator">CGPA Calculator</a> that follows your institution's grading scale.</p></div>
+     <div class="faq-answer"><p>This calculator estimates academic grades and GPA for individual subjects. If you need to calculate your cumulative Grade Point Average across multiple semesters, use a dedicated <a href="https://cgpacalculator.dev/cgpa-calculator" style="color:var(--accent);text-decoration:none;">CGPA Calculator</a> that follows your institution's grading scale.</p></div>
     </div>
 
     <div class="faq-item">
@@ -642,7 +660,7 @@
  -->
   <section>
    <span class="section-eyebrow">More Free Tools</span>
-   <h2 class="section-heading">Related Academic Calculators</h2>
+   <h2 class="section-heading" style="margin-bottom:20px;">Related Academic Calculators</h2>
    <div class="tool-tiles">
     <a href="https://cgpacalculator.dev/cgpa-calculator" class="tool-tile"><span class="tool-tile-icon is-scale" aria-hidden="true">4.00</span><span class="tool-tile-text"><h3>CGPA Calculator</h3><span class="tool-tile-sub">Bangladesh · NU, DU, BUET</span></span><svg class="tool-tile-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 6 15 12 9 18"/></svg></a>
     <a href="https://cgpacalculator.dev/cgpa-to-percentage" class="tool-tile"><span class="tool-tile-icon" aria-hidden="true">%</span><span class="tool-tile-text"><h3>CGPA to Percentage</h3><span class="tool-tile-sub">Convert CGPA to %</span></span><svg class="tool-tile-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 6 15 12 9 18"/></svg></a>
@@ -654,14 +672,14 @@
   <!-- RELATED GUIDES -->
   <section class="mt-section">
    <span class="section-eyebrow">Helpful Reading</span>
-   <h2 class="section-heading">Related CGPA Guides</h2>
+   <h2 class="section-heading" style="margin-bottom:20px;">Related CGPA Guides</h2>
    <div class="blog-grid">
     <a href="https://cgpacalculator.dev/how-to-calculate-cgpa" class="blog-card"><span class="blog-card-num">→</span><h3>How to Calculate CGPA</h3><p>Learn how your semester grades feed into your cumulative CGPA: a step-by-step manual calculation guide.</p><span class="blog-card-arrow">Read guide →</span></a>
     <a href="https://cgpacalculator.dev/improve-cgpa" class="blog-card"><span class="blog-card-num">→</span><h3>How to Improve Your CGPA</h3><p>Knowing your current grade is step one. Learn the exact strategies to move your CGPA upward each semester.</p><span class="blog-card-arrow">Read guide →</span></a>
     <a href="https://cgpacalculator.dev/good-cgpa" class="blog-card"><span class="blog-card-num">→</span><h3>What Is a Good CGPA?</h3><p>Find out whether the GPA you're targeting is actually enough for your dream job, grad program, or scholarship.</p><span class="blog-card-arrow">Read guide →</span></a>
    </div>
-   <div>
-    <a class="btn-cta" href="https://cgpacalculator.dev/cgpa-information">Browse All CGPA Guides →</a>
+   <div style="text-align:center;margin-top:20px;">
+    <a class="btn-cta" href="https://cgpacalculator.dev/cgpa-information" style="width:auto;">Browse All CGPA Guides →</a>
    </div>
   </section>
 

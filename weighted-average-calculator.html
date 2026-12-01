@@ -3,6 +3,7 @@
 <head>
  <meta charset="UTF-8" />
  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+ <meta name="theme-color" content="#FFFFFF" />
  <title>Weighted Average Calculator for Grades and Credit Weights</title>
  <link rel="canonical" href="https://cgpacalculator.dev/weighted-average-calculator" />
  <meta name="description" content="Use the Weighted Average Calculator to find the average from values and their weights. Enter grades, marks or credit values and see the calculation steps." />
@@ -18,10 +19,16 @@
  <meta name="twitter:description" content="Use the Weighted Average Calculator to find the average from values and their weights. Enter grades, marks or credit values and see the calculation steps." />
  <meta name="twitter:image" content="https://cgpacalculator.dev/weighted-average-calculator.webp" />
  <link rel="icon" type="image/webp" href="cgpa-calculator-logo.webp" />
+  <link rel="preload" href="fonts/inter-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="style.css?v=20261126b" />
+ <link rel="stylesheet" href="weighted-average-calculator.css?v=20261109a" />
  <script defer src="nav.js?v=20261008b"></script>
  <script defer src="weighted-math.js?v=20261009e"></script>
  <script defer src="weighted-average-calculator.js?v=20261009e"></script>
  <script src="analytics.js?v=20261122b" defer></script>
+ <meta name="google-adsense-account" content="ca-pub-6876242336772693" />
+ <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6876242336772693"
+     crossorigin="anonymous"></script>
  
  
  <meta name="google-site-verification" content="euvaC8yQmQ0gEXwuGFXI_nS4S3VFbsI_gxWL7Fpsbpg" />
@@ -306,6 +313,18 @@
 
   <!-- MAIN CONTENT -->
  <main class="grade-calc-wrap" id="calculator">
+ <!-- ad placement -->
+ <div class="ad-top" style="margin:0 0 20px;text-align:center;overflow:hidden">
+  <ins class="adsbygoogle"
+     style="display:block"
+     data-ad-client="ca-pub-6876242336772693"
+     data-ad-slot="7888840011"
+     data-ad-format="auto"
+     data-full-width-responsive="true"></ins>
+  <script>
+     (adsbygoogle = window.adsbygoogle || []).push({});
+  </script>
+ </div>
 
 
   <nav class="breadcrumb" aria-label="Breadcrumb">
@@ -428,7 +447,7 @@
    <div class="seo-content-card">
     <p>A weighted average calculator finds the average of a set of values when some values count more than others. Each value is paired with a weight, such as a percentage, a credit hour or a quantity, and a larger weight pulls the result closer to its value. The answer is also called the weighted mean.</p>
     <p>A simple average treats every number equally, which is rarely how grades work. A final exam worth 50% of your course should matter more than a quiz worth 5%, and a 4-credit course should matter more than a 1-credit lab. This calculator does the arithmetic and shows each step, so you can check it against your syllabus or transcript.</p>
-    <p>Your CGPA is itself a weighted average: every course grade point is weighted by its credit hours. For a result that follows your university's own grade table, use the <a href="https://cgpacalculator.dev/cgpa-calculator">CGPA Calculator</a> that matches your grading scale, or read the <a href="https://cgpacalculator.dev/cgpa-formula">CGPA formula</a> guide.</p>
+    <p>Your CGPA is itself a weighted average: every course grade point is weighted by its credit hours. For a result that follows your university's own grade table, use the <a href="https://cgpacalculator.dev/cgpa-calculator" style="color:var(--accent);text-decoration:none;">CGPA Calculator</a> that matches your grading scale, or read the <a href="https://cgpacalculator.dev/cgpa-formula" style="color:var(--accent);text-decoration:none;">CGPA formula</a> guide.</p>
    </div>
   </section>
 
@@ -462,7 +481,7 @@
      <li>Add these products to get the weighted sum.</li>
      <li>Divide the weighted sum by the total weight.</li>
     </ol>
-    <div class="grade-ref-wrap">
+    <div class="grade-ref-wrap" style="margin:16px 0;">
      <div class="table-wrap">
       <table>
        <thead><tr><th>Formula</th><th>Example</th></tr></thead>
@@ -498,7 +517,7 @@
    </div></div>
    <div class="seo-content-card">
     <p>A simple average gives each row equal importance. A weighted average uses the weights you supply. For a value of 60 with weight 1 and a value of 90 with weight 3, the simple average is 75, but the weighted average is 82.5 because the larger weight pulls the answer toward 90.</p>
-    <div class="grade-ref-wrap">
+    <div class="grade-ref-wrap" style="margin:16px 0;">
      <div class="table-wrap">
       <table>
        <thead><tr><th>Weighted Average</th><th>Simple Average</th></tr></thead>
@@ -522,7 +541,7 @@
    </div></div>
    <div class="seo-content-card">
     <p>Suppose your coursework is worth 40% of the course and you scored 72 on it. You want an overall 80, and the final exam is worth the remaining 60%. Solve for the final score:</p>
-    <div class="grade-ref-wrap">
+    <div class="grade-ref-wrap" style="margin:16px 0;">
      <div class="table-wrap">
       <table>
        <thead><tr><th>Formula</th><th>Example</th></tr></thead>
@@ -532,7 +551,7 @@
       </table>
      </div>
     </div>
-    <p>At two decimal places, aim for at least <strong>85.34</strong>, because rounding down to 85.33 would fall just short of 80. The <a href="#wacTarget">target score section</a> above does this for your own numbers and also checks your minimum and maximum possible scores.</p>
+    <p>At two decimal places, aim for at least <strong>85.34</strong>, because rounding down to 85.33 would fall just short of 80. The <a href="#wacTarget" style="color:var(--accent);text-decoration:none;">target score section</a> above does this for your own numbers and also checks your minimum and maximum possible scores.</p>
    </div>
   </section>
 
@@ -560,7 +579,7 @@
    </div></div>
    <div class="seo-content-card">
     <p>To verify a result in a spreadsheet, put your values in one column and your weights in the next, then use SUMPRODUCT divided by SUM. The plain AVERAGE function would treat every value equally.</p>
-    <div class="grade-ref-wrap">
+    <div class="grade-ref-wrap" style="margin:16px 0;">
      <div class="table-wrap">
       <table>
        <thead><tr><th>Cells</th><th>Formula</th></tr></thead>
@@ -612,7 +631,7 @@
 
     <div class="faq-item">
      <button class="faq-question" aria-expanded="false"><span>Can this weighted average calculator work out weighted GPA or CGPA?</span><svg class="faq-chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg></button>
-     <div class="faq-answer"><p>It calculates a credit-weighted mean of numeric grade points, which is exactly how GPA and CGPA are built. It does not convert letter grades or add honors points automatically. For a result that follows your university's own grade table, use the <a href="https://cgpacalculator.dev/cgpa-calculator">CGPA Calculator</a> that matches your grading scale.</p></div>
+     <div class="faq-answer"><p>It calculates a credit-weighted mean of numeric grade points, which is exactly how GPA and CGPA are built. It does not convert letter grades or add honors points automatically. For a result that follows your university's own grade table, use the <a href="https://cgpacalculator.dev/cgpa-calculator" style="color:var(--accent);text-decoration:none;">CGPA Calculator</a> that matches your grading scale.</p></div>
     </div>
 
     <div class="faq-item">
@@ -655,7 +674,7 @@
 
   <section>
    <span class="section-eyebrow">More Free Tools</span>
-   <h2 class="section-heading">Related Academic Calculators</h2>
+   <h2 class="section-heading" style="margin-bottom:20px;">Related Academic Calculators</h2>
    <div class="tool-tiles">
     <a href="https://cgpacalculator.dev/cgpa-calculator" class="tool-tile"><span class="tool-tile-icon is-scale" aria-hidden="true">4.00</span><span class="tool-tile-text"><h3>CGPA Calculator</h3><span class="tool-tile-sub">Bangladesh · NU, DU, BUET</span></span><svg class="tool-tile-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 6 15 12 9 18"/></svg></a>
     <a href="https://cgpacalculator.dev/grade-calculator" class="tool-tile"><span class="tool-tile-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20l1-4L16.5 4.5a2.1 2.1 0 013 3L8 19z"/><path d="M14 7l3 3"/></svg></span><span class="tool-tile-text"><h3>Grade Calculator</h3><span class="tool-tile-sub">Marks to GPA and target grade</span></span><svg class="tool-tile-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 6 15 12 9 18"/></svg></a>
@@ -667,14 +686,14 @@
   <!-- RELATED GUIDES -->
   <section class="mt-section">
    <span class="section-eyebrow">Helpful Reading</span>
-   <h2 class="section-heading">Related CGPA Guides</h2>
+   <h2 class="section-heading" style="margin-bottom:20px;">Related CGPA Guides</h2>
    <div class="blog-grid">
     <a href="https://cgpacalculator.dev/how-to-calculate-cgpa" class="blog-card"><span class="blog-card-num">→</span><h3>How to Calculate CGPA</h3><p>Learn how your semester grades feed into your cumulative CGPA: a step-by-step manual calculation guide.</p><span class="blog-card-arrow">Read guide →</span></a>
     <a href="https://cgpacalculator.dev/cgpa-formula" class="blog-card"><span class="blog-card-num">→</span><h3>CGPA Formula</h3><p>See the credit-weighted formula behind CGPA, with worked examples you can follow by hand.</p><span class="blog-card-arrow">Read guide →</span></a>
     <a href="https://cgpacalculator.dev/improve-cgpa" class="blog-card"><span class="blog-card-num">→</span><h3>How to Improve Your CGPA</h3><p>Knowing your current average is step one. Learn the strategies that move your CGPA upward each semester.</p><span class="blog-card-arrow">Read guide →</span></a>
    </div>
-   <div>
-    <a class="btn-cta" href="https://cgpacalculator.dev/cgpa-information">Browse All CGPA Guides →</a>
+   <div style="text-align:center;margin-top:20px;">
+    <a class="btn-cta" href="https://cgpacalculator.dev/cgpa-information" style="width:auto;">Browse All CGPA Guides →</a>
    </div>
   </section>
 

@@ -3,6 +3,7 @@
 <head>
  <meta charset="UTF-8" />
  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+ <meta name="theme-color" content="#FFFFFF" />
  <title>SSC GPA Calculator Bangladesh With Fourth Subject Grades</title>
  <link rel="canonical" href="https://cgpacalculator.dev/ssc-gpa-calculator" />
  <meta name="description" content="Use the SSC GPA Calculator to calculate your Bangladesh SSC result on the 5.00 scale. Add subject grades and the optional fourth subject to see your GPA." />
@@ -22,9 +23,15 @@
  <meta name="twitter:description" content="Use the SSC GPA Calculator to calculate your Bangladesh SSC result on the 5.00 scale. Add subject grades and the optional fourth subject to see your GPA." />
  <meta name="twitter:image" content="https://cgpacalculator.dev/ssc-gpa-calculator.webp" />
  <link rel="icon" type="image/webp" href="cgpa-calculator-logo.webp" />
+  <link rel="preload" href="fonts/inter-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="style.css?v=20261126b" />
+ <link rel="stylesheet" href="ssc-calculator.css?v=20261109a" />
  <script defer src="nav.js?v=20261008b"></script>
  <script defer src="ssc-calculator.js?v=20261009d"></script>
  <script src="analytics.js?v=20261122b" defer></script>
+ <meta name="google-adsense-account" content="ca-pub-6876242336772693" />
+ <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6876242336772693"
+     crossorigin="anonymous"></script>
  
  
  <meta name="google-site-verification" content="euvaC8yQmQ0gEXwuGFXI_nS4S3VFbsI_gxWL7Fpsbpg" />
@@ -427,6 +434,18 @@
 
  <!-- MAIN CONTENT -->
  <main class="grade-calc-wrap" id="calculator">
+ <!-- ad placement -->
+ <div class="ad-top" style="margin:0 0 20px;text-align:center;overflow:hidden">
+  <ins class="adsbygoogle"
+     style="display:block"
+     data-ad-client="ca-pub-6876242336772693"
+     data-ad-slot="7888840011"
+     data-ad-format="auto"
+     data-full-width-responsive="true"></ins>
+  <script>
+     (adsbygoogle = window.adsbygoogle || []).push({});
+  </script>
+ </div>
 
 
   <nav class="breadcrumb" aria-label="Breadcrumb">
@@ -509,7 +528,7 @@
     <p>Add the grade points of your main subjects, add the fourth subject bonus, then divide by the number of main subjects. Science has 9 main subjects. Business Studies and Humanities have 10. The final GPA is capped at 5.00.</p>
     <div class="ssc-formula">GPA = (main GP total + fourth subject bonus) ÷ number of main subjects</div>
     <p>Bangla and English are one subject each even though each has two papers, so enter the combined total out of 200. The calculator divides your marks by the selected full marks to get a percentage, then applies the fixed grade bands. It never rounds a percentage up to the next grade.</p>
-    <h3>How the Fourth Subject Works</h3>
+    <h3 style="margin:20px 0 8px;">How the Fourth Subject Works</h3>
     <p>The fourth subject, also called the optional subject, adds only the grade point above 2.00: <strong>bonus = max(0, fourth subject GP - 2.00)</strong>. An A+ adds 3.00, A adds 2.00, A- adds 1.50 and B adds 1.00. C, D and F add zero. The bonus goes into the total, not onto the GPA directly, and the fourth subject is never part of the divisor.</p>
    </div>
   </section>
@@ -528,7 +547,7 @@
       <tbody><tr><td>Science</td><td>9</td><td>Bangla, English, Mathematics, Religion, Bangladesh and Global Studies, ICT, Physics, Chemistry, plus Biology or Higher Mathematics</td><td>Higher Mathematics or Biology (whichever is not a main subject), Agriculture Studies, Home Science</td></tr><tr><td>Business Studies</td><td>10</td><td>Bangla, English, Mathematics, Religion, Bangladesh and Global Studies, ICT, General Science, Accounting, Finance and Banking, Business Entrepreneurship</td><td>Agriculture Studies, Home Science</td></tr><tr><td>Humanities</td><td>10</td><td>Bangla, English, Mathematics, Religion, Bangladesh and Global Studies, ICT, General Science, plus three of Geography, History, Civics or Economics</td><td>Agriculture Studies, Home Science, or the remaining Geography, History, Civics or Economics subject</td></tr></tbody>
      </table>
     </div>
-    <p>If your registration differs, pick the closest group and adjust the subjects. The divisor is always the number shown beside Main subjects in the calculator.</p>
+    <p style="margin-top:14px;font-size:13px;color:var(--text-3);">If your registration differs, pick the closest group and adjust the subjects. The divisor is always the number shown beside Main subjects in the calculator.</p>
    </div>
   </section>
 
@@ -546,7 +565,7 @@
       <tbody><tr><td>A+</td><td>5.00</td><td>80 to 100</td><td>160 to 200</td><td>40 to 50</td></tr><tr><td>A</td><td>4.00</td><td>70 to 79</td><td>140 to 159</td><td>35 to 39</td></tr><tr><td>A-</td><td>3.50</td><td>60 to 69</td><td>120 to 139</td><td>30 to 34</td></tr><tr><td>B</td><td>3.00</td><td>50 to 59</td><td>100 to 119</td><td>25 to 29</td></tr><tr><td>C</td><td>2.00</td><td>40 to 49</td><td>80 to 99</td><td>20 to 24</td></tr><tr><td>D</td><td>1.00</td><td>33 to 39</td><td>66 to 79</td><td>17 to 19</td></tr><tr><td>F</td><td>0.00</td><td>0 to 32</td><td>0 to 65</td><td>0 to 16</td></tr></tbody>
      </table>
     </div>
-    <p>A fractional percentage falls in the lower band, so 79.5% is A, not A+. The calculator reads whole marks, which is why the D band for a 50 mark subject starts at 17.</p>
+    <p style="margin-top:14px;font-size:13px;color:var(--text-3);">A fractional percentage falls in the lower band, so 79.5% is A, not A+. The calculator reads whole marks, which is why the D band for a 50 mark subject starts at 17.</p>
    </div>
   </section>
 
@@ -564,7 +583,7 @@
       <tbody><tr><td>A+</td><td>3.00</td><td>42.00</td><td>47.00</td></tr><tr><td>A</td><td>2.00</td><td>43.00</td><td>48.00</td></tr><tr><td>A-</td><td>1.50</td><td>43.50</td><td>48.50</td></tr><tr><td>B</td><td>1.00</td><td>44.00</td><td>49.00</td></tr><tr><td>C, D, F or none</td><td>0.00</td><td>45.00</td><td>50.00</td></tr></tbody>
      </table>
     </div>
-    <p>In Science with A+ in the fourth subject, 6 A+ and 3 A in the main subjects give 42.00. The bonus of 3.00 lifts the total to 45.00, which gives 5.00. In Business Studies or Humanities with the same fourth subject, 7 A+ and 3 A give 47.00 and reach 50.00. A GPA above 5.00 is capped, so extra points add nothing.</p>
+    <p style="margin-top:14px;">In Science with A+ in the fourth subject, 6 A+ and 3 A in the main subjects give 42.00. The bonus of 3.00 lifts the total to 45.00, which gives 5.00. In Business Studies or Humanities with the same fourth subject, 7 A+ and 3 A give 47.00 and reach 50.00. A GPA above 5.00 is capped, so extra points add nothing.</p>
    </div>
   </section>
 
@@ -583,7 +602,7 @@
     </div>
     <p>Without the fourth subject the same student gets 42 ÷ 9 = <strong>4.67</strong>. The bonus is worth 0.33 of a GPA point here.</p>
     <p>A Humanities student with 10 main subjects, a main grade point total of 41.00 and an A- in the fourth subject gets a bonus of 1.50. The GPA is (41.00 + 1.50) ÷ 10 = <strong>4.25</strong>. Without the fourth subject it is 41.00 ÷ 10 = <strong>4.10</strong>.</p>
-    <h3>From Marks to GPA</h3>
+    <h3 style="margin:20px 0 8px;">From Marks to GPA</h3>
     <p>A Science student enters these marks in Marks mode. Each mark becomes a percentage, then a grade and a grade point.</p>
     <div class="table-wrap">
      <table>
@@ -592,7 +611,7 @@
       <tbody><tr><td>Bangla</td><td>152 / 200</td><td>76%</td><td>A</td><td>4.00</td></tr><tr><td>English</td><td>148 / 200</td><td>74%</td><td>A</td><td>4.00</td></tr><tr><td>General Mathematics</td><td>92 / 100</td><td>92%</td><td>A+</td><td>5.00</td></tr><tr><td>Religion and Moral Education</td><td>85 / 100</td><td>85%</td><td>A+</td><td>5.00</td></tr><tr><td>Bangladesh and Global Studies</td><td>78 / 100</td><td>78%</td><td>A</td><td>4.00</td></tr><tr><td>ICT</td><td>43 / 50</td><td>86%</td><td>A+</td><td>5.00</td></tr><tr><td>Physics</td><td>68 / 100</td><td>68%</td><td>A-</td><td>3.50</td></tr><tr><td>Chemistry</td><td>74 / 100</td><td>74%</td><td>A</td><td>4.00</td></tr><tr><td>Biology</td><td>81 / 100</td><td>81%</td><td>A+</td><td>5.00</td></tr><tr><td><strong>Main subjects total</strong></td><td></td><td></td><td></td><td><strong>39.50</strong></td></tr><tr><td>Higher Mathematics (4th)</td><td>66 / 100</td><td>66%</td><td>A-</td><td>Bonus 1.50</td></tr></tbody>
      </table>
     </div>
-    <p>GPA = (39.50 + 1.50) ÷ 9 = 4.5556, shown as <strong>4.56</strong>. Without the fourth subject it is 39.50 ÷ 9 = <strong>4.39</strong>. These are illustrations, not a student’s official result.</p>
+    <p style="margin-top:14px;">GPA = (39.50 + 1.50) ÷ 9 = 4.5556, shown as <strong>4.56</strong>. Without the fourth subject it is 39.50 ÷ 9 = <strong>4.39</strong>. These are illustrations, not a student’s official result.</p>
    </div>
   </section>
 
@@ -755,7 +774,7 @@
 
   <section>
    <span class="section-eyebrow">More Free Tools</span>
-   <h2 class="section-heading">Related Academic Calculators</h2>
+   <h2 class="section-heading" style="margin-bottom:20px;">Related Academic Calculators</h2>
    <div class="tool-tiles">
     <a href="https://cgpacalculator.dev/hsc-gpa-calculator" class="tool-tile"><span class="tool-tile-icon is-scale" aria-hidden="true">HSC</span><span class="tool-tile-text"><h3>HSC GPA Calculator</h3><span class="tool-tile-sub">Next step: college GPA</span></span><svg class="tool-tile-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 6 15 12 9 18"/></svg></a>
     <a href="https://cgpacalculator.dev/cgpa-calculator" class="tool-tile"><span class="tool-tile-icon is-scale" aria-hidden="true">4.00</span><span class="tool-tile-text"><h3>CGPA Calculator</h3><span class="tool-tile-sub">Bangladesh · NU, DU, BUET</span></span><svg class="tool-tile-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 6 15 12 9 18"/></svg></a>
@@ -768,7 +787,7 @@
   <!-- RELATED GUIDES -->
   <section class="mt-section">
    <span class="section-eyebrow">Helpful Reading</span>
-   <h2 class="section-heading">Related CGPA Guides</h2>
+   <h2 class="section-heading" style="margin-bottom:20px;">Related CGPA Guides</h2>
    <div class="blog-grid">
     <a href="https://cgpacalculator.dev/how-to-calculate-cgpa" class="blog-card"><span class="blog-card-num">→</span><h3>How to Calculate CGPA</h3><p>Heading to college and university next? Learn how semester grades feed into your cumulative CGPA.</p><span class="blog-card-arrow">Read guide →</span></a>
     <a href="https://cgpacalculator.dev/cgpa-formula" class="blog-card"><span class="blog-card-num">→</span><h3>CGPA Formula</h3><p>See the credit-weighted formula behind CGPA, with worked examples you can follow by hand.</p><span class="blog-card-arrow">Read guide →</span></a>

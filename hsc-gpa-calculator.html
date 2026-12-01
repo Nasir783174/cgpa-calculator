@@ -3,7 +3,6 @@
 <head>
  <meta charset="UTF-8" />
  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
- <meta name="theme-color" content="#FFFFFF" />
  <title>HSC GPA Calculator for All Education Boards in BD</title>
  <link rel="canonical" href="https://cgpacalculator.dev/hsc-gpa-calculator" />
  <meta name="description" content="Use the HSC GPA Calculator to calculate Bangladesh HSC results on the 5.00 scale. Add subject grades, account for the fourth subject and find overall GPA." />
@@ -23,15 +22,9 @@
  <meta name="twitter:image" content="https://cgpacalculator.dev/hsc-gpa-calculator.webp" />
  <meta name="twitter:image:alt" content="HSC GPA calculator Bangladesh showing subject grades and the final GPA out of 5.00" />
  <link rel="icon" type="image/webp" href="cgpa-calculator-logo.webp" />
-  <link rel="preload" href="fonts/inter-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin />
-  <link rel="stylesheet" href="style.css?v=20261126b" />
- <link rel="stylesheet" href="hsc-calculator.css?v=20261109a" />
  <script defer src="nav.js?v=20261008b"></script>
  <script defer src="hsc-calculator.js?v=20261009e"></script>
  <script src="analytics.js?v=20261122b" defer></script>
- <meta name="google-adsense-account" content="ca-pub-6876242336772693" />
- <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6876242336772693"
-     crossorigin="anonymous"></script>
  
  
  <meta name="google-site-verification" content="euvaC8yQmQ0gEXwuGFXI_nS4S3VFbsI_gxWL7Fpsbpg" />
@@ -354,18 +347,6 @@
 
   <!-- MAIN CONTENT -->
  <main class="grade-calc-wrap" id="calculator">
- <!-- ad placement -->
- <div class="ad-top" style="margin:0 0 20px;text-align:center;overflow:hidden">
-  <ins class="adsbygoogle"
-     style="display:block"
-     data-ad-client="ca-pub-6876242336772693"
-     data-ad-slot="7888840011"
-     data-ad-format="auto"
-     data-full-width-responsive="true"></ins>
-  <script>
-     (adsbygoogle = window.adsbygoogle || []).push({});
-  </script>
- </div>
 
 
   <nav class="breadcrumb" aria-label="Breadcrumb">
@@ -447,7 +428,7 @@
     <p>Add the grade points of your six main subjects, add the 4th subject bonus, then divide by six. The final GPA is capped at 5.00.</p>
     <div class="hsc-formula">GPA = (main GP total + 4th subject bonus) ÷ 6</div>
     <p>The two papers of Bangla form one subject, and the same applies to other two-paper subjects. This calculator divides your total marks by the full marks you select to get a percentage, then applies fixed grade bands. It never averages seven subjects and never rounds a percentage up to the next grade. The GPA is shown to two decimal places.</p>
-    <h3 style="margin:20px 0 8px;">How the 4th Subject Works</h3>
+    <h3>How the 4th Subject Works</h3>
     <p>Only grade points above 2.00 count: <strong>bonus = max(0, 4th subject GP − 2.00)</strong>. These are extra points in the total, not a direct rise of the same size in your GPA, because the total is divided by 6.</p>
     <div class="table-wrap">
      <table>
@@ -456,7 +437,7 @@
       <tbody><tr><td>A+</td><td>5.00</td><td>+3.00</td></tr><tr><td>A</td><td>4.00</td><td>+2.00</td></tr><tr><td>A−</td><td>3.50</td><td>+1.50</td></tr><tr><td>B</td><td>3.00</td><td>+1.00</td></tr><tr><td>C</td><td>2.00</td><td>0.00</td></tr><tr><td>D</td><td>1.00</td><td>0.00</td></tr><tr><td>F</td><td>0.00</td><td>0.00</td></tr></tbody>
      </table>
     </div>
-    <p style="margin-top:14px;">The calculator also shows your main subject GPA, which is the GPA without the 4th subject. Some admission circulars state whether the 4th subject is counted, so check the one you are applying to.</p>
+    <p>The calculator also shows your main subject GPA, which is the GPA without the 4th subject. Some admission circulars state whether the 4th subject is counted, so check the one you are applying to.</p>
    </div>
   </section>
 
@@ -474,7 +455,7 @@
       <tbody><tr><td>A+</td><td>80-100</td><td>160-200</td><td>5.00</td></tr><tr><td>A</td><td>70-79</td><td>140-159</td><td>4.00</td></tr><tr><td>A−</td><td>60-69</td><td>120-139</td><td>3.50</td></tr><tr><td>B</td><td>50-59</td><td>100-119</td><td>3.00</td></tr><tr><td>C</td><td>40-49</td><td>80-99</td><td>2.00</td></tr><tr><td>D</td><td>33-39</td><td>66-79</td><td>1.00</td></tr><tr><td>F</td><td>0-32</td><td>0-65</td><td>0.00</td></tr></tbody>
      </table>
     </div>
-    <p style="margin-top:14px;font-size:13px;color:var(--text-3);">For fractional percentages from combined totals, each band ends just below the next threshold: 79.5% is A, not A+.</p>
+    <p>For fractional percentages from combined totals, each band ends just below the next threshold: 79.5% is A, not A+.</p>
    </div>
   </section>
 
@@ -492,7 +473,7 @@
       <tbody><tr><td>Science</td><td>Bangla, English, ICT</td><td>Physics, Chemistry, Biology</td><td>Higher Mathematics</td></tr><tr><td>Humanities</td><td>Bangla, English, ICT</td><td>History, Civics and Good Governance, Economics</td><td>Logic</td></tr><tr><td>Business Studies</td><td>Bangla, English, ICT</td><td>Accounting, Finance, Banking and Insurance, Business Organization and Management</td><td>Statistics</td></tr></tbody>
      </table>
     </div>
-    <p style="margin-top:14px;">Each group subject and the 4th subject has a drop-down, so you can match your own combination. Bangla, English and ICT stay fixed. Two-paper subjects default to 200 marks and ICT to 100, and every row lets you switch between the two.</p>
+    <p>Each group subject and the 4th subject has a drop-down, so you can match your own combination. Bangla, English and ICT stay fixed. Two-paper subjects default to 200 marks and ICT to 100, and every row lets you switch between the two.</p>
    </div>
   </section>
 
@@ -502,7 +483,7 @@
     <h2 class="section-title">HSC GPA Calculation Examples</h2>
    </div></div>
    <div class="seo-content-card">
-    <h3 style="margin:0 0 8px;">Example 1: GPA 5.00 with the 4th subject</h3>
+    <h3>Example 1: GPA 5.00 with the 4th subject</h3>
     <p>Main subject grade points are 5, 4, 5, 4, 5 and 4, and the 4th subject earns 5.</p>
     <div class="hsc-example">
      <div><span>Main GP total</span><span>27.00</span></div>
@@ -511,7 +492,7 @@
      <div><span>Final GPA: 30 ÷ 6</span><span>5.00</span></div>
     </div>
     <p>To see this in the calculator, pick A+, A, A+, A, A+, A for the main subjects and A+ for the 4th subject.</p>
-    <h3 style="margin:22px 0 8px;">Example 2: GPA with and without the 4th subject</h3>
+    <h3>Example 2: GPA with and without the 4th subject</h3>
     <p>Main subject grades are A+, A+, A, A, A− and B, and the 4th subject is A.</p>
     <div class="hsc-example">
      <div><span>Main GP total: 5 + 5 + 4 + 4 + 3.5 + 3</span><span>24.50</span></div>
@@ -630,7 +611,7 @@
 
   <section>
    <span class="section-eyebrow">More Free Tools</span>
-   <h2 class="section-heading" style="margin-bottom:20px;">Related Academic Calculators</h2>
+   <h2 class="section-heading">Related Academic Calculators</h2>
    <div class="tool-tiles">
     <a href="https://cgpacalculator.dev/ssc-gpa-calculator" class="tool-tile"><span class="tool-tile-icon" aria-hidden="true">SSC</span><span class="tool-tile-text"><h3>SSC GPA Calculator</h3><span class="tool-tile-sub">Bangladesh SSC GPA · 5.00 scale</span></span><svg class="tool-tile-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 6 15 12 9 18"/></svg></a>
     <a href="https://cgpacalculator.dev/cgpa-calculator" class="tool-tile"><span class="tool-tile-icon is-scale" aria-hidden="true">4.00</span><span class="tool-tile-text"><h3>CGPA Calculator</h3><span class="tool-tile-sub">Bangladesh · NU, DU, BUET</span></span><svg class="tool-tile-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 6 15 12 9 18"/></svg></a>
@@ -642,7 +623,7 @@
   <!-- RELATED GUIDES -->
   <section class="mt-section">
    <span class="section-eyebrow">Helpful Reading</span>
-   <h2 class="section-heading" style="margin-bottom:20px;">Related CGPA Guides</h2>
+   <h2 class="section-heading">Related CGPA Guides</h2>
    <div class="blog-grid">
     <a href="https://cgpacalculator.dev/how-to-calculate-cgpa" class="blog-card"><span class="blog-card-num">→</span><h3>How to Calculate CGPA</h3><p>Heading to university next? Learn how semester grades feed into your cumulative CGPA.</p><span class="blog-card-arrow">Read guide →</span></a>
     <a href="https://cgpacalculator.dev/cgpa-formula" class="blog-card"><span class="blog-card-num">→</span><h3>CGPA Formula</h3><p>See the credit-weighted formula behind CGPA, with worked examples you can follow by hand.</p><span class="blog-card-arrow">Read guide →</span></a>

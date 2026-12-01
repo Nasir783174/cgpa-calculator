@@ -3,7 +3,6 @@
 <head>
  <meta charset="UTF-8" />
  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
- <meta name="theme-color" content="#FFFFFF" />
  <title>NSU CGPA Calculator for Semester GPA and Overall CGPA</title>
  <link rel="canonical" href="https://cgpacalculator.dev/nsu-cgpa-calculator" />
  <meta name="description" content="Use the NSU CGPA calculator with course grades and credit hours on the 4.0 scale. Check semester GPA, cumulative results and plan your target CGPA." />
@@ -25,8 +24,6 @@
  <meta name="geo.region" content="BD" />
  <meta name="geo.placename" content="Bangladesh" />
  <link rel="icon" type="image/webp" href="cgpa-calculator-logo.webp" />
-  <link rel="preload" href="fonts/inter-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin />
-  <link rel="stylesheet" href="style.css?v=20261126b" />
  <script defer src="nav.js?v=20261008b"></script>
  <script defer src="calculator-core.js?v=20261126b"></script>
  <script defer src="scale-na.js?v=20261006b"></script>
@@ -333,9 +330,6 @@
  <meta name="google-site-verification" content="euvaC8yQmQ0gEXwuGFXI_nS4S3VFbsI_gxWL7Fpsbpg" />
  <meta name="msvalidate.01" content="71C0921EC3367979D0DF5595EA15F657" />
  <script src="analytics.js?v=20261122b" defer></script>
- <meta name="google-adsense-account" content="ca-pub-6876242336772693" />
- <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6876242336772693"
-     crossorigin="anonymous"></script>
  
  
 </head>
@@ -396,18 +390,6 @@
 </div>
 
 <main class="main-content" id="calculator">
- <!-- ad placement -->
- <div class="ad-top" style="margin:0 0 20px;text-align:center;overflow:hidden">
-  <ins class="adsbygoogle"
-     style="display:block"
-     data-ad-client="ca-pub-6876242336772693"
-     data-ad-slot="7888840011"
-     data-ad-format="auto"
-     data-full-width-responsive="true"></ins>
-  <script>
-     (adsbygoogle = window.adsbygoogle || []).push({});
-  </script>
- </div>
 
  <nav class="breadcrumb" aria-label="Breadcrumb">
   <a href="https://cgpacalculator.dev/">Home</a>
@@ -475,7 +457,7 @@ Download Report
 <div class="sgpa-table-header"><span>Semester</span><span>SGPA</span><span></span></div>
 <div id="sgpaRowsContainer"><div class="sgpa-row" data-prerender inert data-row-id="1"><input type="text" class="sgpa-sem-name" placeholder="Semester 1" value="Semester 1"><input type="number" class="sgpa-val-input" placeholder="SGPA" min="0" max="4" step="0.01"><input type="number" class="sgpa-credit-input" placeholder="Credits" min="1" step="1" title="Total credits for this semester"><button class="btn-delete-sgpa" title="Remove row"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg></button></div></div>
 </div>
-<p id="sgpaMissingCreditWarning" role="alert" style="display:none;font-size:12.5px;color:#12242B;background:#F7F4EE;border:1px solid rgba(18,36,43,.18);border-radius:8px;padding:8px 12px;margin:0 0 10px;line-height:1.6;font-weight:600;"></p>
+<p id="sgpaMissingCreditWarning" role="alert" style="display:none"></p>
 <button class="btn-add-row" id="addSGPARow">
 <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
 Add Row
@@ -495,7 +477,7 @@ Add Row
    <p>This tool uses that same scale, so whichever school or department you study in, entering your letter grades and credit hours here gives you the same formula NSU uses on your transcript. Your RDS result can still differ if it excludes courses that this calculator cannot know about (see the list below), so always treat the official transcript as final.</p>
 
    <h3>NSU Numerical Score to Grade Point Table</h3>
-   <div class="table-wrap" style="margin-top:8px;">
+   <div class="table-wrap">
     <table>
      <thead><tr><th>Numerical Score</th><th>Letter Grade</th><th>Grade Point</th><th>Remark</th></tr></thead>
      <tbody>
@@ -513,7 +495,7 @@ Add Row
      </tbody>
     </table>
    </div>
-   <p style="margin-top:14px;">NSU's grading policy says the exact cut-off points for assigning letter grades, including the + or − after a letter, are at the discretion of the individual instructor, and that a + or − carries 0.3 grade points. The score bands above are the university-wide table printed with NSU's grading system, so use the letter grade that appears on your result rather than converting a raw mark yourself.</p>
+   <p>NSU's grading policy says the exact cut-off points for assigning letter grades, including the + or − after a letter, are at the discretion of the individual instructor, and that a + or − carries 0.3 grade points. The score bands above are the university-wide table printed with NSU's grading system, so use the letter grade that appears on your result rather than converting a raw mark yourself.</p>
   </div>
  </section>
 
@@ -535,8 +517,8 @@ Add Row
      </div>
     </div>
    </div>
-   <p style="margin-top:10px;">Expanded, where each course contributes its grade point multiplied by its credit hours:</p>
-   <div class="formula-display" style="margin-top:8px;">
+   <p>Expanded, where each course contributes its grade point multiplied by its credit hours:</p>
+   <div class="formula-display">
     <div class="formula-inner">
      <strong class="formula-label">CGPA =</strong>
      <div class="formula-fraction">
@@ -548,28 +530,28 @@ Add Row
 
    <h3>Worked Example: One NSU Semester</h3>
    <p>Say you completed three courses in a semester, a typical mix of a programming course, a science course with a lab, and an English course:</p>
-   <div class="table-wrap" style="margin-top:8px;">
+   <div class="table-wrap">
     <table>
      <thead><tr><th>Course Type</th><th>Grade</th><th>Credit Hours</th><th>Grade Points</th></tr></thead>
      <tbody>
       <tr><td>Introductory Programming Course</td><td><span class="grade-badge grade-a">A</span></td><td>3</td><td>4.00 × 3 = 12.00</td></tr>
       <tr><td>Science Course with Lab</td><td><span class="grade-badge grade-b-plus">B+</span></td><td>4</td><td>3.30 × 4 = 13.20</td></tr>
       <tr><td>English Composition</td><td><span class="grade-badge grade-a-minus">A−</span></td><td>3</td><td>3.70 × 3 = 11.10</td></tr>
-      <tr style="font-weight:600;background:var(--surface-2,rgba(0,0,0,.04));"><td colspan="2">Total</td><td>10</td><td>36.30</td></tr>
+      <tr><td colspan="2">Total</td><td>10</td><td>36.30</td></tr>
      </tbody>
     </table>
    </div>
-   <div class="formula-display" style="margin-top:12px;">
+   <div class="formula-display">
     <div class="formula-inner">
      <strong class="formula-label">GPA =</strong>
      <div class="formula-fraction">
       <span class="formula-top">36.30</span>
       <span class="formula-bottom">10</span>
      </div>
-     <strong class="formula-label" style="margin-left:12px;">= 3.63</strong>
+     <strong class="formula-label">= 3.63</strong>
     </div>
    </div>
-   <p style="margin-top:12px;">That semester's SGPA is <strong>3.63</strong>. Once you add a second semester in the calculator above, the tool combines both semesters' grade points and credit hours into one running CGPA, the same way a cumulative result builds up term after term.</p>
+   <p>That semester's SGPA is <strong>3.63</strong>. Once you add a second semester in the calculator above, the tool combines both semesters' grade points and credit hours into one running CGPA, the same way a cumulative result builds up term after term.</p>
 
    <h3>Grades and Credits That Do Not Count Toward CGPA</h3>
    <p>Not every course on your record affects your CGPA. Based on NSU's published policies:</p>
@@ -580,7 +562,7 @@ Add Row
     <li><strong>Retaken courses</strong> are counted by the best grade only. Both attempts stay on the transcript.</li>
     <li><strong>Courses not required for your degree:</strong> NSU's grading policy says only grades earned in courses required for a degree are included in the GPA calculation, and other grades are reported on the transcript but not counted. Ask your department if you are unsure about an extra or elective course.</li>
    </ul>
-   <p style="margin-top:10px;">When using the calculator above, enter only the courses and grades that count toward your CGPA, and leave out waived, transferred, withdrawn and incomplete courses.</p>
+   <p>When using the calculator above, enter only the courses and grades that count toward your CGPA, and leave out waived, transferred, withdrawn and incomplete courses.</p>
   </div>
  </section>
 
@@ -597,11 +579,11 @@ Add Row
     <div class="info-card"><div class="info-card-name">Academic Probation</div><div class="info-card-formula">CGPA below 2.00</div><div class="info-card-desc">Undergraduate students get a maximum of three terms (semesters) to bring their CGPA back up to 2.00.</div></div>
     <div class="info-card"><div class="info-card-name">Dismissal (Exclusion)</div><div class="info-card-formula">Still below 2.00 after 3 terms</div><div class="info-card-desc">Students who do not reach 2.00 within three terms are dismissed ("excluded") from the university in the fourth term.</div></div>
    </div>
-   <p style="margin-top:16px;">NSU's probation FAQ also advises students on probation to retake their F-grade courses first. Add your latest semester in the calculator above and watch the overall CGPA update, then use the <strong>Target CGPA</strong> panel to see what GPA you need over your remaining credits to climb back to 2.00. Graduate programs have their own probation and passing CGPA thresholds, so check with your program office if you are a graduate student.</p>
+   <p>NSU's probation FAQ also advises students on probation to retake their F-grade courses first. Add your latest semester in the calculator above and watch the overall CGPA update, then use the <strong>Target CGPA</strong> panel to see what GPA you need over your remaining credits to climb back to 2.00. Graduate programs have their own probation and passing CGPA thresholds, so check with your program office if you are a graduate student.</p>
 
    <h3>GPA to Class Equivalence</h3>
    <p>NSU compares its GPA to the classes awarded by other universities in the country, a comparison many students need for job applications and forms that ask for "class" rather than CGPA:</p>
-   <div class="table-wrap" style="margin-top:8px;">
+   <div class="table-wrap">
     <table>
      <thead><tr><th>GPA Range</th><th>Class</th></tr></thead>
      <tbody>
@@ -628,8 +610,8 @@ Add Row
     <li>You must register for the course again and pay tuition and applicable fees, the same as for any other course.</li>
    </ul>
    <h3>How to Enter a Retake in This Calculator</h3>
-   <p style="margin-top:6px;">You have two options. The simplest is to enter the course once with the grade you want counted. If you originally got a C in a 3-credit course and retook it for a B+, enter one row with B+ and 3 credits.</p>
-   <p style="margin-top:10px;">Or enter both attempts and give them the <strong>same course name</strong> (for example, MAT116 in both semesters). The calculator then counts only the best grade, dims the other attempt, and keeps it out of your CGPA while still showing it in the semester it belongs to.</p>
+   <p>You have two options. The simplest is to enter the course once with the grade you want counted. If you originally got a C in a 3-credit course and retook it for a B+, enter one row with B+ and 3 credits.</p>
+   <p>Or enter both attempts and give them the <strong>same course name</strong> (for example, MAT116 in both semesters). The calculator then counts only the best grade, dims the other attempt, and keeps it out of your CGPA while still showing it in the semester it belongs to.</p>
   </div>
  </section>
 
@@ -646,7 +628,7 @@ Add Row
     <li><strong>Course requirements:</strong> you must complete every course required for your degree. Credits for an F grade do not apply toward graduation.</li>
     <li><strong>Transfer credits:</strong> they count toward your degree but not toward your NSU CGPA.</li>
    </ul>
-   <p style="margin-top:14px;">Graduate degrees have their own minimum CGPA, set by each program, so check with your program office for the exact figure for your MSc, MBA or other graduate degree.</p>
+   <p>Graduate degrees have their own minimum CGPA, set by each program, so check with your program office for the exact figure for your MSc, MBA or other graduate degree.</p>
   </div>
  </section>
 
@@ -658,7 +640,7 @@ Add Row
   </div></div>
   <div class="seo-content-card">
    <p>NSU's Office of the Controller of Examinations lists three levels of Latin honors for graduating <strong>undergraduate</strong> students, based on final CGPA:</p>
-   <div class="table-wrap" style="margin-top:8px;">
+   <div class="table-wrap">
     <table>
      <thead><tr><th>Award</th><th>Final CGPA</th></tr></thead>
      <tbody>
@@ -668,8 +650,8 @@ Add Row
      </tbody>
     </table>
    </div>
-   <p style="margin-top:14px;">NSU also awards gold medals. The <strong>Chancellor's Gold Medal</strong> is for the recipients of the highest CGPA in the undergraduate and graduate programs, and the <strong>Vice Chancellor's Gold Medal</strong> is for the recipients of the second-highest CGPA. NSU's published selection principles for the valedictorian and gold medalists look at the highest CGPA in the graduating cohort and consistency in maintaining a high CGPA throughout the program.</p>
-   <p style="margin-top:10px;">Thresholds can be revised, so confirm the current figures with the Office of the Controller of Examinations. If you are aiming for a Latin honor, track your CGPA every semester with the calculator above.</p>
+   <p>NSU also awards gold medals. The <strong>Chancellor's Gold Medal</strong> is for the recipients of the highest CGPA in the undergraduate and graduate programs, and the <strong>Vice Chancellor's Gold Medal</strong> is for the recipients of the second-highest CGPA. NSU's published selection principles for the valedictorian and gold medalists look at the highest CGPA in the graduating cohort and consistency in maintaining a high CGPA throughout the program.</p>
+   <p>Thresholds can be revised, so confirm the current figures with the Office of the Controller of Examinations. If you are aiming for a Latin honor, track your CGPA every semester with the calculator above.</p>
   </div>
  </section>
 
@@ -718,7 +700,7 @@ Add Row
   </div></div>
   <div class="seo-content-card">
    <p>Only partly. BRAC University and Independent University, Bangladesh (IUB) use North American-style grade points such as A = 4.00, A− = 3.70 and B+ = 3.30, but their percentage bands are not the same as NSU's (for example, A− starts at 85% there and at 90% at NSU). Pick grades by the letter on your own transcript, and check your university's table in case it includes a grade this calculator does not list. East West University (EWU) publishes the UGC-style table (A+ = 4.00 at 80% and above), so EWU students should use the <a href="https://cgpacalculator.dev/cgpa-calculator">CGPA Calculator</a>. American International University-Bangladesh (AIUB) and United International University (UIU) publish their own tables, which can differ from NSU's, so this calculator may not match their transcripts.</p>
-   <p style="margin-top:10px;">Retake rules and probation thresholds also differ between universities, so cross-check your final CGPA against your own university's official grading policy or student portal instead of assuming every rule on this page applies.</p>
+   <p>Retake rules and probation thresholds also differ between universities, so cross-check your final CGPA against your own university's official grading policy or student portal instead of assuming every rule on this page applies.</p>
   </div>
  </section>
 
@@ -806,8 +788,8 @@ Add Row
    <a href="https://cgpacalculator.dev/cgpa-formula" class="blog-card"><span class="blog-card-num">→</span><h3>CGPA Formula</h3><p>See the credit-weighted formula behind CGPA, with worked examples you can follow by hand.</p><span class="blog-card-arrow">Read guide →</span></a>
    <a href="https://cgpacalculator.dev/good-cgpa" class="blog-card"><span class="blog-card-num">→</span><h3>What Is a Good CGPA?</h3><p>Find out what your CGPA means for jobs, graduate school, and scholarships, with realistic benchmarks by field.</p><span class="blog-card-arrow">Read guide →</span></a>
   </div>
-  <div style="text-align:center;margin-top:20px;">
-   <a class="btn-cta" href="https://cgpacalculator.dev/cgpa-information" style="width:auto;">Browse All CGPA Guides →</a>
+  <div>
+   <a class="btn-cta" href="https://cgpacalculator.dev/cgpa-information">Browse All CGPA Guides →</a>
   </div>
  </section>
 

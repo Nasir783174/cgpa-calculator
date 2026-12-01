@@ -3,7 +3,6 @@
 <head>
  <meta charset="UTF-8" />
  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
- <meta name="theme-color" content="#FFFFFF" />
  <title>CGPA Calculator to Calculate Semester GPA and Overall CGPA</title>
  <link rel="canonical" href="https://cgpacalculator.dev/cgpa-calculator" />
  <meta name="description" content="Use the CGPA calculator on the Bangladesh UGC 4.00 scale. Enter course grades and credit hours to get semester GPA, overall CGPA and a target plan." />
@@ -23,15 +22,10 @@
  <meta name="twitter:description" content="Use the CGPA calculator on the Bangladesh UGC 4.00 scale. Enter course grades and credit hours to get semester GPA, overall CGPA and a target plan." />
  <meta name="twitter:image" content="https://cgpacalculator.dev/cgpa-calculator.webp" />
  <link rel="icon" type="image/webp" href="cgpa-calculator-logo.webp" />
-  <link rel="preload" href="fonts/inter-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin />
-  <link rel="stylesheet" href="style.css?v=20261126b" />
  <script defer src="nav.js?v=20261008b"></script>
  <script defer src="calculator-core.js?v=20261126b"></script>
  <script defer src="scale-standard.js?v=20261006b"></script>
  <script src="analytics.js?v=20261122b" defer></script>
- <meta name="google-adsense-account" content="ca-pub-6876242336772693" />
- <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6876242336772693"
-     crossorigin="anonymous"></script>
  
  <meta name="google-site-verification" content="euvaC8yQmQ0gEXwuGFXI_nS4S3VFbsI_gxWL7Fpsbpg" />
  <meta name="msvalidate.01" content="71C0921EC3367979D0DF5595EA15F657" />
@@ -340,18 +334,6 @@
 
  <!-- MAIN -->
  <main class="main-content" id="calculator">
- <!-- ad placement -->
- <div class="ad-top" style="margin:0 0 20px;text-align:center;overflow:hidden">
-  <ins class="adsbygoogle"
-     style="display:block"
-     data-ad-client="ca-pub-6876242336772693"
-     data-ad-slot="7888840011"
-     data-ad-format="auto"
-     data-full-width-responsive="true"></ins>
-  <script>
-     (adsbygoogle = window.adsbygoogle || []).push({});
-  </script>
- </div>
 
   <nav class="breadcrumb" aria-label="Breadcrumb">
    <a href="https://cgpacalculator.dev/">Home</a>
@@ -445,15 +427,15 @@
    </div>
    <div class="sgpa-table-wrap">
     <div class="sgpa-table-header">
-     <span>Semester</span><span>SGPA</span><span>Credits <small style="font-weight:400;opacity:.7">(optional)</small></span><span></span>
+     <span>Semester</span><span>SGPA</span><span>Credits <small>(optional)</small></span><span></span>
     </div>
     <div id="sgpaRowsContainer"><div class="sgpa-row" data-prerender inert data-row-id="1"><input type="text" class="sgpa-sem-name" placeholder="Semester 1" value="Semester 1"><input type="number" class="sgpa-val-input" placeholder="SGPA" min="0" max="4" step="0.01"><input type="number" class="sgpa-credit-input" placeholder="Credits" min="1" step="1" title="Total credits for this semester"><button class="btn-delete-sgpa" title="Remove row"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg></button></div></div>
    </div>
-   <p style="font-size:12px;color:var(--text-3);margin:6px 0 10px;line-height:1.6;">
+   <p>
     Enter credits per semester for a <strong>credit-weighted CGPA</strong>. Leave credits blank for a simple average.
-    <span id="sgpaWeightedNote" style="display:none;color:var(--accent);font-weight:600;margin-left:4px;">✓ Weighted</span>
+    <span id="sgpaWeightedNote" style="display:none">✓ Weighted</span>
    </p>
-   <p id="sgpaMissingCreditWarning" role="alert" style="display:none;font-size:12.5px;color:#12242B;background:#F7F4EE;border:1px solid rgba(18,36,43,.18);border-radius:8px;padding:8px 12px;margin:0 0 10px;line-height:1.6;font-weight:600;"></p>
+   <p id="sgpaMissingCreditWarning" role="alert" style="display:none"></p>
    <button class="btn-add-row" id="addSGPARow">
     <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
     Add Row
@@ -494,7 +476,7 @@
      <div class="how-step"><div class="step-num">6</div><div class="step-body"><h3>Set a target CGPA</h3><p>In the <strong>Target CGPA</strong> section, enter the CGPA you want and the credits you have left. The calculator shows the GPA you need in those credits.</p></div></div>
      <div class="how-step"><div class="step-num">7</div><div class="step-body"><h3>Download the report</h3><p>Click <strong>Download Report</strong> to save your semesters, courses, SGPAs and CGPA as an HTML file that you can open in a browser or print.</p></div></div>
     </div>
-    <p style="margin-top:16px;">Already know your SGPAs? Use the <strong>SGPA → CGPA</strong> section above. Enter each semester's SGPA and credits to get a credit-weighted CGPA.</p>
+    <p>Already know your SGPAs? Use the <strong>SGPA → CGPA</strong> section above. Enter each semester's SGPA and credits to get a credit-weighted CGPA.</p>
    </div>
   </section>
 
@@ -508,7 +490,7 @@
    </div></div>
    <div class="seo-content-card">
     <p>This table is the grading scheme approved by the University Grants Commission (UGC). National University and most public universities follow it, and so do some private universities. Many other private universities use their own tables.</p>
-    <div class="table-wrap" style="margin-top:16px;">
+    <div class="table-wrap">
      <table>
       <thead><tr><th>Marks (%)</th><th>Letter Grade</th><th>Grade Point</th></tr></thead>
       <tbody>
@@ -525,8 +507,8 @@
       </tbody>
      </table>
     </div>
-    <p style="margin-top:16px;">Rules for failed courses and retakes depend on your university, so check its grading policy before you use a result for anything official.</p>
-    <p style="margin-top:10px;">Related guides: the Bangla guide <a href="https://cgpacalculator.dev/cgpa-ki">সিজিপিএ (CGPA) কী?</a>, <a href="https://cgpacalculator.dev/good-cgpa">what a good CGPA is in Bangladesh</a>, <a href="https://cgpacalculator.dev/cgpa-for-jobs">whether CGPA matters for jobs</a>, <a href="https://cgpacalculator.dev/cgpa-for-scholarships">CGPA requirements for scholarships</a>, and a <a href="https://cgpacalculator.dev/best-online-cgpa-calculator">comparison of the best online CGPA calculators</a>.</p>
+    <p>Rules for failed courses and retakes depend on your university, so check its grading policy before you use a result for anything official.</p>
+    <p>Related guides: the Bangla guide <a href="https://cgpacalculator.dev/cgpa-ki">সিজিপিএ (CGPA) কী?</a>, <a href="https://cgpacalculator.dev/good-cgpa">what a good CGPA is in Bangladesh</a>, <a href="https://cgpacalculator.dev/cgpa-for-jobs">whether CGPA matters for jobs</a>, <a href="https://cgpacalculator.dev/cgpa-for-scholarships">CGPA requirements for scholarships</a>, and a <a href="https://cgpacalculator.dev/best-online-cgpa-calculator">comparison of the best online CGPA calculators</a>.</p>
    </div>
   </section>
 
@@ -540,7 +522,7 @@
    </div></div>
    <div class="seo-content-card">
     <p>Universities do not all grade the same way. This calculator uses the UGC scale from the table above, so the result will be wrong if your university uses a different one. Find your scale below and use the matching calculator.</p>
-    <div class="table-wrap" style="margin-top:16px;">
+    <div class="table-wrap">
      <table>
       <thead><tr><th>Grading Scale</th><th>Grading Pattern</th><th>Use This Calculator</th></tr></thead>
       <tbody>
@@ -553,10 +535,10 @@
       </tbody>
      </table>
     </div>
-    <p style="margin-top:16px;"><strong>Follows the UGC scale:</strong> National University (NU), most public universities such as DU, BUET, JU, CU and RU, and some private universities such as BUBT.</p>
-    <p style="margin-top:10px;"><strong>Uses its own table:</strong> many private universities, for example NSU, BRAC University, IUB, UIU, ULAB, AIUB and East Delta University. If yours grades A = 4.00 and A− = 3.70, use the <a href="https://cgpacalculator.dev/nsu-cgpa-calculator">NSU CGPA Calculator</a>. Otherwise follow your university's own grade table.</p>
-    <p style="margin-top:10px;">Not sure? Check your transcript or your university's grading policy.</p>
-    <p style="margin-top:10px;font-size:13px;color:var(--text-3);">Tip: If your department publishes results year by year instead of semester by semester, add each academic year as one "semester" and enter the total credits for that year.</p>
+    <p><strong>Follows the UGC scale:</strong> National University (NU), most public universities such as DU, BUET, JU, CU and RU, and some private universities such as BUBT.</p>
+    <p><strong>Uses its own table:</strong> many private universities, for example NSU, BRAC University, IUB, UIU, ULAB, AIUB and East Delta University. If yours grades A = 4.00 and A− = 3.70, use the <a href="https://cgpacalculator.dev/nsu-cgpa-calculator">NSU CGPA Calculator</a>. Otherwise follow your university's own grade table.</p>
+    <p>Not sure? Check your transcript or your university's grading policy.</p>
+    <p>Tip: If your department publishes results year by year instead of semester by semester, add each academic year as one "semester" and enter the total credits for that year.</p>
    </div>
   </section>
 
@@ -591,7 +573,7 @@
 
     <h3>CGPA Calculation Example</h3>
     <p>Take a student who has completed these four courses:</p>
-    <div class="table-wrap" style="margin-top:12px;">
+    <div class="table-wrap">
      <table>
       <thead><tr><th>Course</th><th>Credit Hours</th><th>Grade</th><th>Grade Point</th></tr></thead>
       <tbody>
@@ -602,8 +584,8 @@
       </tbody>
      </table>
     </div>
-    <p style="margin-top:16px;"><strong>Step 1: Calculate Weighted Grade Points</strong></p>
-    <div class="table-wrap" style="margin-top:8px;">
+    <p><strong>Step 1: Calculate Weighted Grade Points</strong></p>
+    <div class="table-wrap">
      <table>
       <thead><tr><th>Course</th><th>Credit Hours</th><th>Grade Point</th><th>Weighted Grade Points</th></tr></thead>
       <tbody>
@@ -611,22 +593,22 @@
        <tr><td>Physics</td><td>4</td><td>4.00</td><td>16.00</td></tr>
        <tr><td>English</td><td>2</td><td>3.25</td><td>6.50</td></tr>
        <tr><td>Computer Science</td><td>3</td><td>3.50</td><td>10.50</td></tr>
-       <tr style="font-weight:600;background:var(--surface-2,rgba(0,0,0,.04));"><td colspan="3">Total</td><td>44.25</td></tr>
+       <tr><td colspan="3">Total</td><td>44.25</td></tr>
       </tbody>
      </table>
     </div>
-    <p style="margin-top:16px;"><strong>Step 2: Apply the CGPA Formula</strong></p>
-    <div class="formula-display" style="margin-top:8px;">
+    <p><strong>Step 2: Apply the CGPA Formula</strong></p>
+    <div class="formula-display">
      <div class="formula-inner">
       <strong class="formula-label">CGPA =</strong>
       <div class="formula-fraction">
        <span class="formula-top">44.25</span>
        <span class="formula-bottom">12</span>
       </div>
-      <strong class="formula-label" style="margin-left:12px;">= 3.69</strong>
+      <strong class="formula-label">= 3.69</strong>
      </div>
     </div>
-    <p style="margin-top:12px;">So the student's CGPA is <strong>3.69</strong> on the 4.00 scale.</p>
+    <p>So the student's CGPA is <strong>3.69</strong> on the 4.00 scale.</p>
     <p>For more worked examples, read our <a href="https://cgpacalculator.dev/how-to-calculate-cgpa">step-by-step guide to calculating CGPA</a> or the <a href="https://cgpacalculator.dev/cgpa-formula">CGPA formula guide</a>.</p>
    </div>
   </section>
@@ -672,7 +654,7 @@
    </div></div>
    <div class="seo-content-card">
     <p>GPA and CGPA are related, but they cover different periods.</p>
-    <div class="table-wrap" style="margin-top:16px;">
+    <div class="table-wrap">
      <table>
       <thead><tr><th>Aspect</th><th>GPA (Grade Point Average)</th><th>CGPA (Cumulative GPA)</th></tr></thead>
       <tbody>
@@ -686,7 +668,7 @@
       </tbody>
      </table>
     </div>
-    <p style="margin-top:16px;"><strong>GPA tells you how you did this semester.</strong> <strong>CGPA tells you how you have done across your whole degree.</strong> For more detail, see our <a href="https://cgpacalculator.dev/cgpa-vs-gpa">CGPA vs GPA comparison guide</a> for more insights.</p>
+    <p><strong>GPA tells you how you did this semester.</strong> <strong>CGPA tells you how you have done across your whole degree.</strong> For more detail, see our <a href="https://cgpacalculator.dev/cgpa-vs-gpa">CGPA vs GPA comparison guide</a> for more insights.</p>
    </div>
   </section>
 
@@ -788,8 +770,8 @@
     <a href="https://cgpacalculator.dev/cgpa-for-jobs" class="blog-card"><span class="blog-card-num">05</span><h3>Does CGPA Matter for Jobs?</h3><p>When employers ask for CGPA, and what to do if yours is lower than you want.</p><span class="blog-card-arrow">Read guide →</span></a>
     <a href="https://cgpacalculator.dev/improve-cgpa" class="blog-card"><span class="blog-card-num">06</span><h3>How to Improve Your CGPA</h3><p>How to raise your CGPA, including credit weighting and retakes.</p><span class="blog-card-arrow">Read guide →</span></a>
    </div>
-   <div style="text-align:center;margin-top:24px;">
-    <a href="https://cgpacalculator.dev/cgpa-information" style="display:inline-block;padding:12px 28px;background:var(--accent);color:var(--on-accent);border-radius:8px;text-decoration:none;font-weight:600;font-size:14px;">View All CGPA Guides →</a>
+   <div>
+    <a href="https://cgpacalculator.dev/cgpa-information">View All CGPA Guides →</a>
    </div>
   </section>
  </main>

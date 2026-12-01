@@ -3,7 +3,6 @@
 <head>
  <meta charset="UTF-8" />
  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
- <meta name="theme-color" content="#FFFFFF" />
  <title>10 Point CGPA Calculator for SGPA and Semester Grades</title>
  <link rel="canonical" href="https://cgpacalculator.dev/10-point-cgpa-calculator" />
  <meta name="description" content="Use the 10 point CGPA calculator to find your overall CGPA from course grades and credits, convert semester SGPA to CGPA and plan your target result." />
@@ -24,8 +23,6 @@
  <meta name="twitter:image" content="https://cgpacalculator.dev/10-point-cgpa-calculator.webp" />
  <meta name="twitter:image:alt" content="CGPA formula for the 10 point scale: sum of grade point times credits divided by total credits" />
  <link rel="icon" type="image/webp" href="cgpa-calculator-logo.webp" />
-  <link rel="preload" href="fonts/inter-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin />
-  <link rel="stylesheet" href="style.css?v=20261126b" />
  <script defer src="nav.js?v=20261008b"></script>
  <script defer src="calculator-core.js?v=20261126b"></script>
  <script defer src="scale-ten.js?v=20261006b"></script>
@@ -258,9 +255,6 @@
  <meta name="google-site-verification" content="euvaC8yQmQ0gEXwuGFXI_nS4S3VFbsI_gxWL7Fpsbpg" />
  <meta name="msvalidate.01" content="71C0921EC3367979D0DF5595EA15F657" />
  <script src="analytics.js?v=20261122b" defer></script>
- <meta name="google-adsense-account" content="ca-pub-6876242336772693" />
- <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6876242336772693"
-     crossorigin="anonymous"></script>
  
  
 </head>
@@ -323,18 +317,6 @@
 </div>
 
 <main class="main-content" id="calculator">
- <!-- ad placement -->
- <div class="ad-top" style="margin:0 0 20px;text-align:center;overflow:hidden">
-  <ins class="adsbygoogle"
-     style="display:block"
-     data-ad-client="ca-pub-6876242336772693"
-     data-ad-slot="7888840011"
-     data-ad-format="auto"
-     data-full-width-responsive="true"></ins>
-  <script>
-     (adsbygoogle = window.adsbygoogle || []).push({});
-  </script>
- </div>
 
 
  <!-- ===== BREADCRUMB ===== -->
@@ -409,7 +391,7 @@
    <div class="sgpa-table-header"><span>Semester</span><span>SGPA</span><span></span></div>
    <div id="sgpaRowsContainer"><div class="sgpa-row" data-prerender inert data-row-id="1"><input type="text" class="sgpa-sem-name" placeholder="Semester 1" value="Semester 1"><input type="number" class="sgpa-val-input" placeholder="SGPA" min="0" max="10" step="0.01"><input type="number" class="sgpa-credit-input" placeholder="Credits" min="1" step="1" title="Total credits for this semester"><button class="btn-delete-sgpa" title="Remove row"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg></button></div></div>
   </div>
-  <p id="sgpaMissingCreditWarning" role="alert" style="display:none;font-size:12.5px;color:#12242B;background:#F7F4EE;border:1px solid rgba(18,36,43,.18);border-radius:8px;padding:8px 12px;margin:0 0 10px;line-height:1.6;font-weight:600;"></p>
+  <p id="sgpaMissingCreditWarning" role="alert" style="display:none"></p>
   <button class="btn-add-row" id="addSGPARow">
    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
    Add Row
@@ -439,8 +421,8 @@
   </div></div>
   <div class="seo-content-card">
    <p>The grade dropdown follows the common UGC style letter grades, and each grade carries a fixed number of grade points.</p>
-   <div class="table-wrap" style="margin:14px 0;">
-    <table style="min-width:0">
+   <div class="table-wrap">
+    <table>
      <thead><tr><th>Grade</th><th>Points</th><th>Grade</th><th>Points</th></tr></thead>
      <tbody>
       <tr><td><strong>O</strong></td><td>10</td><td><strong>B</strong></td><td>6</td></tr>
@@ -451,8 +433,8 @@
     </table>
    </div>
    <p>Once you add courses, the calculator labels your CGPA with the bands below. These are the calculator's own labels, not an official class or division.</p>
-   <div class="table-wrap" style="margin:14px 0;">
-    <table style="min-width:0">
+   <div class="table-wrap">
+    <table>
      <thead><tr><th>CGPA</th><th>Label</th></tr></thead>
      <tbody>
       <tr><td>9.00 to 10.00</td><td>Outstanding</td></tr>
@@ -486,8 +468,8 @@
    <h2 class="section-title" id="how-to-calculate-heading">How to Calculate CGPA on a 10 Point Scale</h2>
   </div></div>
   <div class="seo-content-card">
-   <figure style="margin:0 0 24px;text-align:center;">
-    <img src="10-point-cgpa-calculator.webp" alt="CGPA formula for the 10 point scale: sum of grade point times credits divided by total credits" width="800" height="450" loading="lazy" style="max-width:100%;height:auto;border-radius:10px;" />
+   <figure>
+    <img src="10-point-cgpa-calculator.webp" alt="CGPA formula for the 10 point scale: sum of grade point times credits divided by total credits" width="800" height="450" loading="lazy" />
    </figure>
    <p>Multiply each course's grade points by its credits, add up these credit points, then divide by the total credits.</p>
    <div class="formula-display">
@@ -501,7 +483,7 @@
    </div>
    <p>If every course has the same credits, CGPA is the plain average of grade points. For example, grade points 9, 8, 10, 7 and 8 give (9 + 8 + 10 + 7 + 8) ÷ 5 = 8.4.</p>
    <h3>Example with different credits</h3>
-   <div class="table-wrap" style="margin:14px 0;">
+   <div class="table-wrap">
     <table>
      <thead><tr><th>Course</th><th>Credits</th><th>Grade</th><th>Grade points</th><th>Credit points</th></tr></thead>
      <tbody>
@@ -525,7 +507,7 @@
   </div></div>
   <div class="seo-content-card">
    <p>Weight each semester's SGPA by that semester's credits: CGPA = Σ(SGPA × semester credits) ÷ Σ semester credits.</p>
-   <div class="table-wrap" style="margin:14px 0;">
+   <div class="table-wrap">
     <table>
      <thead><tr><th>Semester</th><th>SGPA</th><th>Credits</th><th>SGPA × credits</th></tr></thead>
      <tbody>
@@ -559,7 +541,7 @@
   </div></div>
   <div class="seo-content-card">
    <p>This calculator gives CGPA only. Percentage rules differ by university, so use the formula your university publishes. Three formulas are common:</p>
-   <div class="table-wrap" style="margin:14px 0;">
+   <div class="table-wrap">
     <table>
      <thead><tr><th>CGPA</th><th>× 9.5 (CBSE)</th><th>(CGPA − 0.75) × 10 (AICTE)</th><th>× 10</th></tr></thead>
      <tbody>
@@ -581,7 +563,7 @@
    <h2 class="section-title" id="cgpa-vs-gpa-vs-sgpa-heading">SGPA vs CGPA vs GPA</h2>
   </div></div>
   <div class="seo-content-card">
-   <div class="table-wrap" style="margin:14px 0;">
+   <div class="table-wrap">
     <table>
      <thead><tr><th>Term</th><th>Full form</th><th>Covers</th><th>Typical use</th></tr></thead>
      <tbody>
@@ -654,8 +636,8 @@
    <a href="https://cgpacalculator.dev/how-to-calculate-cgpa" class="blog-card"><span class="blog-card-num">→</span><h3>How to Calculate CGPA</h3><p>Step-by-step formulas and worked examples for the 10 point scale and other grading scales.</p><span class="blog-card-arrow">Read guide →</span></a>
    <a href="https://cgpacalculator.dev/improve-cgpa" class="blog-card"><span class="blog-card-num">→</span><h3>How to Improve Your CGPA</h3><p>Ten strategies, from focusing on high-credit subjects to retaking low grades.</p><span class="blog-card-arrow">Read guide →</span></a>
   </div>
-  <div style="text-align:center;margin-top:20px;">
-   <a class="btn-cta" href="https://cgpacalculator.dev/cgpa-information" style="width:auto;">Browse All CGPA Guides →</a>
+  <div>
+   <a class="btn-cta" href="https://cgpacalculator.dev/cgpa-information">Browse All CGPA Guides →</a>
   </div>
  </section>
 

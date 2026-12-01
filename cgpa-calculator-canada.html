@@ -3,7 +3,6 @@
 <head>
  <meta charset="UTF-8" />
  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
- <meta name="theme-color" content="#FFFFFF" />
  <title>CGPA Calculator Canada for 4.33 University Grade Scale</title>
  <link rel="canonical" href="https://cgpacalculator.dev/cgpa-calculator-canada" />
  <meta name="description" content="Use the CGPA Calculator Canada to calculate GPA on a 4.33 scale. Add course grades and credits to review semester results and cumulative average." />
@@ -24,8 +23,6 @@
  <meta name="twitter:image" content="https://cgpacalculator.dev/cgpa-calculator-canada.webp" />
  <meta name="twitter:image:alt" content="Canadian GPA formula on the 4.33 scale" />
  <link rel="icon" type="image/webp" href="cgpa-calculator-logo.webp" />
-  <link rel="preload" href="fonts/inter-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin />
-  <link rel="stylesheet" href="style.css?v=20261126b" />
  <script defer src="nav.js?v=20261008b"></script>
  <script defer src="calculator-core.js?v=20261126b"></script>
  <script defer src="scale-canadian.js?v=20261006b"></script>
@@ -287,9 +284,6 @@
  <meta name="google-site-verification" content="euvaC8yQmQ0gEXwuGFXI_nS4S3VFbsI_gxWL7Fpsbpg" />
  <meta name="msvalidate.01" content="71C0921EC3367979D0DF5595EA15F657" />
  <script src="analytics.js?v=20261122b" defer></script>
- <meta name="google-adsense-account" content="ca-pub-6876242336772693" />
- <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6876242336772693"
-     crossorigin="anonymous"></script>
  
  
 </head>
@@ -350,18 +344,6 @@
 </div>
 
 <main class="main-content" id="calculator">
- <!-- ad placement -->
- <div class="ad-top" style="margin:0 0 20px;text-align:center;overflow:hidden">
-  <ins class="adsbygoogle"
-     style="display:block"
-     data-ad-client="ca-pub-6876242336772693"
-     data-ad-slot="7888840011"
-     data-ad-format="auto"
-     data-full-width-responsive="true"></ins>
-  <script>
-     (adsbygoogle = window.adsbygoogle || []).push({});
-  </script>
- </div>
 
  <nav class="breadcrumb" aria-label="Breadcrumb">
   <a href="https://cgpacalculator.dev/">Home</a>
@@ -430,7 +412,7 @@ Download Report
 <div class="sgpa-table-header"><span>Semester</span><span>SGPA</span><span></span></div>
 <div id="sgpaRowsContainer"><div class="sgpa-row" data-prerender inert data-row-id="1"><input type="text" class="sgpa-sem-name" placeholder="Semester 1" value="Semester 1"><input type="number" class="sgpa-val-input" placeholder="SGPA" min="0" max="4.33" step="0.01"><input type="number" class="sgpa-credit-input" placeholder="Credits" min="1" step="1" title="Total credits for this semester"><button class="btn-delete-sgpa" title="Remove row"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg></button></div></div>
 </div>
-<p id="sgpaMissingCreditWarning" role="alert" style="display:none;font-size:12.5px;color:#12242B;background:#F7F4EE;border:1px solid rgba(18,36,43,.18);border-radius:8px;padding:8px 12px;margin:0 0 10px;line-height:1.6;font-weight:600;"></p>
+<p id="sgpaMissingCreditWarning" role="alert" style="display:none"></p>
 <button class="btn-add-row" id="addSGPARow">
 <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
 Add Row
@@ -444,7 +426,7 @@ Add Row
   </div></div>
   <div class="seo-content-card">
    <p>This CGPA calculator for Canada converts letter grades to 4.33 grade points, weights each course by its credits, and returns your semester GPA and cumulative GPA (CGPA). Add your courses in the calculator above and the results update as you type. It works as a 4.33 grade calculator for SFU and Toronto Metropolitan University (TMU), and as a UBC CGPA calculator when you enter letter grades or convert percentages with the UBC table further down.</p>
-   <p style="margin-top:12px;">Canada has no national GPA scale. The same A+ is worth 4.33 at some schools, 4.30 at others and 4.00 at others, so check your school's scale in the comparison below before you rely on a result.</p>
+   <p>Canada has no national GPA scale. The same A+ is worth 4.33 at some schools, 4.30 at others and 4.00 at others, so check your school's scale in the comparison below before you rely on a result.</p>
   </div>
  </section>
 
@@ -455,7 +437,7 @@ Add Row
   </div></div>
   <div class="seo-content-card">
    <p>GPA, or grade point average, is the credit-weighted average of the grade points you earn. Each letter grade maps to a grade point value, that value is multiplied by the course credits, and the total is divided by your total credits. Because of the weighting, a 6-credit course moves your GPA twice as much as a 3-credit course.</p>
-   <p style="margin-top:12px;">Most Canadian transcripts report a term GPA (also called sessional GPA) and a cumulative GPA. CGPA is the short form of cumulative GPA. Some schools, UBC among them, grade by percentage, so a GPA often appears only when an application, scholarship or credential evaluator asks for one. Read <a href="https://cgpacalculator.dev/what-is-cgpa">What Is CGPA?</a> for the full definition.</p>
+   <p>Most Canadian transcripts report a term GPA (also called sessional GPA) and a cumulative GPA. CGPA is the short form of cumulative GPA. Some schools, UBC among them, grade by percentage, so a GPA often appears only when an application, scholarship or credential evaluator asks for one. Read <a href="https://cgpacalculator.dev/what-is-cgpa">What Is CGPA?</a> for the full definition.</p>
   </div>
  </section>
 
@@ -466,7 +448,7 @@ Add Row
   </div></div>
   <div class="seo-content-card">
    <p>Honours entry, Dean's List standing, scholarship renewals, exchange placements, co-op and internship screening, and graduate admission all set a minimum average, and the cut-off is usually written on the program or award page. Some employers ask new graduates for it as well.</p>
-   <p style="margin-top:12px;">Calculate it before a deadline, not after. If an award needs 3.67 and you sit at 3.52, the Target CGPA planner above shows the GPA you need on your remaining credits.</p>
+   <p>Calculate it before a deadline, not after. If an award needs 3.67 and you sit at 3.52, the Target CGPA planner above shows the GPA you need on your remaining credits.</p>
   </div>
  </section>
 
@@ -477,154 +459,154 @@ Add Row
   </div></div>
   <div class="seo-content-card">
    <p>On the 4.33 scale an A+ is worth 4.33, an A is worth 4.00, and each step down loses about 0.33. This is the scale in the calculator's grade menu. The table also shows the percentage band behind each letter at UBC and TMU, because the bands differ by school.</p>
-<div style="overflow-x:auto;margin-top:16px;">
-<table style="width:100%;border-collapse:collapse;font-size:14px;">
-<thead><tr style="background:var(--bg-2,#f5f5f5);">
-<th style="padding:10px 14px;text-align:left;font-weight:600;border-bottom:2px solid var(--border,#e0e0e0);">Letter Grade</th>
-<th style="padding:10px 14px;text-align:left;font-weight:600;border-bottom:2px solid var(--border,#e0e0e0);">Grade Point</th>
-<th style="padding:10px 14px;text-align:left;font-weight:600;border-bottom:2px solid var(--border,#e0e0e0);">UBC Percentage</th>
-<th style="padding:10px 14px;text-align:left;font-weight:600;border-bottom:2px solid var(--border,#e0e0e0);">TMU Percentage</th>
+<div>
+<table>
+<thead><tr>
+<th>Letter Grade</th>
+<th>Grade Point</th>
+<th>UBC Percentage</th>
+<th>TMU Percentage</th>
 </tr></thead><tbody>
-<tr style="border-bottom:1px solid var(--border,#e0e0e0);">
-<td style="padding:9px 14px;">A+</td>
-<td style="padding:9px 14px;font-weight:600;color:var(--accent,#0075DE);">4.33</td>
-<td style="padding:9px 14px;">90–100%</td>
-<td style="padding:9px 14px;">90–100%</td>
+<tr>
+<td>A+</td>
+<td>4.33</td>
+<td>90–100%</td>
+<td>90–100%</td>
 </tr>
-<tr style="border-bottom:1px solid var(--border,#e0e0e0);background:var(--bg-1,#fafafa);">
-<td style="padding:9px 14px;">A</td>
-<td style="padding:9px 14px;font-weight:600;color:var(--accent,#0075DE);">4.00</td>
-<td style="padding:9px 14px;">85–89%</td>
-<td style="padding:9px 14px;">85–89%</td>
+<tr>
+<td>A</td>
+<td>4.00</td>
+<td>85–89%</td>
+<td>85–89%</td>
 </tr>
-<tr style="border-bottom:1px solid var(--border,#e0e0e0);">
-<td style="padding:9px 14px;">A−</td>
-<td style="padding:9px 14px;font-weight:600;color:var(--accent,#0075DE);">3.67</td>
-<td style="padding:9px 14px;">80–84%</td>
-<td style="padding:9px 14px;">80–84%</td>
+<tr>
+<td>A−</td>
+<td>3.67</td>
+<td>80–84%</td>
+<td>80–84%</td>
 </tr>
-<tr style="border-bottom:1px solid var(--border,#e0e0e0);background:var(--bg-1,#fafafa);">
-<td style="padding:9px 14px;">B+</td>
-<td style="padding:9px 14px;font-weight:600;">3.33</td>
-<td style="padding:9px 14px;">76–79%</td>
-<td style="padding:9px 14px;">77–79%</td>
+<tr>
+<td>B+</td>
+<td>3.33</td>
+<td>76–79%</td>
+<td>77–79%</td>
 </tr>
-<tr style="border-bottom:1px solid var(--border,#e0e0e0);">
-<td style="padding:9px 14px;">B</td>
-<td style="padding:9px 14px;font-weight:600;">3.00</td>
-<td style="padding:9px 14px;">72–75%</td>
-<td style="padding:9px 14px;">73–76%</td>
+<tr>
+<td>B</td>
+<td>3.00</td>
+<td>72–75%</td>
+<td>73–76%</td>
 </tr>
-<tr style="border-bottom:1px solid var(--border,#e0e0e0);background:var(--bg-1,#fafafa);">
-<td style="padding:9px 14px;">B−</td>
-<td style="padding:9px 14px;font-weight:600;">2.67</td>
-<td style="padding:9px 14px;">68–71%</td>
-<td style="padding:9px 14px;">70–72%</td>
+<tr>
+<td>B−</td>
+<td>2.67</td>
+<td>68–71%</td>
+<td>70–72%</td>
 </tr>
-<tr style="border-bottom:1px solid var(--border,#e0e0e0);">
-<td style="padding:9px 14px;">C+</td>
-<td style="padding:9px 14px;font-weight:600;">2.33</td>
-<td style="padding:9px 14px;">64–67%</td>
-<td style="padding:9px 14px;">67–69%</td>
+<tr>
+<td>C+</td>
+<td>2.33</td>
+<td>64–67%</td>
+<td>67–69%</td>
 </tr>
-<tr style="border-bottom:1px solid var(--border,#e0e0e0);background:var(--bg-1,#fafafa);">
-<td style="padding:9px 14px;">C</td>
-<td style="padding:9px 14px;font-weight:600;">2.00</td>
-<td style="padding:9px 14px;">60–63%</td>
-<td style="padding:9px 14px;">63–66%</td>
+<tr>
+<td>C</td>
+<td>2.00</td>
+<td>60–63%</td>
+<td>63–66%</td>
 </tr>
-<tr style="border-bottom:1px solid var(--border,#e0e0e0);">
-<td style="padding:9px 14px;">C−</td>
-<td style="padding:9px 14px;font-weight:600;">1.67</td>
-<td style="padding:9px 14px;">55–59%</td>
-<td style="padding:9px 14px;">60–62%</td>
+<tr>
+<td>C−</td>
+<td>1.67</td>
+<td>55–59%</td>
+<td>60–62%</td>
 </tr>
-<tr style="border-bottom:1px solid var(--border,#e0e0e0);background:var(--bg-1,#fafafa);">
-<td style="padding:9px 14px;">D+</td>
-<td style="padding:9px 14px;font-weight:600;">1.33</td>
-<td style="padding:9px 14px;">No D+ grade</td>
-<td style="padding:9px 14px;">57–59%</td>
+<tr>
+<td>D+</td>
+<td>1.33</td>
+<td>No D+ grade</td>
+<td>57–59%</td>
 </tr>
-<tr style="border-bottom:1px solid var(--border,#e0e0e0);">
-<td style="padding:9px 14px;">D</td>
-<td style="padding:9px 14px;font-weight:600;">1.00</td>
-<td style="padding:9px 14px;">50–54%</td>
-<td style="padding:9px 14px;">53–56%</td>
+<tr>
+<td>D</td>
+<td>1.00</td>
+<td>50–54%</td>
+<td>53–56%</td>
 </tr>
-<tr style="border-bottom:1px solid var(--border,#e0e0e0);background:var(--bg-1,#fafafa);">
-<td style="padding:9px 14px;">F</td>
-<td style="padding:9px 14px;font-weight:600;color:#C42A14;">0.00</td>
-<td style="padding:9px 14px;">0–49%</td>
-<td style="padding:9px 14px;">0–49%</td>
+<tr>
+<td>F</td>
+<td>0.00</td>
+<td>0–49%</td>
+<td>0–49%</td>
 </tr>
 </tbody></table></div>
-   <p style="margin-top:12px;font-size:13.5px;">TMU also assigns D− (0.67) for 50 to 52%, which is not in the calculator's grade menu. SFU sets percentage bands by instructor, so they are not listed here.</p>
-   <p style="margin-top:22px;"><strong>4.33 compared with 4.0 and 4.3</strong></p>
-   <p style="margin-top:6px;">The scales agree on A, B, C and D. They split at the A+ and in the decimals of the plus and minus grades, and those small gaps add up across a transcript.</p>
-<div style="overflow-x:auto;margin-top:16px;">
-<table style="width:100%;border-collapse:collapse;font-size:14px;">
-<thead><tr style="background:var(--bg-2,#f5f5f5);">
-<th style="padding:10px 14px;text-align:left;font-weight:600;border-bottom:2px solid var(--border,#e0e0e0);">Letter Grade</th>
-<th style="padding:10px 14px;text-align:left;font-weight:600;border-bottom:2px solid var(--border,#e0e0e0);">4.33 Scale (SFU, TMU, UBC)</th>
-<th style="padding:10px 14px;text-align:left;font-weight:600;border-bottom:2px solid var(--border,#e0e0e0);">4.0 Scale (Toronto, Alberta)</th>
-<th style="padding:10px 14px;text-align:left;font-weight:600;border-bottom:2px solid var(--border,#e0e0e0);">4.3 Scale (Queen's)</th>
+   <p>TMU also assigns D− (0.67) for 50 to 52%, which is not in the calculator's grade menu. SFU sets percentage bands by instructor, so they are not listed here.</p>
+   <p><strong>4.33 compared with 4.0 and 4.3</strong></p>
+   <p>The scales agree on A, B, C and D. They split at the A+ and in the decimals of the plus and minus grades, and those small gaps add up across a transcript.</p>
+<div>
+<table>
+<thead><tr>
+<th>Letter Grade</th>
+<th>4.33 Scale (SFU, TMU, UBC)</th>
+<th>4.0 Scale (Toronto, Alberta)</th>
+<th>4.3 Scale (Queen's)</th>
 </tr></thead><tbody>
-<tr style="border-bottom:1px solid var(--border,#e0e0e0);">
-<td style="padding:9px 14px;">A+</td>
-<td style="padding:9px 14px;font-weight:600;color:var(--accent,#0075DE);">4.33</td>
-<td style="padding:9px 14px;font-weight:600;color:var(--accent,#0075DE);">4.00</td>
-<td style="padding:9px 14px;font-weight:600;color:var(--accent,#0075DE);">4.30</td>
+<tr>
+<td>A+</td>
+<td>4.33</td>
+<td>4.00</td>
+<td>4.30</td>
 </tr>
-<tr style="border-bottom:1px solid var(--border,#e0e0e0);background:var(--bg-1,#fafafa);">
-<td style="padding:9px 14px;">A</td>
-<td style="padding:9px 14px;font-weight:600;">4.00</td>
-<td style="padding:9px 14px;font-weight:600;">4.00</td>
-<td style="padding:9px 14px;font-weight:600;">4.00</td>
+<tr>
+<td>A</td>
+<td>4.00</td>
+<td>4.00</td>
+<td>4.00</td>
 </tr>
-<tr style="border-bottom:1px solid var(--border,#e0e0e0);">
-<td style="padding:9px 14px;">A−</td>
-<td style="padding:9px 14px;font-weight:600;">3.67</td>
-<td style="padding:9px 14px;font-weight:600;">3.70</td>
-<td style="padding:9px 14px;font-weight:600;">3.70</td>
+<tr>
+<td>A−</td>
+<td>3.67</td>
+<td>3.70</td>
+<td>3.70</td>
 </tr>
-<tr style="border-bottom:1px solid var(--border,#e0e0e0);background:var(--bg-1,#fafafa);">
-<td style="padding:9px 14px;">B+</td>
-<td style="padding:9px 14px;font-weight:600;">3.33</td>
-<td style="padding:9px 14px;font-weight:600;">3.30</td>
-<td style="padding:9px 14px;font-weight:600;">3.30</td>
+<tr>
+<td>B+</td>
+<td>3.33</td>
+<td>3.30</td>
+<td>3.30</td>
 </tr>
-<tr style="border-bottom:1px solid var(--border,#e0e0e0);">
-<td style="padding:9px 14px;">B</td>
-<td style="padding:9px 14px;font-weight:600;">3.00</td>
-<td style="padding:9px 14px;font-weight:600;">3.00</td>
-<td style="padding:9px 14px;font-weight:600;">3.00</td>
+<tr>
+<td>B</td>
+<td>3.00</td>
+<td>3.00</td>
+<td>3.00</td>
 </tr>
-<tr style="border-bottom:1px solid var(--border,#e0e0e0);background:var(--bg-1,#fafafa);">
-<td style="padding:9px 14px;">B−</td>
-<td style="padding:9px 14px;font-weight:600;">2.67</td>
-<td style="padding:9px 14px;font-weight:600;">2.70</td>
-<td style="padding:9px 14px;font-weight:600;">2.70</td>
+<tr>
+<td>B−</td>
+<td>2.67</td>
+<td>2.70</td>
+<td>2.70</td>
 </tr>
-<tr style="border-bottom:1px solid var(--border,#e0e0e0);">
-<td style="padding:9px 14px;">C+</td>
-<td style="padding:9px 14px;font-weight:600;">2.33</td>
-<td style="padding:9px 14px;font-weight:600;">2.30</td>
-<td style="padding:9px 14px;font-weight:600;">2.30</td>
+<tr>
+<td>C+</td>
+<td>2.33</td>
+<td>2.30</td>
+<td>2.30</td>
 </tr>
-<tr style="border-bottom:1px solid var(--border,#e0e0e0);background:var(--bg-1,#fafafa);">
-<td style="padding:9px 14px;">C</td>
-<td style="padding:9px 14px;font-weight:600;">2.00</td>
-<td style="padding:9px 14px;font-weight:600;">2.00</td>
-<td style="padding:9px 14px;font-weight:600;">2.00</td>
+<tr>
+<td>C</td>
+<td>2.00</td>
+<td>2.00</td>
+<td>2.00</td>
 </tr>
-<tr style="border-bottom:1px solid var(--border,#e0e0e0);">
-<td style="padding:9px 14px;">C−</td>
-<td style="padding:9px 14px;font-weight:600;">1.67</td>
-<td style="padding:9px 14px;font-weight:600;">1.70</td>
-<td style="padding:9px 14px;font-weight:600;">1.70</td>
+<tr>
+<td>C−</td>
+<td>1.67</td>
+<td>1.70</td>
+<td>1.70</td>
 </tr>
 </tbody></table></div>
-   <p style="margin-top:12px;font-size:13.5px;">D is 1.00 and F is 0.00 on all three scales.</p>
+   <p>D is 1.00 and F is 0.00 on all three scales.</p>
   </div>
  </section>
 
@@ -635,147 +617,147 @@ Add Row
   </div></div>
   <div class="seo-content-card">
    <p>UBC grades courses by percentage and attaches a letter grade to each band: A+ is 90 to 100% and F is 0 to 49% in most faculties. When an application, scholarship or evaluator asks for a GPA, the UBC Faculty of Arts says the conversion depends on the scale the receiving body uses, and it publishes a percentage to 4.33 table for reference.</p>
-   <p style="margin-top:12px;"><strong>Two ways to get a UBC GPA on the 4.33 scale</strong></p>
-   <p style="margin-top:6px;"><strong>By letter grade.</strong> Pick each course's letter in the calculator above. A 78% is a B+, which counts as 3.33.</p>
-   <p style="margin-top:6px;"><strong>By exact percentage.</strong> Look up each percentage in the table below, then weight the values by credits. A 78% is 3.50 in that table.</p>
-   <p style="margin-top:6px;">The two methods give different numbers inside a band. For example, 84% is an A− (3.67 by letter) and 3.90 by percentage. Use the method your evaluator names.</p>
-   <p style="margin-top:20px;"><strong>UBC percentage to 4.33 table</strong></p>
-<div style="overflow-x:auto;margin-top:16px;">
-<table style="width:100%;border-collapse:collapse;font-size:14px;">
-<thead><tr style="background:var(--bg-2,#f5f5f5);">
-<th style="padding:8px 10px;text-align:left;font-weight:600;border-bottom:2px solid var(--border,#e0e0e0);">Percent</th>
-<th style="padding:8px 10px;text-align:left;font-weight:600;border-bottom:2px solid var(--border,#e0e0e0);">GPA</th>
-<th style="padding:8px 10px;text-align:left;font-weight:600;border-bottom:2px solid var(--border,#e0e0e0);">Percent</th>
-<th style="padding:8px 10px;text-align:left;font-weight:600;border-bottom:2px solid var(--border,#e0e0e0);">GPA</th>
+   <p><strong>Two ways to get a UBC GPA on the 4.33 scale</strong></p>
+   <p><strong>By letter grade.</strong> Pick each course's letter in the calculator above. A 78% is a B+, which counts as 3.33.</p>
+   <p><strong>By exact percentage.</strong> Look up each percentage in the table below, then weight the values by credits. A 78% is 3.50 in that table.</p>
+   <p>The two methods give different numbers inside a band. For example, 84% is an A− (3.67 by letter) and 3.90 by percentage. Use the method your evaluator names.</p>
+   <p><strong>UBC percentage to 4.33 table</strong></p>
+<div>
+<table>
+<thead><tr>
+<th>Percent</th>
+<th>GPA</th>
+<th>Percent</th>
+<th>GPA</th>
 </tr></thead><tbody>
-<tr style="border-bottom:1px solid var(--border,#e0e0e0);">
-<td style="padding:6px 10px;">90%</td>
-<td style="padding:6px 10px;font-weight:600;">4.33</td>
-<td style="padding:6px 10px;">69%</td>
-<td style="padding:6px 10px;font-weight:600;">2.70</td>
+<tr>
+<td>90%</td>
+<td>4.33</td>
+<td>69%</td>
+<td>2.70</td>
 </tr>
-<tr style="border-bottom:1px solid var(--border,#e0e0e0);background:var(--bg-1,#fafafa);">
-<td style="padding:6px 10px;">89%</td>
-<td style="padding:6px 10px;font-weight:600;">4.30</td>
-<td style="padding:6px 10px;">68%</td>
-<td style="padding:6px 10px;font-weight:600;">2.65</td>
+<tr>
+<td>89%</td>
+<td>4.30</td>
+<td>68%</td>
+<td>2.65</td>
 </tr>
-<tr style="border-bottom:1px solid var(--border,#e0e0e0);">
-<td style="padding:6px 10px;">88%</td>
-<td style="padding:6px 10px;font-weight:600;">4.20</td>
-<td style="padding:6px 10px;">67%</td>
-<td style="padding:6px 10px;font-weight:600;">2.60</td>
+<tr>
+<td>88%</td>
+<td>4.20</td>
+<td>67%</td>
+<td>2.60</td>
 </tr>
-<tr style="border-bottom:1px solid var(--border,#e0e0e0);background:var(--bg-1,#fafafa);">
-<td style="padding:6px 10px;">87%</td>
-<td style="padding:6px 10px;font-weight:600;">4.10</td>
-<td style="padding:6px 10px;">66%</td>
-<td style="padding:6px 10px;font-weight:600;">2.55</td>
+<tr>
+<td>87%</td>
+<td>4.10</td>
+<td>66%</td>
+<td>2.55</td>
 </tr>
-<tr style="border-bottom:1px solid var(--border,#e0e0e0);">
-<td style="padding:6px 10px;">86%</td>
-<td style="padding:6px 10px;font-weight:600;">4.00</td>
-<td style="padding:6px 10px;">65%</td>
-<td style="padding:6px 10px;font-weight:600;">2.50</td>
+<tr>
+<td>86%</td>
+<td>4.00</td>
+<td>65%</td>
+<td>2.50</td>
 </tr>
-<tr style="border-bottom:1px solid var(--border,#e0e0e0);background:var(--bg-1,#fafafa);">
-<td style="padding:6px 10px;">85%</td>
-<td style="padding:6px 10px;font-weight:600;">3.95</td>
-<td style="padding:6px 10px;">64%</td>
-<td style="padding:6px 10px;font-weight:600;">2.40</td>
+<tr>
+<td>85%</td>
+<td>3.95</td>
+<td>64%</td>
+<td>2.40</td>
 </tr>
-<tr style="border-bottom:1px solid var(--border,#e0e0e0);">
-<td style="padding:6px 10px;">84%</td>
-<td style="padding:6px 10px;font-weight:600;">3.90</td>
-<td style="padding:6px 10px;">63%</td>
-<td style="padding:6px 10px;font-weight:600;">2.30</td>
+<tr>
+<td>84%</td>
+<td>3.90</td>
+<td>63%</td>
+<td>2.30</td>
 </tr>
-<tr style="border-bottom:1px solid var(--border,#e0e0e0);background:var(--bg-1,#fafafa);">
-<td style="padding:6px 10px;">83%</td>
-<td style="padding:6px 10px;font-weight:600;">3.85</td>
-<td style="padding:6px 10px;">62%</td>
-<td style="padding:6px 10px;font-weight:600;">2.20</td>
+<tr>
+<td>83%</td>
+<td>3.85</td>
+<td>62%</td>
+<td>2.20</td>
 </tr>
-<tr style="border-bottom:1px solid var(--border,#e0e0e0);">
-<td style="padding:6px 10px;">82%</td>
-<td style="padding:6px 10px;font-weight:600;">3.80</td>
-<td style="padding:6px 10px;">61%</td>
-<td style="padding:6px 10px;font-weight:600;">2.10</td>
+<tr>
+<td>82%</td>
+<td>3.80</td>
+<td>61%</td>
+<td>2.10</td>
 </tr>
-<tr style="border-bottom:1px solid var(--border,#e0e0e0);background:var(--bg-1,#fafafa);">
-<td style="padding:6px 10px;">81%</td>
-<td style="padding:6px 10px;font-weight:600;">3.75</td>
-<td style="padding:6px 10px;">60%</td>
-<td style="padding:6px 10px;font-weight:600;">2.00</td>
+<tr>
+<td>81%</td>
+<td>3.75</td>
+<td>60%</td>
+<td>2.00</td>
 </tr>
-<tr style="border-bottom:1px solid var(--border,#e0e0e0);">
-<td style="padding:6px 10px;">80%</td>
-<td style="padding:6px 10px;font-weight:600;">3.70</td>
-<td style="padding:6px 10px;">59%</td>
-<td style="padding:6px 10px;font-weight:600;">1.90</td>
+<tr>
+<td>80%</td>
+<td>3.70</td>
+<td>59%</td>
+<td>1.90</td>
 </tr>
-<tr style="border-bottom:1px solid var(--border,#e0e0e0);background:var(--bg-1,#fafafa);">
-<td style="padding:6px 10px;">79%</td>
-<td style="padding:6px 10px;font-weight:600;">3.60</td>
-<td style="padding:6px 10px;">58%</td>
-<td style="padding:6px 10px;font-weight:600;">1.80</td>
+<tr>
+<td>79%</td>
+<td>3.60</td>
+<td>58%</td>
+<td>1.80</td>
 </tr>
-<tr style="border-bottom:1px solid var(--border,#e0e0e0);">
-<td style="padding:6px 10px;">78%</td>
-<td style="padding:6px 10px;font-weight:600;">3.50</td>
-<td style="padding:6px 10px;">57%</td>
-<td style="padding:6px 10px;font-weight:600;">1.70</td>
+<tr>
+<td>78%</td>
+<td>3.50</td>
+<td>57%</td>
+<td>1.70</td>
 </tr>
-<tr style="border-bottom:1px solid var(--border,#e0e0e0);background:var(--bg-1,#fafafa);">
-<td style="padding:6px 10px;">77%</td>
-<td style="padding:6px 10px;font-weight:600;">3.40</td>
-<td style="padding:6px 10px;">56%</td>
-<td style="padding:6px 10px;font-weight:600;">1.60</td>
+<tr>
+<td>77%</td>
+<td>3.40</td>
+<td>56%</td>
+<td>1.60</td>
 </tr>
-<tr style="border-bottom:1px solid var(--border,#e0e0e0);">
-<td style="padding:6px 10px;">76%</td>
-<td style="padding:6px 10px;font-weight:600;">3.30</td>
-<td style="padding:6px 10px;">55%</td>
-<td style="padding:6px 10px;font-weight:600;">1.50</td>
+<tr>
+<td>76%</td>
+<td>3.30</td>
+<td>55%</td>
+<td>1.50</td>
 </tr>
-<tr style="border-bottom:1px solid var(--border,#e0e0e0);background:var(--bg-1,#fafafa);">
-<td style="padding:6px 10px;">75%</td>
-<td style="padding:6px 10px;font-weight:600;">3.20</td>
-<td style="padding:6px 10px;">54%</td>
-<td style="padding:6px 10px;font-weight:600;">1.40</td>
+<tr>
+<td>75%</td>
+<td>3.20</td>
+<td>54%</td>
+<td>1.40</td>
 </tr>
-<tr style="border-bottom:1px solid var(--border,#e0e0e0);">
-<td style="padding:6px 10px;">74%</td>
-<td style="padding:6px 10px;font-weight:600;">3.10</td>
-<td style="padding:6px 10px;">53%</td>
-<td style="padding:6px 10px;font-weight:600;">1.30</td>
+<tr>
+<td>74%</td>
+<td>3.10</td>
+<td>53%</td>
+<td>1.30</td>
 </tr>
-<tr style="border-bottom:1px solid var(--border,#e0e0e0);background:var(--bg-1,#fafafa);">
-<td style="padding:6px 10px;">73%</td>
-<td style="padding:6px 10px;font-weight:600;">3.00</td>
-<td style="padding:6px 10px;">52%</td>
-<td style="padding:6px 10px;font-weight:600;">1.20</td>
+<tr>
+<td>73%</td>
+<td>3.00</td>
+<td>52%</td>
+<td>1.20</td>
 </tr>
-<tr style="border-bottom:1px solid var(--border,#e0e0e0);">
-<td style="padding:6px 10px;">72%</td>
-<td style="padding:6px 10px;font-weight:600;">2.95</td>
-<td style="padding:6px 10px;">51%</td>
-<td style="padding:6px 10px;font-weight:600;">1.10</td>
+<tr>
+<td>72%</td>
+<td>2.95</td>
+<td>51%</td>
+<td>1.10</td>
 </tr>
-<tr style="border-bottom:1px solid var(--border,#e0e0e0);background:var(--bg-1,#fafafa);">
-<td style="padding:6px 10px;">71%</td>
-<td style="padding:6px 10px;font-weight:600;">2.90</td>
-<td style="padding:6px 10px;">50%</td>
-<td style="padding:6px 10px;font-weight:600;">1.00</td>
+<tr>
+<td>71%</td>
+<td>2.90</td>
+<td>50%</td>
+<td>1.00</td>
 </tr>
-<tr style="border-bottom:1px solid var(--border,#e0e0e0);">
-<td style="padding:6px 10px;">70%</td>
-<td style="padding:6px 10px;font-weight:600;">2.80</td>
-<td style="padding:6px 10px;"></td>
-<td style="padding:6px 10px;font-weight:600;"></td>
+<tr>
+<td>70%</td>
+<td>2.80</td>
+<td></td>
+<td></td>
 </tr>
 </tbody></table></div>
-   <p style="margin-top:12px;font-size:13.5px;">Source: UBC Faculty of Arts, percentage equivalencies using a 4.33 GPA scale. UBC has no D+ grade, so D (50 to 54%) is the lowest passing letter.</p>
+   <p>Source: UBC Faculty of Arts, percentage equivalencies using a 4.33 GPA scale. UBC has no D+ grade, so D (50 to 54%) is the lowest passing letter.</p>
   </div>
  </section>
 
@@ -785,66 +767,66 @@ Add Row
    <h2 class="section-title">Canadian GPA Formula</h2>
   </div></div>
   <div class="seo-content-card">
-   <figure style="margin:0 0 24px;text-align:center;">
-    <img src="cgpa-calculator-canada.webp" alt="Canadian GPA formula on the 4.33 scale: sum of grade points times credits, divided by sum of credits" width="800" height="450" loading="lazy" style="max-width:100%;height:auto;border-radius:10px;" />
+   <figure>
+    <img src="cgpa-calculator-canada.webp" alt="Canadian GPA formula on the 4.33 scale: sum of grade points times credits, divided by sum of credits" width="800" height="450" loading="lazy" />
    </figure>
    <p>Schools on the 4.33 scale calculate GPA with one formula:</p>
-   <div style="background:var(--bg-2,#f5f5f5);border-radius:8px;padding:16px 20px;margin:16px 0;font-size:15px;font-weight:600;text-align:center;letter-spacing:0.3px;">GPA = Total Quality Points ÷ Total Credits</div>
+   <div>GPA = Total Quality Points ÷ Total Credits</div>
    <p>Quality points for a course are its grade point multiplied by its credits, so an A (4.00) in a 3-credit course gives 12.00. Round only the final result to two decimals. The <a href="https://cgpacalculator.dev/cgpa-formula">CGPA formula guide</a> covers the formula and its variations.</p>
-   <p style="margin-top:16px;"><strong>Worked example: one semester</strong></p>
-<div style="overflow-x:auto;margin-top:16px;">
-<table style="width:100%;border-collapse:collapse;font-size:14px;">
-<thead><tr style="background:var(--bg-2,#f5f5f5);">
-<th style="padding:10px 14px;text-align:left;font-weight:600;border-bottom:2px solid var(--border,#e0e0e0);">Course</th>
-<th style="padding:10px 14px;text-align:left;font-weight:600;border-bottom:2px solid var(--border,#e0e0e0);">Credits</th>
-<th style="padding:10px 14px;text-align:left;font-weight:600;border-bottom:2px solid var(--border,#e0e0e0);">Grade</th>
-<th style="padding:10px 14px;text-align:left;font-weight:600;border-bottom:2px solid var(--border,#e0e0e0);">Grade Point</th>
-<th style="padding:10px 14px;text-align:left;font-weight:600;border-bottom:2px solid var(--border,#e0e0e0);">Quality Points</th>
+   <p><strong>Worked example: one semester</strong></p>
+<div>
+<table>
+<thead><tr>
+<th>Course</th>
+<th>Credits</th>
+<th>Grade</th>
+<th>Grade Point</th>
+<th>Quality Points</th>
 </tr></thead><tbody>
-<tr style="border-bottom:1px solid var(--border,#e0e0e0);">
-<td style="padding:9px 14px;">Canadian Literature</td>
-<td style="padding:9px 14px;">3</td>
-<td style="padding:9px 14px;">A</td>
-<td style="padding:9px 14px;">4.00</td>
-<td style="padding:9px 14px;">12.00</td>
+<tr>
+<td>Canadian Literature</td>
+<td>3</td>
+<td>A</td>
+<td>4.00</td>
+<td>12.00</td>
 </tr>
-<tr style="border-bottom:1px solid var(--border,#e0e0e0);background:var(--bg-1,#fafafa);">
-<td style="padding:9px 14px;">Statistics</td>
-<td style="padding:9px 14px;">3</td>
-<td style="padding:9px 14px;">A−</td>
-<td style="padding:9px 14px;">3.67</td>
-<td style="padding:9px 14px;">11.01</td>
+<tr>
+<td>Statistics</td>
+<td>3</td>
+<td>A−</td>
+<td>3.67</td>
+<td>11.01</td>
 </tr>
-<tr style="border-bottom:1px solid var(--border,#e0e0e0);">
-<td style="padding:9px 14px;">Microeconomics</td>
-<td style="padding:9px 14px;">3</td>
-<td style="padding:9px 14px;">B+</td>
-<td style="padding:9px 14px;">3.33</td>
-<td style="padding:9px 14px;">9.99</td>
+<tr>
+<td>Microeconomics</td>
+<td>3</td>
+<td>B+</td>
+<td>3.33</td>
+<td>9.99</td>
 </tr>
-<tr style="border-bottom:1px solid var(--border,#e0e0e0);background:var(--bg-1,#fafafa);">
-<td style="padding:9px 14px;">Organizational Behaviour</td>
-<td style="padding:9px 14px;">3</td>
-<td style="padding:9px 14px;">B</td>
-<td style="padding:9px 14px;">3.00</td>
-<td style="padding:9px 14px;">9.00</td>
+<tr>
+<td>Organizational Behaviour</td>
+<td>3</td>
+<td>B</td>
+<td>3.00</td>
+<td>9.00</td>
 </tr>
-<tr style="border-bottom:1px solid var(--border,#e0e0e0);">
-<td style="padding:9px 14px;">Financial Accounting</td>
-<td style="padding:9px 14px;">3</td>
-<td style="padding:9px 14px;">A+</td>
-<td style="padding:9px 14px;">4.33</td>
-<td style="padding:9px 14px;">12.99</td>
+<tr>
+<td>Financial Accounting</td>
+<td>3</td>
+<td>A+</td>
+<td>4.33</td>
+<td>12.99</td>
 </tr>
-<tr style="background:var(--bg-2,#f5f5f5);font-weight:600;">
-<td style="padding:9px 14px;">Total</td>
-<td style="padding:9px 14px;">15</td>
-<td style="padding:9px 14px;">–</td>
-<td style="padding:9px 14px;">–</td>
-<td style="padding:9px 14px;">54.99</td>
+<tr>
+<td>Total</td>
+<td>15</td>
+<td>–</td>
+<td>–</td>
+<td>54.99</td>
 </tr>
 </tbody></table></div>
-   <p style="margin-top:14px;">GPA = 54.99 ÷ 15 = <strong>3.67</strong></p>
+   <p>GPA = 54.99 ÷ 15 = <strong>3.67</strong></p>
   </div>
  </section>
 
@@ -855,43 +837,43 @@ Add Row
   </div></div>
   <div class="seo-content-card">
    <p>CGPA is not the average of your semester GPAs. It is the total quality points from every semester divided by the total credits from every semester, so a heavier semester counts for more.</p>
-<div style="overflow-x:auto;margin-top:16px;">
-<table style="width:100%;border-collapse:collapse;font-size:14px;">
-<thead><tr style="background:var(--bg-2,#f5f5f5);">
-<th style="padding:10px 14px;text-align:left;font-weight:600;border-bottom:2px solid var(--border,#e0e0e0);">Semester</th>
-<th style="padding:10px 14px;text-align:left;font-weight:600;border-bottom:2px solid var(--border,#e0e0e0);">Credits</th>
-<th style="padding:10px 14px;text-align:left;font-weight:600;border-bottom:2px solid var(--border,#e0e0e0);">GPA</th>
-<th style="padding:10px 14px;text-align:left;font-weight:600;border-bottom:2px solid var(--border,#e0e0e0);">Quality Points</th>
+<div>
+<table>
+<thead><tr>
+<th>Semester</th>
+<th>Credits</th>
+<th>GPA</th>
+<th>Quality Points</th>
 </tr></thead><tbody>
-<tr style="border-bottom:1px solid var(--border,#e0e0e0);">
-<td style="padding:9px 14px;">Fall</td>
-<td style="padding:9px 14px;">15</td>
-<td style="padding:9px 14px;">3.67</td>
-<td style="padding:9px 14px;">54.99</td>
+<tr>
+<td>Fall</td>
+<td>15</td>
+<td>3.67</td>
+<td>54.99</td>
 </tr>
-<tr style="border-bottom:1px solid var(--border,#e0e0e0);background:var(--bg-1,#fafafa);">
-<td style="padding:9px 14px;">Winter</td>
-<td style="padding:9px 14px;">12</td>
-<td style="padding:9px 14px;">3.33</td>
-<td style="padding:9px 14px;">39.96</td>
+<tr>
+<td>Winter</td>
+<td>12</td>
+<td>3.33</td>
+<td>39.96</td>
 </tr>
-<tr style="border-bottom:1px solid var(--border,#e0e0e0);">
-<td style="padding:9px 14px;">Summer</td>
-<td style="padding:9px 14px;">6</td>
-<td style="padding:9px 14px;">4.00</td>
-<td style="padding:9px 14px;">24.00</td>
+<tr>
+<td>Summer</td>
+<td>6</td>
+<td>4.00</td>
+<td>24.00</td>
 </tr>
-<tr style="background:var(--bg-2,#f5f5f5);font-weight:600;">
-<td style="padding:9px 14px;">Total</td>
-<td style="padding:9px 14px;">33</td>
-<td style="padding:9px 14px;">–</td>
-<td style="padding:9px 14px;">118.95</td>
+<tr>
+<td>Total</td>
+<td>33</td>
+<td>–</td>
+<td>118.95</td>
 </tr>
 </tbody></table></div>
-   <p style="margin-top:14px;">CGPA = 118.95 ÷ 33 = <strong>3.60</strong>. The simple average of the three semester GPAs would be 3.67, which overstates the result because the 6-credit summer at 4.00 gets the same say as the 15-credit fall.</p>
-   <p style="margin-top:22px;"><strong>Target CGPA formula</strong></p>
-   <div style="background:var(--bg-2,#f5f5f5);border-radius:8px;padding:16px 20px;margin:12px 0;font-size:14.5px;font-weight:600;text-align:center;line-height:1.7;">Required GPA = (Target × (Completed + Remaining Credits) − Current CGPA × Completed Credits) ÷ Remaining Credits</div>
-   <p style="margin-top:12px;">Example: a 3.40 CGPA on 60 credits, 30 credits left, and a 3.60 target. (3.60 × 90 − 3.40 × 60) ÷ 30 = <strong>4.00</strong>, so every remaining course needs an A. If the answer is above 4.33, the target is out of reach and the planner shows Not Possible.</p>
+   <p>CGPA = 118.95 ÷ 33 = <strong>3.60</strong>. The simple average of the three semester GPAs would be 3.67, which overstates the result because the 6-credit summer at 4.00 gets the same say as the 15-credit fall.</p>
+   <p><strong>Target CGPA formula</strong></p>
+   <div>Required GPA = (Target × (Completed + Remaining Credits) − Current CGPA × Completed Credits) ÷ Remaining Credits</div>
+   <p>Example: a 3.40 CGPA on 60 credits, 30 credits left, and a 3.60 target. (3.60 × 90 − 3.40 × 60) ÷ 30 = <strong>4.00</strong>, so every remaining course needs an A. If the answer is above 4.33, the target is out of reach and the planner shows Not Possible.</p>
   </div>
  </section>
 
@@ -915,37 +897,37 @@ Add Row
   </div></div>
   <div class="seo-content-card">
    <p>GPA and CGPA come from the same formula and differ only in how much of your record they cover. GPA covers one semester, and CGPA covers all of them.</p>
-<div style="overflow-x:auto;margin-top:16px;">
-<table style="width:100%;border-collapse:collapse;font-size:14px;">
-<thead><tr style="background:var(--bg-2,#f5f5f5);">
-<th style="padding:10px 14px;text-align:left;font-weight:600;border-bottom:2px solid var(--border,#e0e0e0);">Feature</th>
-<th style="padding:10px 14px;text-align:left;font-weight:600;border-bottom:2px solid var(--border,#e0e0e0);">GPA</th>
-<th style="padding:10px 14px;text-align:left;font-weight:600;border-bottom:2px solid var(--border,#e0e0e0);">CGPA</th>
+<div>
+<table>
+<thead><tr>
+<th>Feature</th>
+<th>GPA</th>
+<th>CGPA</th>
 </tr></thead><tbody>
-<tr style="border-bottom:1px solid var(--border,#e0e0e0);">
-<td style="padding:9px 14px;">Full Meaning</td>
-<td style="padding:9px 14px;">Grade Point Average</td>
-<td style="padding:9px 14px;">Cumulative Grade Point Average</td>
+<tr>
+<td>Full Meaning</td>
+<td>Grade Point Average</td>
+<td>Cumulative Grade Point Average</td>
 </tr>
-<tr style="border-bottom:1px solid var(--border,#e0e0e0);background:var(--bg-1,#fafafa);">
-<td style="padding:9px 14px;">Also Called</td>
-<td style="padding:9px 14px;">Term GPA, sessional GPA</td>
-<td style="padding:9px 14px;">Cumulative GPA, overall GPA</td>
+<tr>
+<td>Also Called</td>
+<td>Term GPA, sessional GPA</td>
+<td>Cumulative GPA, overall GPA</td>
 </tr>
-<tr style="border-bottom:1px solid var(--border,#e0e0e0);">
-<td style="padding:9px 14px;">Covers</td>
-<td style="padding:9px 14px;">One semester or session</td>
-<td style="padding:9px 14px;">Every completed semester</td>
+<tr>
+<td>Covers</td>
+<td>One semester or session</td>
+<td>Every completed semester</td>
 </tr>
-<tr style="border-bottom:1px solid var(--border,#e0e0e0);background:var(--bg-1,#fafafa);">
-<td style="padding:9px 14px;">Changes</td>
-<td style="padding:9px 14px;">Resets each term</td>
-<td style="padding:9px 14px;">Moves a little less with every term you add</td>
+<tr>
+<td>Changes</td>
+<td>Resets each term</td>
+<td>Moves a little less with every term you add</td>
 </tr>
-<tr style="border-bottom:1px solid var(--border,#e0e0e0);">
-<td style="padding:9px 14px;">Common Use</td>
-<td style="padding:9px 14px;">Dean's List, term standing</td>
-<td style="padding:9px 14px;">Graduation, honours, scholarships, graduate admission</td>
+<tr>
+<td>Common Use</td>
+<td>Dean's List, term standing</td>
+<td>Graduation, honours, scholarships, graduate admission</td>
 </tr>
 </tbody></table></div>
   </div>
@@ -962,7 +944,7 @@ Add Row
    <div class="uni-item"><span class="uni-flag">🇨🇦</span><div><div class="uni-name">Simon Fraser University (SFU)</div><div class="uni-country">A+ = 4.33, A = 4.00, no D+</div></div></div>
    <div class="uni-item"><span class="uni-flag">🇨🇦</span><div><div class="uni-name">Toronto Metropolitan University (TMU)</div><div class="uni-country">A+ = 4.33, includes D+ and D−</div></div></div>
   </div>
- <p class="section-note" style="margin-top:20px;">These schools use a <strong>different</strong> scale, so a 4.33 result will not match their transcripts:</p>
+ <p class="section-note">These schools use a <strong>different</strong> scale, so a 4.33 result will not match their transcripts:</p>
   <div class="uni-list">
    <div class="uni-item"><span class="uni-flag">🇨🇦</span><div><div class="uni-name">University of Toronto</div><div class="uni-country">4.0 scale, A+ and A both = 4.00</div></div></div>
    <div class="uni-item"><span class="uni-flag">🇨🇦</span><div><div class="uni-name">University of Alberta</div><div class="uni-country">4.0 scale, A+ and A both = 4.00</div></div></div>
@@ -970,7 +952,7 @@ Add Row
    <div class="uni-item"><span class="uni-flag">🇨🇦</span><div><div class="uni-name">Dalhousie University</div><div class="uni-country">4.3 scale, A+ = 4.30</div></div></div>
    <div class="uni-item"><span class="uni-flag">🇨🇦</span><div><div class="uni-name">McMaster University</div><div class="uni-country">12-point scale, A+ = 12</div></div></div>
   </div>
- <p class="section-note" style="margin-top:20px;">For any other school, read its official grade scale page first. Sources for the scales above: UBC grades · UBC Faculty of Arts · TMU grade scales · U of T grades · University of Alberta · Queen's GPA scale · McMaster grades · Dalhousie grading policy.</p>
+ <p class="section-note">For any other school, read its official grade scale page first. Sources for the scales above: UBC grades · UBC Faculty of Arts · TMU grade scales · U of T grades · University of Alberta · Queen's GPA scale · McMaster grades · Dalhousie grading policy.</p>
  </section>
 
  <section class="seo-section" id="who-can-use">
@@ -980,7 +962,7 @@ Add Row
   </div></div>
   <div class="seo-content-card">
    <p>Use it if your school grades on the 4.33 scale or if you need a 4.33 estimate: undergraduates, graduate students, transfer and exchange students, and applicants preparing a GPA for a scholarship, co-op or graduate application. Advisers and parents can use it too. It is free, runs in the browser on any device and needs no account.</p>
-   <p style="margin-top:12px;">Applying to a Canadian school from another grading system? Convert first with the <a href="https://cgpacalculator.dev/cgpa-to-gpa">GPA and CGPA converter</a> or the <a href="https://cgpacalculator.dev/cgpa-to-percentage">CGPA to percentage converter</a>. Students on the Indian scale can start with the <a href="https://cgpacalculator.dev/10-point-cgpa-calculator">10-point CGPA calculator</a>. Canadian universities and credential evaluators apply their own conversion rules, so confirm the final figure with the admissions office.</p>
+   <p>Applying to a Canadian school from another grading system? Convert first with the <a href="https://cgpacalculator.dev/cgpa-to-gpa">GPA and CGPA converter</a> or the <a href="https://cgpacalculator.dev/cgpa-to-percentage">CGPA to percentage converter</a>. Students on the Indian scale can start with the <a href="https://cgpacalculator.dev/10-point-cgpa-calculator">10-point CGPA calculator</a>. Canadian universities and credential evaluators apply their own conversion rules, so confirm the final figure with the admissions office.</p>
   </div>
  </section>
 
@@ -1006,12 +988,12 @@ Add Row
   </div></div>
   <div class="seo-content-card">
    <p>Most wrong GPAs come from a handful of slips.</p>
-   <p style="margin-top:14px;"><strong>Using the wrong scale.</strong> A 4.0 calculator scores an A+ at 4.00. On the 4.33 scale it is 4.33. Match the calculator to the scale printed on your school's grade page.</p>
-   <p style="margin-top:12px;"><strong>Averaging semester GPAs.</strong> CGPA weights each semester by its credits. The example above gives 3.60, where a plain average gives 3.67.</p>
-   <p style="margin-top:12px;"><strong>Typing the wrong credits.</strong> A 6-credit course counts twice as much as a 3-credit course, so copy the credit value from the transcript.</p>
-   <p style="margin-top:12px;"><strong>Leaving out a failed course.</strong> An F is 0.00 and its credits stay in the total at most schools. One failed 3-credit course drops a 3.67 over 30 credits to 3.34.</p>
-   <p style="margin-top:12px;"><strong>Counting courses that carry no grade points.</strong> Pass, withdrawn (W) and transfer credits are usually left out. Adding them with an invented grade distorts the result.</p>
-   <p style="margin-top:12px;"><strong>Ignoring the repeat policy.</strong> Some schools replace the first grade and others average both attempts. Check your academic calendar, then enter the course the same way.</p>
+   <p><strong>Using the wrong scale.</strong> A 4.0 calculator scores an A+ at 4.00. On the 4.33 scale it is 4.33. Match the calculator to the scale printed on your school's grade page.</p>
+   <p><strong>Averaging semester GPAs.</strong> CGPA weights each semester by its credits. The example above gives 3.60, where a plain average gives 3.67.</p>
+   <p><strong>Typing the wrong credits.</strong> A 6-credit course counts twice as much as a 3-credit course, so copy the credit value from the transcript.</p>
+   <p><strong>Leaving out a failed course.</strong> An F is 0.00 and its credits stay in the total at most schools. One failed 3-credit course drops a 3.67 over 30 credits to 3.34.</p>
+   <p><strong>Counting courses that carry no grade points.</strong> Pass, withdrawn (W) and transfer credits are usually left out. Adding them with an invented grade distorts the result.</p>
+   <p><strong>Ignoring the repeat policy.</strong> Some schools replace the first grade and others average both attempts. Check your academic calendar, then enter the course the same way.</p>
   </div>
  </section>
 
@@ -1040,7 +1022,7 @@ Add Row
    <div class="info-card"><div class="info-card-name">Calculator Labels</div><div class="info-card-formula">Excellent from 3.70</div><div class="info-card-desc">The label beside your CGPA reads Excellent from 3.70, Good from 3.00, Satisfactory from 2.00 and Pass from 1.00. These are quick-read bands in this tool, not a university standard.</div></div>
    <div class="info-card"><div class="info-card-name">Letter-Grade Averages</div><div class="info-card-formula">B = 3.00, B+ = 3.33, A− = 3.67</div><div class="info-card-desc">Programs often state a minimum as a letter average. A B average is 3.00, a B+ average is 3.33 and an A− average is 3.67 on the 4.33 scale. Find the exact line on the program page.</div></div>
   </div>
-  <p class="section-note" style="margin-top:14px;">These figures are conversions and examples, not admission promises. Cut-offs change by faculty and year. See <a href="https://cgpacalculator.dev/good-cgpa">What Is a Good CGPA?</a> for how GPA is read for jobs, scholarships and graduate study.</p>
+  <p class="section-note">These figures are conversions and examples, not admission promises. Cut-offs change by faculty and year. See <a href="https://cgpacalculator.dev/good-cgpa">What Is a Good CGPA?</a> for how GPA is read for jobs, scholarships and graduate study.</p>
  </section>
 
  <section class="seo-section faq-section" id="faq">
@@ -1114,8 +1096,8 @@ Add Row
    <a href="https://cgpacalculator.dev/cgpa-formula" class="blog-card"><span class="blog-card-num">→</span><h3>CGPA Formula</h3><p>See the credit-weighted formula behind CGPA, with worked examples you can follow by hand.</p><span class="blog-card-arrow">Read guide →</span></a>
    <a href="https://cgpacalculator.dev/good-cgpa" class="blog-card"><span class="blog-card-num">→</span><h3>What Is a Good CGPA?</h3><p>Find out what your CGPA means for jobs, graduate school, and scholarships, with realistic benchmarks by field.</p><span class="blog-card-arrow">Read guide →</span></a>
   </div>
-  <div style="text-align:center;margin-top:20px;">
-   <a class="btn-cta" href="https://cgpacalculator.dev/cgpa-information" style="width:auto;">Browse All CGPA Guides →</a>
+  <div>
+   <a class="btn-cta" href="https://cgpacalculator.dev/cgpa-information">Browse All CGPA Guides →</a>
   </div>
  </section>
 

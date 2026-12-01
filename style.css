@@ -3833,3 +3833,39 @@ h1 + .byline { margin-top: 10px; }
   .cgpa-result-panel { grid-template-columns: 1fr; gap: var(--sp-lg); padding: var(--sp-lg); }
   .cgpa-result-panel .cgpa-big { font-size: 52px; }
 }
+
+/* ---------- Google AdSense ad slots ----------
+   Ads sit between text sections, never inside calculators, and keep a wide gap
+   from buttons, inputs, tabs, FAQ toggles and navigation links. */
+.ad-slot {
+  display: block;
+  clear: both;
+  width: 100%;
+  max-width: 100%;
+  margin: 48px auto;
+  padding: 0;
+  text-align: center;
+}
+.ad-slot > ins.adsbygoogle { display: block; max-width: 100%; }
+.ad-slot.ad-square { max-width: 360px; }
+.ad-slot.ad-vertical { max-width: 336px; }
+/* "Advertisement" label (the only label AdSense policy allows), shown once the slot is filled */
+.ad-slot:has(> ins.adsbygoogle[data-ad-status="filled"])::before {
+  content: "Advertisement";
+  display: block;
+  margin-bottom: 8px;
+  font-size: 12px;
+  line-height: 1.3;
+  letter-spacing: .06em;
+  text-transform: uppercase;
+  color: var(--text-tertiary, rgba(18,36,43,.55));
+}
+.ad-slot[lang="bn"]:has(> ins.adsbygoogle[data-ad-status="filled"])::before {
+  content: "বিজ্ঞাপন";
+  letter-spacing: 0;
+  text-transform: none;
+}
+/* no ad returned: remove the empty gap */
+.ad-slot:has(> ins.adsbygoogle[data-ad-status="unfilled"]) { display: none; }
+@media (max-width: 600px) { .ad-slot { margin: 40px auto; } }
+@media print { .ad-slot { display: none !important; } }

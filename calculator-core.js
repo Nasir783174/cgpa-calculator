@@ -1,3 +1,10 @@
+// Round half-up to d decimals. The tiny nudge cancels binary floating-point error,
+// so an exact tie such as 3.425 shows 3.43 (toFixed would give 3.42).
+function fx(n, d) {
+  const p = Math.pow(10, d);
+  return (Math.round(n * p + 1e-7) / p).toFixed(d);
+}
+
 // ─── SCALE HELPERS ───────────────────────────────────────────
 function getScale() {
   return SCALES[currentScale];
@@ -284,7 +291,7 @@ function recalcAll() {
     // SGPA is per-semester and unaffected by retake handling.
     const sgpa = calcSGPA(semId);
     const sgpaEl = document.getElementById(`sgpa-sem-${semId}`);
-    if (sgpaEl) sgpaEl.textContent = sgpa.toFixed(2);
+    if (sgpaEl) sgpaEl.textContent = fx(sgpa, 2);
   });
   updateMissingGradeUI();
   // Inputs changed after a result was shown: hide it so a stale CGPA is never displayed.
@@ -311,7 +318,7 @@ function calculateOverall() {
     return;
   }
   const cgpa = weightedSum / totalCredits;
-  const gradeLabel = getCGPAGrade(cgpa);
+  const gradeLabel = getCGPAGrade(parseFloat(fx(cgpa, 2)));
   const panel = document.getElementById("cgpaResultPanel");
   const displayEl = document.getElementById("cgpaDisplay");
   const wasHidden = panel.hidden;
@@ -325,13 +332,13 @@ function calculateOverall() {
   document.getElementById("cgpaGradeLabel").textContent = gradeLabel;
   document.getElementById("cgpaBar").style.width = Math.min(cgpa / max * 100, 100) + "%";
   const setText = (id, v) => { const el = document.getElementById(id); if (el) el.textContent = v; };
-  setText("stickyCGPA", cgpa.toFixed(2));
+  setText("stickyCGPA", fx(cgpa, 2));
   setText("stickyCredits", totalCredits.toFixed(1));
   setText("stickySemesters", semesters.length);
   setText("stickyGrade", gradeLabel);
   // Auto-fill the Target CGPA card (both fields stay editable afterwards).
   const currentEl = document.getElementById("currentCGPA");
-  if (currentEl) currentEl.value = cgpa.toFixed(2);
+  if (currentEl) currentEl.value = fx(cgpa, 2);
   const creditsEl = document.getElementById("completedCredits");
   if (creditsEl) creditsEl.value = totalCredits.toFixed(1);
   calcTarget();
@@ -365,14 +372,14 @@ function calcTarget() {
     return;
   }
   const required = (targetCGPA * (earnedCredits + remainCredits) - currentCGPA * earnedCredits) / remainCredits;
-  if (required > max) {
+  if (required > max + 1e-9) {
     requiredEl.textContent = "Not Possible";
     resultEl.classList.add("target-impossible");
   } else if (required < 0) {
     requiredEl.textContent = "Already Achieved!";
     resultEl.classList.add("target-achieved");
   } else {
-    requiredEl.textContent = required.toFixed(2);
+    requiredEl.textContent = fx(required, 2);
     resultEl.classList.add("target-possible");
   }
 }
@@ -418,7 +425,7 @@ function calcSGPAtoCGPA() {
   const result = hasAnyCredit ?
     (weightedTotal / totalCredits) :
     (simpleCount > 0 ? simpleTotal / simpleCount : 0);
-  document.getElementById("sgpaCGPA").textContent = result.toFixed(2);
+  document.getElementById("sgpaCGPA").textContent = fx(result, 2);
 
   // Weighted indicator
   const noteEl = document.getElementById("sgpaWeightedNote");
@@ -449,7 +456,7 @@ function animateValue(el, from, to, duration) {
   el._animFrame = requestAnimationFrame(function tick(now) {
     const progress = Math.min((now - start) / duration, 1);
     const ease = progress < 0.5 ? 2 * progress * progress : (4 - 2 * progress) * progress - 1;
-    el.textContent = (from + (to - from) * ease).toFixed(2);
+    el.textContent = fx(from + (to - from) * ease, 2);
     if (progress < 1) el._animFrame = requestAnimationFrame(tick);
     else el._animFrame = null;
   });
@@ -484,7 +491,7 @@ function downloadReport() {
   // Compute directly (not from the animated value) so the report matches the page.
   const { weightedSum: _weightedSum, totalCredits: _totalCreditsCalc } = computeOverallTotals();
   const _cgpaExact = _totalCreditsCalc > 0 ? _weightedSum / _totalCreditsCalc : 0;
-  const cgpa = _cgpaExact.toFixed(2);
+  const cgpa = fx(_cgpaExact, 2);
   const credits = _totalCreditsCalc.toFixed(1);
   const semesters = String(document.querySelectorAll(".semester-box").length);
   const grade = getCGPAGrade(parseFloat(cgpa));

@@ -3,44 +3,34 @@ const SCALES = {
     max: 4,
     grades: [{
       label: "A+ (4.00)",
-      value: 4,
-      letter: "A+"
+      value: 4
     }, {
       label: "A  (3.75)",
-      value: 3.75,
-      letter: "A"
+      value: 3.75
     }, {
       label: "A− (3.50)",
-      value: 3.5,
-      letter: "A−"
+      value: 3.5
     }, {
       label: "B+ (3.25)",
-      value: 3.25,
-      letter: "B+"
+      value: 3.25
     }, {
       label: "B  (3.00)",
-      value: 3,
-      letter: "B"
+      value: 3
     }, {
       label: "B− (2.75)",
-      value: 2.75,
-      letter: "B−"
+      value: 2.75
     }, {
       label: "C+ (2.50)",
-      value: 2.5,
-      letter: "C+"
+      value: 2.5
     }, {
       label: "C  (2.25)",
-      value: 2.25,
-      letter: "C"
+      value: 2.25
     }, {
       label: "D  (2.00)",
-      value: 2,
-      letter: "D"
+      value: 2
     }, {
       label: "F  (0.00)",
-      value: 0,
-      letter: "F"
+      value: 0
     }]
   }
 };

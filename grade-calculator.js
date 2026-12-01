@@ -128,6 +128,12 @@
     },
   };
 
+  // Round half-up; the nudge cancels binary floating-point error (so 3.425 shows 3.43, not 3.42).
+  function fx(n, d) {
+    const p = Math.pow(10, d);
+    return (Math.round(n * p + 1e-7) / p).toFixed(d);
+  }
+
   let activeSystem = "4";
   let rowCount = 0;
 
@@ -219,8 +225,8 @@
     const statusEl = document.getElementById("grStatus");
     const subjectsEl = document.getElementById("grSubjects");
 
-    if (gpaEl) gpaEl.textContent = gpa.toFixed(2);
-    if (pctEl) pctEl.textContent = avgPct.toFixed(1) + "%";
+    if (gpaEl) gpaEl.textContent = fx(gpa, 2);
+    if (pctEl) pctEl.textContent = fx(avgPct, 1) + "%";
     if (statusEl) {
       statusEl.textContent = status;
       statusEl.style.color = color;
@@ -300,12 +306,12 @@
       statVal.textContent = "✓ Met";
       statLbl.textContent = "Target reached";
       card.className = "pred-result-card pred-achieved";
-      noteEl.textContent = `You're already averaging ${avg.toFixed(1)}% — you've met the target for ${targetGrade}!`;
+      noteEl.textContent = `You're already averaging ${fx(avg, 1)}% — you've met the target for ${targetGrade}!`;
     } else {
       statVal.textContent = needed + "%";
       statLbl.textContent = "Target avg";
       card.className = "pred-result-card";
-      noteEl.textContent = `Aim for at least ${needed}% average. You're ${(needed - avg).toFixed(1)}% below the ${targetGrade} threshold right now.`;
+      noteEl.textContent = `Aim for at least ${needed}% average. You're ${fx(needed - avg, 1)}% below the ${targetGrade} threshold right now.`;
     }
   }
 

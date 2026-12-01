@@ -4,6 +4,12 @@
 (function() {
   "use strict";
 
+  // Round half-up; the nudge cancels binary floating-point error (so 0.075 shows 0.08, not 0.07).
+  function fx(n, d) {
+    const p = Math.pow(10, d);
+    return (Math.round(n * p + 1e-7) / p).toFixed(d);
+  }
+
   function toNum(id) {
     return parseFloat(document.getElementById(id).value) || 0;
   }
@@ -35,10 +41,10 @@
     const converted = fromScale > 0 ? (gpa / fromScale) * toScale : 0;
     const percent = fromScale > 0 ? (gpa / fromScale) * 100 : 0;
 
-    document.getElementById("gpaToCgpaValue").textContent = converted.toFixed(2);
-    document.getElementById("gpaToCgpaPct").textContent = percent.toFixed(2) + "%";
+    document.getElementById("gpaToCgpaValue").textContent = fx(converted, 2);
+    document.getElementById("gpaToCgpaPct").textContent = fx(percent, 2) + "%";
     document.getElementById("gpaToCgpaFormula").textContent =
-      `Formula: (${gpa} ÷ ${fromScale}) × ${toScale} = ${converted.toFixed(2)}`;
+      `Formula: (${gpa} ÷ ${fromScale}) × ${toScale} = ${fx(converted, 2)}`;
     panel.classList.add("visible");
   }
 
@@ -69,10 +75,10 @@
     const converted = fromScale > 0 ? (cgpa / fromScale) * toScale : 0;
     const percent = fromScale > 0 ? (cgpa / fromScale) * 100 : 0;
 
-    document.getElementById("cgpaToGpaValue").textContent = converted.toFixed(2);
-    document.getElementById("cgpaToGpaPct").textContent = percent.toFixed(2) + "%";
+    document.getElementById("cgpaToGpaValue").textContent = fx(converted, 2);
+    document.getElementById("cgpaToGpaPct").textContent = fx(percent, 2) + "%";
     document.getElementById("cgpaToGpaFormula").textContent =
-      `Formula: (${cgpa} ÷ ${fromScale}) × ${toScale} = ${converted.toFixed(2)}`;
+      `Formula: (${cgpa} ÷ ${fromScale}) × ${toScale} = ${fx(converted, 2)}`;
     panel.classList.add("visible");
   }
 
@@ -122,8 +128,15 @@
   window.toggleGpaFaq = function(el) {
     const item = el.closest(".faq-item");
     const isOpen = item.classList.contains("open");
-    el.closest(".faq-list").querySelectorAll(".faq-item.open").forEach((i) => i.classList.remove("open"));
-    if (!isOpen) item.classList.add("open");
+    el.closest(".faq-list").querySelectorAll(".faq-item.open").forEach((i) => {
+      i.classList.remove("open");
+      const b = i.querySelector(".faq-q");
+      if (b) b.setAttribute("aria-expanded", "false");
+    });
+    if (!isOpen) {
+      item.classList.add("open");
+      el.setAttribute("aria-expanded", "true");
+    }
   };
 
   document.addEventListener("DOMContentLoaded", function() {

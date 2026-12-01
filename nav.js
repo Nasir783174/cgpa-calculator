@@ -1,10 +1,3 @@
-function closeMobileMenu() {
-  var m = document.getElementById("mobileMenu");
-  var h = document.getElementById("hamburger");
-  if (m) m.classList.remove("open");
-  if (h) h.classList.remove("active");
-}
-
 (function() {
   document.addEventListener("DOMContentLoaded", function() {
     const hamburger = document.getElementById("hamburger");

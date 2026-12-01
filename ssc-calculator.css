@@ -9,30 +9,26 @@
 
 /* ---------- Toolbar: group + input type ---------- */
 .ssc-toolbar{display:flex;flex-wrap:wrap;gap:12px 16px;align-items:center;justify-content:space-between;margin:0 0 18px}
-.ssc-seg{display:inline-grid;grid-auto-flow:column;grid-auto-columns:1fr;gap:4px;padding:4px;background:var(--bg);border:1px solid var(--border);border-radius:calc(var(--radius-input) + 4px);border-width:1px;margin:0;min-width:0}
+.ssc-seg{display:inline-grid;grid-auto-flow:column;grid-auto-columns:1fr;gap:4px;padding:4px;border:1px solid var(--border);border-radius:calc(var(--radius-input) + 4px);border-width:1px;margin:0;min-width:0}
 .ssc-seg label{position:relative;display:block;cursor:pointer}
 .ssc-seg input{position:absolute;opacity:0;inset:0;cursor:pointer;margin:0}
-.ssc-seg span{display:flex;align-items:center;justify-content:center;min-height:40px;padding:6px 16px;text-align:center;font-size:14.5px;font-weight:600;color:var(--text-2-strong);border-radius:var(--radius-input);white-space:nowrap;transition:background var(--transition),color var(--transition)}
-.ssc-seg label:hover span{background:var(--accent-dim)}
-.ssc-seg input:checked+span{background:var(--accent);color:var(--on-accent)}
-.ssc-seg input:focus-visible+span{box-shadow:0 0 0 3px rgba(14,116,144,.28)}
-
+.ssc-seg span{display:flex;align-items:center;justify-content:center;padding:6px 16px;text-align:center;border-radius:var(--radius-input);white-space:nowrap;transition:background var(--transition),color var(--transition)}
 /* ---------- Section headings ---------- */
-.ssc-sec-title{display:flex;align-items:center;gap:8px;font-size:16px;font-weight:600;color:var(--text-1);margin:0 0 8px}
+.ssc-sec-title{display:flex;align-items:center;gap:8px;font-weight:600;color:var(--text-1);margin:0 0 8px}
 .ssc-sec-title small{font-size:13px;font-weight:600;color:var(--text-3);background:var(--bg);border:1px solid var(--border);border-radius:999px;padding:2px 10px}
 .ssc-sec-title + .ssc-list{margin-bottom:22px}
 
 /* ---------- Subject rows (full width) ---------- */
-.ssc-list{border:1px solid var(--border);border-radius:12px;overflow:hidden;background:#FFFFFF}
+.ssc-list{border:1px solid var(--border);overflow:hidden;background:#FFFFFF}
 .ssc-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:8px 16px;align-items:start;padding:12px 16px;border-bottom:1px solid var(--border-2)}
 .ssc-row:last-child{border-bottom:0}
 .ssc-row.is-error{background:var(--red-bg)}
 .ssc-name-cell{display:flex;flex-direction:column;gap:4px;min-width:0}
-.ssc-name{display:flex;align-items:center;min-height:56px;padding:8px 18px;box-sizing:border-box;background:var(--bg-input);border:2px solid var(--border-strong);border-radius:var(--radius-input);font-size:18px;font-weight:600;color:var(--text-1);line-height:1.3}
+.ssc-name{display:flex;align-items:center;min-height:56px;box-sizing:border-box;background:var(--bg-input);border:2px solid var(--border-strong);border-radius:var(--radius-input);font-size:18px;font-weight:600;color:var(--text-1);}
 .ssc-hint{font-size:12px;color:var(--text-3);line-height:1.2}
 .ssc-hint:empty{display:none}
 #sscCalc [data-mode="grade"] .ssc-hint{display:none}
-.ssc-field{display:flex;align-items:center;justify-content:flex-end;min-width:0;min-height:56px}
+.ssc-field{display:flex;align-items:center;justify-content:flex-end;min-width:0;}
 .ssc-field>*{min-width:0}
 
 .ssc-grade,.ssc-subject-select,.ssc-max{background-color:var(--bg-input);border:2px solid var(--border-strong);border-radius:var(--radius-input);color:var(--text-1);font-size:18px;font-weight:600;height:56px;padding:0 40px 0 18px;width:100%;outline:none;box-sizing:border-box;cursor:pointer;-webkit-appearance:none;appearance:none;transition:border-color var(--transition),box-shadow var(--transition);
@@ -40,7 +36,7 @@
   background-repeat:no-repeat;background-position:right 16px center;background-size:14px;text-overflow:ellipsis}
 .ssc-subject-select{font-size:18px}
 .ssc-grade{max-width:none}
-.ssc-grade:focus,.ssc-subject-select:focus,.ssc-max:focus,.ssc-input:focus{border-color:var(--accent);box-shadow:0 0 0 4px rgba(14,116,144,.16)}
+.ssc-grade:focus,.ssc-subject-select:focus,.ssc-max:focus,.ssc-input:focus{border-color:var(--accent);}
 
 .ssc-marks{display:none;align-items:center;gap:8px;width:100%;justify-content:flex-end}
 #sscCalc [data-mode="marks"] .ssc-marks{display:flex}
@@ -61,17 +57,16 @@
 
 /* ---------- Actions ---------- */
 .ssc-actions{display:grid;grid-template-columns:2fr 1fr;gap:10px;margin-top:4px}
-.ssc-btn-secondary{display:flex;align-items:center;justify-content:center;width:100%;height:52px;padding:0 var(--sp-lg);font-size:15px;font-weight:600;border-radius:var(--radius-btn);border:2px solid var(--border-strong);background:var(--bg-raised);color:var(--text-1);cursor:pointer;transition:border-color var(--transition),background var(--transition)}
-.ssc-btn-secondary:hover{border-color:var(--accent);background:var(--accent-dim)}
+.ssc-btn-secondary{display:flex;align-items:center;justify-content:center;width:100%;border-radius:var(--radius-btn);background:var(--bg-raised);color:var(--text-1);cursor:pointer;transition:border-color var(--transition),background var(--transition)}
 .ssc-form-message{font-size:14px;font-weight:600;color:var(--red-ink);margin:10px 0 0;line-height:1.5}
 .ssc-form-message:empty{display:none}
 
 /* ---------- Result box (appears after Calculate) ---------- */
-.ssc-result{margin-top:18px;padding:20px;border:2px solid var(--accent-border);background:var(--accent-dim);border-radius:var(--radius);animation:sscIn .2s ease}
+.ssc-result{margin-top:18px;padding:20px;animation:sscIn .2s ease}
 .ssc-result[hidden]{display:none}
 .ssc-res-head{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
 .ssc-res-big{display:flex;align-items:baseline;gap:8px}
-.ssc-res-gpa{font-size:clamp(40px,8vw,56px);font-weight:700;color:var(--accent);letter-spacing:-.02em;line-height:1}
+.ssc-res-gpa{font-size:clamp(40px,8vw,56px);font-weight:700;letter-spacing:-.02em;line-height:1}
 .ssc-res-max{font-size:16px;font-weight:600;color:var(--text-3)}
 .ssc-pill{display:inline-block;padding:6px 16px;border-radius:999px;font-size:13px;font-weight:700;letter-spacing:0;text-transform:none;border:1px solid var(--border)}
 .ssc-pill[data-state="pass"]{background:var(--green-bg);color:var(--green-ink);border-color:var(--green-border)}
@@ -79,7 +74,7 @@
 .ssc-res-note{margin:12px 0 0;font-size:14.5px;font-weight:600;color:var(--red-ink);line-height:1.5}
 .ssc-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:16px}
 .ssc-stat{display:flex;flex-direction:column;align-items:center;gap:2px;padding:10px 6px;background:var(--bg-raised);border:1px solid var(--accent-border);border-radius:10px;text-align:center}
-.ssc-stat-val{font-size:18px;font-weight:700;color:var(--text-1)}
+.ssc-stat-val{font-size:18px;color:var(--text-1)}
 .ssc-stat-label{font-size:12px;font-weight:600;color:var(--text-3);line-height:1.25}
 .ssc-details{margin-top:14px}
 .ssc-details summary{cursor:pointer;font-size:14px;font-weight:600;color:var(--accent);padding:4px 0}

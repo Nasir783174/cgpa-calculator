@@ -13,36 +13,36 @@
       toPercent: (c) => c * 9.5,
       toCgpa: (p) => p / 9.5,
       display: (v) => mode === "cgpa" ?
-        `${v} × 9.5 = ${(v * 9.5).toFixed(2)}%` :
-        `${v} ÷ 9.5 = ${(v / 9.5).toFixed(2)} CGPA`,
+        `${v} × 9.5 = ${fx(v * 9.5, 2)}%` :
+        `${v} ÷ 9.5 = ${fx(v / 9.5, 2)} CGPA`,
     },
     aicte: {
       toPercent: (c) => (c - 0.75) * 10,
       toCgpa: (p) => p / 10 + 0.75,
       display: (v) => mode === "cgpa" ?
-        `(${v} − 0.75) × 10 = ${((v - 0.75) * 10).toFixed(2)}%` :
-        `(${v} ÷ 10) + 0.75 = ${(v / 10 + 0.75).toFixed(2)} CGPA`,
+        `(${v} − 0.75) × 10 = ${fx((v - 0.75) * 10, 2)}%` :
+        `(${v} ÷ 10) + 0.75 = ${fx(v / 10 + 0.75, 2)} CGPA`,
     },
     "10pt": {
       toPercent: (c) => c * 10,
       toCgpa: (p) => p / 10,
       display: (v) => mode === "cgpa" ?
-        `${v} × 10 = ${(v * 10).toFixed(2)}%` :
-        `${v} ÷ 10 = ${(v / 10).toFixed(2)} CGPA`,
+        `${v} × 10 = ${fx(v * 10, 2)}%` :
+        `${v} ÷ 10 = ${fx(v / 10, 2)} CGPA`,
     },
     "4pt": {
       toPercent: (c) => (c / 4) * 100,
       toCgpa: (p) => (p / 100) * 4,
       display: (v) => mode === "cgpa" ?
-        `(${v} ÷ 4.0) × 100 = ${((v / 4) * 100).toFixed(2)}%` :
-        `(${v} ÷ 100) × 4.0 = ${((v / 100) * 4).toFixed(2)} CGPA`,
+        `(${v} ÷ 4.0) × 100 = ${fx((v / 4) * 100, 2)}%` :
+        `(${v} ÷ 100) × 4.0 = ${fx((v / 100) * 4, 2)} CGPA`,
     },
     "5pt": {
       toPercent: (c) => c * 20,
       toCgpa: (p) => p / 20,
       display: (v) => mode === "cgpa" ?
-        `${v} × 20 = ${(v * 20).toFixed(2)}%` :
-        `${v} ÷ 20 = ${(v / 20).toFixed(2)} CGPA`,
+        `${v} × 20 = ${fx(v * 20, 2)}%` :
+        `${v} ÷ 20 = ${fx(v / 20, 2)} CGPA`,
     },
   };
 
@@ -77,8 +77,14 @@
     "5pt":  { maxCgpa: 5,  minCgpa: 0 },
   };
 
+  // Round half-up; the nudge cancels binary floating-point error (so 0.285 shows 0.29, not 0.28).
+  function fx(n, d) {
+    const p = Math.pow(10, d);
+    return (Math.round(n * p + 1e-7) / p).toFixed(d);
+  }
+
   function round2(n) {
-    return Math.round(n * 100) / 100;
+    return Math.round(n * 100 + 1e-7) / 100;
   }
 
   function getLimits(formula) {
@@ -218,8 +224,15 @@
   window.toggleFaq = function(el) {
     const item = el.closest(".faq-item");
     const isOpen = item.classList.contains("open");
-    document.querySelectorAll(".faq-item.open").forEach((i) => i.classList.remove("open"));
-    if (!isOpen) item.classList.add("open");
+    document.querySelectorAll(".faq-item.open").forEach((i) => {
+      i.classList.remove("open");
+      const b = i.querySelector(".faq-q");
+      if (b) b.setAttribute("aria-expanded", "false");
+    });
+    if (!isOpen) {
+      item.classList.add("open");
+      el.setAttribute("aria-expanded", "true");
+    }
   };
 
   document.addEventListener("DOMContentLoaded", function() {

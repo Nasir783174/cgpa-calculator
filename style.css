@@ -3556,3 +3556,49 @@ h1 + .byline { margin-top: 10px; }
   .cgpa-result-panel { grid-template-columns: 1fr; gap: var(--sp-lg); padding: var(--sp-lg); }
   .cgpa-result-panel .cgpa-big { font-size: 52px; }
 }
+
+/* =========================================================================
+   AD SLOTS (Google AdSense)
+   Space for manual ad units on every content page. Nothing here hides,
+   resizes or overlaps the ad itself: the <ins> keeps Google's own inline
+   style and the container gives it a real width so responsive units can
+   measure the space. An unfilled slot collapses instead of leaving a gap.
+   ========================================================================= */
+.ad-slot {
+  display: block;
+  clear: both;
+  width: 100%;
+  max-width: 100%;
+  min-height: 100px;             /* reserved space keeps the page from jumping */
+  margin: 48px auto;
+  padding: 0;
+  position: relative;
+  text-align: center;
+  overflow: visible;             /* full-width responsive ads may extend to the screen edge */
+}
+.ad-slot--square,
+.ad-slot--vertical { min-height: 250px; }
+.ad-slot--article { min-height: 120px; }
+.ad-slot .ad-label {
+  display: block;
+  margin: 0 0 6px;
+  font-size: 11px;
+  line-height: 16px;
+  font-weight: 500;
+  letter-spacing: .06em;
+  text-transform: uppercase;
+  color: var(--text-3);
+  visibility: hidden;            /* shown only once an ad has actually loaded */
+}
+.ad-slot:has(ins.adsbygoogle[data-ad-status="filled"]) .ad-label { visibility: visible; }
+.ad-slot ins.adsbygoogle { width: 100%; margin: 0 auto; }
+.ad-slot:has(ins.adsbygoogle[data-ad-status="unfilled"]) { display: none; }
+/* At least 48px between an ad and any button, link grid or calculator,
+   on every screen size, so nobody taps an ad by mistake. */
+.main-content > .ad-slot,
+.tool-page-wrap > .ad-slot,
+.grade-calc-wrap > .ad-slot,
+.blog-page-wrap > .ad-slot,
+.blog-article > .ad-slot,
+.hub-wrap > .ad-slot { margin-top: 48px; margin-bottom: 48px; }
+@media print { .ad-slot { display: none !important; } }

@@ -3558,36 +3558,29 @@ h1 + .byline { margin-top: 10px; }
 }
 
 /* ---------- Ad slots ----------
-   Every slot stays hidden, and the page stays single-column, until ad code is pasted inside it.
-   H = horizontal, V = vertical sticky sidebar (desktop only), V mobile = inline box (below 1100px only), R = in-content rectangle.
-   To preview the layout before the ad code is ready, add class "ads-preview" to <body>. */
-.ad-slot { display: none; box-sizing: border-box; width: 100%; max-width: 100%; text-align: center; overflow: hidden; }
+   Slots always reserve their space. While a slot is empty it shows a light "Ad space" placeholder;
+   once ad code is pasted inside it, the placeholder disappears and the ad takes its place.
+   H = horizontal, V = vertical sticky sidebar (desktop, 1100px and up), V mobile = inline box (below 1100px), R = in-content rectangle. */
+.ad-slot { display: block; box-sizing: border-box; width: 100%; max-width: 100%; text-align: center; overflow: hidden; }
 .ad-slot:not(:empty)::before { content: "Advertisement"; display: block; margin: 0 0 6px; font-size: 11px; line-height: 1; letter-spacing: .06em; text-transform: uppercase; color: var(--text-3); }
+.ad-slot:empty { display: flex; align-items: center; justify-content: center; border: 1.5px dashed var(--accent-border); border-radius: 10px; background: var(--accent-dim); color: var(--accent); font-size: 13px; font-weight: 600; }
+.ad-slot:empty::after { content: "Ad space \00B7  " attr(data-size); }
 .ad-h { max-width: 970px; margin: 56px auto 0; min-height: 110px; }
 .content-main .ad-h { max-width: 728px; }
 .ad-r { max-width: 336px; margin: var(--section-space) auto 0; min-height: 300px; }
-.ad-vm { max-width: 336px; margin: var(--section-space) auto 0; min-height: 270px; }
-.ad-h:not(:empty), .ad-r:not(:empty) { display: block; }
+.ad-vm, .ad-vm:empty { display: none; max-width: 336px; margin: var(--section-space) auto 0; min-height: 270px; }
 .content-main > section { margin-top: var(--section-space); }
 .content-side { display: none; }
 .ad-v { width: 300px; margin-top: var(--section-space); min-height: 620px; }
 
 @media (max-width: 1099.98px) {
-  .ad-vm:not(:empty) { display: block; }
+  .ad-vm { display: block; }
+  .ad-vm:empty { display: flex; }
 }
 @media (min-width: 1100px) {
-  .content-split:has(.ad-v:not(:empty)),
-  body.ads-preview .content-split { display: grid; grid-template-columns: minmax(0, 1fr) 300px; column-gap: 32px; }
-  .content-split:has(.ad-v:not(:empty)) > .content-side,
-  body.ads-preview .content-split > .content-side { display: block; }
+  .content-split { display: grid; grid-template-columns: minmax(0, 1fr) 300px; column-gap: 32px; }
+  .content-split > .content-side { display: block; }
   .content-side .ad-sticky { position: sticky; top: calc(var(--header-h) + 24px); }
-  .ad-v:not(:empty) { display: block; }
 }
-
-body.ads-preview .ad-h:empty, body.ads-preview .ad-r:empty { display: flex; }
-@media (max-width: 1099.98px) { body.ads-preview .ad-vm:empty { display: flex; } }
-@media (min-width: 1100px) { body.ads-preview .ad-v:empty { display: flex; } }
-body.ads-preview .ad-slot:empty { align-items: center; justify-content: center; border: 2px dashed var(--accent-border); background: var(--accent-dim); color: var(--accent); font-size: 14px; font-weight: 600; }
-body.ads-preview .ad-slot:empty::after { content: attr(data-size); }
 
 @media print { .ad-slot, .content-side { display: none !important; } }

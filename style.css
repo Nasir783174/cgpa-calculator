@@ -3558,24 +3558,24 @@ h1 + .byline { margin-top: 10px; }
 }
 
 /* ---------- Ad slots ----------
-   Slots always reserve their space. While a slot is empty it shows a light "Ad space" placeholder;
-   once ad code is pasted inside it, the placeholder disappears and the ad takes its place.
-   H = horizontal, V = vertical sticky sidebar (desktop, 1100px and up), V mobile = inline box (below 1100px), R = in-content rectangle. */
-.ad-slot { display: block; box-sizing: border-box; width: 100%; max-width: 100%; text-align: center; overflow: hidden; }
-.ad-slot:not(:empty)::before { content: "Advertisement"; display: block; margin: 0 0 6px; font-size: 11px; line-height: 1; letter-spacing: .06em; text-transform: uppercase; color: var(--text-3); }
-.ad-slot:empty { display: flex; align-items: center; justify-content: center; border: 1.5px dashed var(--accent-border); border-radius: 10px; background: var(--accent-dim); color: var(--accent); font-size: 13px; font-weight: 600; }
-.ad-slot:empty::after { content: "Ad space \00B7  " attr(data-size); }
+   Every slot always keeps its space. Until an ad is actually shown in it (ad code not live yet, blocked, or no ad returned)
+   the space stays as a light "Ad space" box, so the layout never jumps. When an ad is shown, the box styling goes away.
+   H = horizontal (display), V = vertical sticky sidebar (desktop, 1100px and up), V mobile = inline square box (below 1100px), R = in-article. */
+.ad-slot { position: relative; display: block; box-sizing: border-box; width: 100%; max-width: 100%; text-align: center; border: 1.5px dashed var(--accent-border); border-radius: 10px; background: var(--accent-dim); }
+.ad-slot::after { content: "Ad space \00B7  " attr(data-size); position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; padding: 0 8px; color: var(--accent); font-size: 13px; font-weight: 600; pointer-events: none; }
+.ad-slot:has(ins.adsbygoogle iframe), .ad-slot:has(> ins.adsbygoogle[data-ad-status="filled"]) { border-color: transparent; background: none; }
+.ad-slot:has(ins.adsbygoogle iframe)::after, .ad-slot:has(> ins.adsbygoogle[data-ad-status="filled"])::after { display: none; }
+.ad-slot:has(ins.adsbygoogle iframe)::before, .ad-slot:has(> ins.adsbygoogle[data-ad-status="filled"])::before { content: "Advertisement"; display: block; margin: 0 0 6px; font-size: 11px; line-height: 1; letter-spacing: .06em; text-transform: uppercase; color: var(--text-3); }
 .ad-h { max-width: 970px; margin: 56px auto 0; min-height: 110px; }
 .content-main .ad-h { max-width: 728px; }
-.ad-r { max-width: 336px; margin: var(--section-space) auto 0; min-height: 300px; }
-.ad-vm, .ad-vm:empty { display: none; max-width: 336px; margin: var(--section-space) auto 0; min-height: 270px; }
+.ad-r { margin: var(--section-space) auto 0; min-height: 300px; }
+.ad-vm { display: none; max-width: 336px; margin: var(--section-space) auto 0; min-height: 270px; }
 .content-main > section { margin-top: var(--section-space); }
 .content-side { display: none; }
 .ad-v { width: 300px; margin-top: var(--section-space); min-height: 620px; }
 
 @media (max-width: 1099.98px) {
   .ad-vm { display: block; }
-  .ad-vm:empty { display: flex; }
 }
 @media (min-width: 1100px) {
   .content-split { display: grid; grid-template-columns: minmax(0, 1fr) 300px; column-gap: 32px; }

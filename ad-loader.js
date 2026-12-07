@@ -11,6 +11,9 @@
     var scripts = frag.querySelectorAll('script');
     for (var i = 0; i < scripts.length; i++) {
       var fresh = document.createElement('script');
+      for (var a = 0; a < scripts[i].attributes.length; a++) {
+        fresh.setAttribute(scripts[i].attributes[a].name, scripts[i].attributes[a].value);
+      }
       fresh.text = scripts[i].text;
       scripts[i].parentNode.replaceChild(fresh, scripts[i]);
     }
